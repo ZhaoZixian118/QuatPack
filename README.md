@@ -1,5 +1,9 @@
 # Quaternary Backbone Geometry Preserves Interface Packing in Inverse-Folding Design of Oligomeric Enzymes
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25249417.svg)](https://doi.org/10.5281/zenodo.25249417)
+
+Archived release: v1.0.0 at [10.5281/zenodo.25249418](https://doi.org/10.5281/zenodo.25249418); concept DOI [10.5281/zenodo.25249417](https://doi.org/10.5281/zenodo.25249417).
+
 **QuatPack** is the public code, derived-data, and figure-source release for this study. It provides the analysis pipeline, processed tables, and figure generator scripts behind a compartment-resolved benchmark of quaternary-aware inverse-folding design in homo-oligomeric enzymes.
 
 Supplying complete biological assemblies to structure-based inverse-folding networks preserves oligomeric enzyme interfaces without model retraining. Local partner-chain backbone geometry encodes subunit-interface burial, shifting interface-core sequence preferences toward hydrophobic residues and preserving cohesive van der Waals packing that post-relaxation steric filters miss. Across 103 homo-oligomeric enzymes, the effect is spatially confined to the interface core, transfers across ProteinMPNN, SolubleMPNN, and monomer-trained ESM-IF1, and translates into improved experimental binding-affinity ranking, cleaner 10–50-variant screening shortlists, and an end-to-end AlphaFold 3 workflow when experimental complex structures are unavailable.
@@ -92,16 +96,24 @@ If you use this repository or the derived tables, please cite the accompanying m
 
 *Quaternary Backbone Geometry Preserves Interface Packing in Inverse-Folding Design of Oligomeric Enzymes* (2026).
 
+The v1.0.0 snapshot is archived on Zenodo:
+
+- **Version DOI (v1.0.0):** [10.5281/zenodo.25249418](https://doi.org/10.5281/zenodo.25249418)
+- **Concept DOI (latest version):** [10.5281/zenodo.25249417](https://doi.org/10.5281/zenodo.25249417)
+- **GitHub release:** [v1.0.0](https://github.com/ZhaoZixian118/QuatPack/releases/tag/v1.0.0)
+
+Please cite the version DOI for reproducibility and the concept DOI for the latest archived version.
+
 ```bibtex
-@article{quatpack2026,
-  author  = {[Author Name(s)]},
-  title   = {Quaternary Backbone Geometry Preserves Interface Packing in Inverse-Folding Design of Oligomeric Enzymes},
-  year    = {2026},
-  note    = {Code, derived data, and figures: QuatPack public repository}
+@misc{quatpack2026,
+  author       = {[Author Name(s)]},
+  title        = {Quaternary Backbone Geometry Preserves Interface Packing in Inverse-Folding Design of Oligomeric Enzymes},
+  year         = {2026},
+  howpublished = {QuatPack public repository: \url{https://github.com/ZhaoZixian118/QuatPack}},
+  doi          = {10.5281/zenodo.25249418},
+  url          = {https://github.com/ZhaoZixian118/QuatPack}
 }
 ```
-
-Archived release information will be added here once the repository is archived.
 
 ## Contributors and license
 
