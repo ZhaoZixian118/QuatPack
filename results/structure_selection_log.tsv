@@ -1,0 +1,827 @@
+protein_id	uniprot	pdb	assembly_id	resolution	res_class	method	positions_covered	n_positions	assembly_details	n_copies	n_interface_core	interface_area_per_copy_A2	verdict	reason
+1	P0A877	1V7Y	3	2.5	A	X-ray	44	44	software_defined_assembly	2	22	1308.2	primary	best resolution class; tie-break by coverage then PDB ID
+1	P0A877	1WQ5	3	2.3	A	X-ray	44	44	software_defined_assembly	4	88	2377.0	sensitivity	eligible class but lower coverage / later PDB ID
+1	P0A877	1XCF	1	1.8	A	X-ray	44	44	author_defined_assembly	4	41	799.6	sensitivity	eligible class but lower coverage / later PDB ID
+1	P0A877	1XC4	1	2.8	B	X-ray	44	44	author_defined_assembly	4	19	472.9	excluded	class B while a class A structure exists
+1012	P08631	5ZJ6	1	1.696	A	X-ray	0	58	author_defined_assembly	2	20	783.0	primary	best resolution class; tie-break by coverage then PDB ID
+1012	P08631	2HCK	1	3.0	B	X-ray	58	58	author_defined_assembly	2	24	1189.8	excluded	class B while a class A structure exists
+1012	P08631	1BU1	1	2.6	B	X-ray	57	58	author_defined_assembly	6	35	632.2	excluded	class B while a class A structure exists
+11	P00644	1SND	1	1.84	A	X-ray	144	145	author_and_software_defined_assembly	4	100	2611.8	primary	best resolution class; tie-break by coverage then PDB ID
+11	P00644	3HEJ	1	1.8	A	X-ray	144	145	author_and_software_defined_assembly	2	14	1386.8	sensitivity	eligible class but lower coverage / later PDB ID
+11	P00644	3OWF	1	1.85	A	X-ray	144	145	author_and_software_defined_assembly	2	20	1488.2	sensitivity	eligible class but lower coverage / later PDB ID
+11	P00644	4QF4	1	1.8	A	X-ray	144	145	author_defined_assembly	2	8	276.8	sensitivity	eligible class but lower coverage / later PDB ID
+11	P00644	9C11	1	1.95	A	X-ray	144	145	author_and_software_defined_assembly	2	21	1447.8	sensitivity	eligible class but lower coverage / later PDB ID
+124	P11961	1B5S	1	4.4	C	X-ray	0	48	author_defined_assembly	60	1936	2128.5	primary	best resolution class; tie-break by coverage then PDB ID
+124	P11961	9UKZ	1	4.2	C	EM	0	48	author_defined_assembly	3	53	1242.0	excluded	resolution >3.5 A or missing (sensitivity only)
+129	P37487	1WPM	1	2.05	A	X-ray	10	10	author_defined_assembly	2	18	968.7	primary	best resolution class; tie-break by coverage then PDB ID
+129	P37487	2HAW	1	1.75	A	X-ray	10	10	author_defined_assembly	2	18	997.5	sensitivity	eligible class but lower coverage / later PDB ID
+129	P37487	2IW4	1	2.15	A	X-ray	10	10	author_and_software_defined_assembly	2	21	983.7	sensitivity	eligible class but lower coverage / later PDB ID
+129	P37487	1WPN	1	1.3	A	X-ray	9	10	author_and_software_defined_assembly	2	10	804.7	sensitivity	eligible class but lower coverage / later PDB ID
+129	P37487	1K23	1	3.0	B	X-ray	10	10	author_defined_assembly	2	11	819.5	excluded	class B while a class A structure exists
+153	P00918	3L14	1	1.22	A	X-ray	11	11	author_defined_assembly	2	5	271.2	primary	best resolution class; tie-break by coverage then PDB ID
+153	P00918	4LP6	3	2.15	A	X-ray	11	11	software_defined_assembly	2	2	205.8	sensitivity	eligible class but lower coverage / later PDB ID
+1670	Q8TCS8	3U1K	1	2.13	A	X-ray	60	60	author_and_software_defined_assembly	3	138	4210.6	primary	best resolution class; tie-break by coverage then PDB ID
+1670	Q8TCS8	9NJB	1	2.15	A	EM	60	60	author_and_software_defined_assembly	3	156	4614.5	sensitivity	eligible class but lower coverage / later PDB ID
+1670	Q8TCS8	9NJC	1	2.36	A	EM	60	60	author_and_software_defined_assembly	3	176	5075.1	sensitivity	eligible class but lower coverage / later PDB ID
+1670	Q8TCS8	9NJD	1	2.44	A	EM	60	60	author_and_software_defined_assembly	3	152	4587.5	sensitivity	eligible class but lower coverage / later PDB ID
+1670	Q8TCS8	9NJE	1	2.44	A	EM	60	60	author_and_software_defined_assembly	3	149	4399.9	sensitivity	eligible class but lower coverage / later PDB ID
+1670	Q8TCS8	9NO0	1	2.08	A	EM	60	60	author_defined_assembly	3	165	4923.3	sensitivity	eligible class but lower coverage / later PDB ID
+1670	Q8TCS8	9XYI	1	2.46	A	EM	60	60	author_and_software_defined_assembly	3	171	4927.0	sensitivity	eligible class but lower coverage / later PDB ID
+1670	Q8TCS8	5ZF6	1	2.796	B	X-ray	60	60	author_and_software_defined_assembly	2	26	1040.6	excluded	class B while a class A structure exists
+1670	Q8TCS8	9XZF	1	2.65	B	EM	60	60	author_and_software_defined_assembly	3	168	4963.6	excluded	class B while a class A structure exists
+1670	Q8TCS8	9KJR	1	3.86	C	EM	60	60	author_defined_assembly	3	166	4648.4	excluded	resolution >3.5 A or missing (sensitivity only)
+1670	Q8TCS8	9KJT	1	3.84	C	EM	60	60	author_defined_assembly	3	190	5534.8	excluded	resolution >3.5 A or missing (sensitivity only)
+1674	Q5U5Q3	5ZI6	1	2.2	A	X-ray	0	129	author_defined_assembly	2	12	527.9	primary	best resolution class; tie-break by coverage then PDB ID
+1706	P07947	2HDA	2	1.9	A	X-ray	48	48	software_defined_assembly	6	66	1106.8	primary	best resolution class; tie-break by coverage then PDB ID
+1722	Q7Z6J0	9TJY	1	1.774	A	X-ray	0	193	author_and_software_defined_assembly	2	42	2000.0	primary	best resolution class; tie-break by coverage then PDB ID
+1732	Q13882	8S1C	1	1.75	A	X-ray	47	47	author_and_software_defined_assembly	2	31	1938.3	primary	best resolution class; tie-break by coverage then PDB ID
+1754	P42684	3GVU	2	2.05	A	X-ray	0	47	software_defined_assembly	2	22	1078.1	primary	best resolution class; tie-break by coverage then PDB ID
+1760	Q08881	3V5L	5	1.86	A	X-ray	0	59	software_defined_assembly	2	22	1243.2	primary	best resolution class; tie-break by coverage then PDB ID
+1760	Q08881	3V8T	3	2.0	A	X-ray	0	59	software_defined_assembly	2	22	1281.1	sensitivity	eligible class but lower coverage / later PDB ID
+1760	Q08881	3V8W	3	2.27	A	X-ray	0	59	software_defined_assembly	2	22	1295.3	sensitivity	eligible class but lower coverage / later PDB ID
+1760	Q08881	4L7S	3	2.03	A	X-ray	0	59	software_defined_assembly	2	19	1323.5	sensitivity	eligible class but lower coverage / later PDB ID
+1760	Q08881	4MF1	1	2.113	A	X-ray	0	59	author_and_software_defined_assembly	2	21	1399.2	sensitivity	eligible class but lower coverage / later PDB ID
+1760	Q08881	3V5J	4	2.59	B	X-ray	0	59	software_defined_assembly	4	62	1532.3	excluded	class B while a class A structure exists
+1760	Q08881	4MF0	1	2.67	B	X-ray	0	59	author_and_software_defined_assembly	2	38	1843.5	excluded	class B while a class A structure exists
+1760	Q08881	4PP9	3	2.58	B	X-ray	0	59	software_defined_assembly	2	22	1384.6	excluded	class B while a class A structure exists
+1760	Q08881	4PPA	3	2.67	B	X-ray	0	59	software_defined_assembly	2	38	1833.4	excluded	class B while a class A structure exists
+1760	Q08881	4PPB	3	2.82	B	X-ray	0	59	software_defined_assembly	2	35	1800.5	excluded	class B while a class A structure exists
+1760	Q08881	4PPC	3	2.95	B	X-ray	0	59	software_defined_assembly	2	39	1932.7	excluded	class B while a class A structure exists
+1764	P12931	6C4S	1	1.5	A	X-ray	57	57	author_and_software_defined_assembly	2	14	1088.4	primary	best resolution class; tie-break by coverage then PDB ID
+1764	P12931	9OFX	1	1.45	A	X-ray	57	57	author_and_software_defined_assembly	4	38	1056.4	sensitivity	eligible class but lower coverage / later PDB ID
+1764	P12931	8JF3	1	2.84647631109	B	X-ray	0	57	author_defined_assembly	2	5	329.7	excluded	class B while a class A structure exists
+1767	P00519	3QRI	3	2.1	A	X-ray	0	57	software_defined_assembly	2	17	1042.5	primary	best resolution class; tie-break by coverage then PDB ID
+1767	P00519	3QRJ	3	1.82	A	X-ray	0	57	software_defined_assembly	2	13	782.8	sensitivity	eligible class but lower coverage / later PDB ID
+1767	P00519	6NPE	1	2.15	A	X-ray	0	57	author_and_software_defined_assembly	2	24	1029.0	sensitivity	eligible class but lower coverage / later PDB ID
+1767	P00519	6NPU	1	2.33	A	X-ray	0	57	author_and_software_defined_assembly	2	22	1006.8	sensitivity	eligible class but lower coverage / later PDB ID
+1767	P00519	7W7X	1	2.00000937681	A	X-ray	0	57	author_defined_assembly	2	13	633.6	sensitivity	eligible class but lower coverage / later PDB ID
+1767	P00519	7W7Y	1	2.20003021871	A	X-ray	0	57	author_defined_assembly	2	13	669.6	sensitivity	eligible class but lower coverage / later PDB ID
+1767	P00519	1OPL	3	3.42	B	X-ray	57	57	software_defined_assembly	2	32	1124.9	excluded	class B while a class A structure exists
+1772	P06239	2IIM	1	1.0	A	X-ray	57	58	author_and_software_defined_assembly	2	12	514.6	primary	best resolution class; tie-break by coverage then PDB ID
+1772	P06239	2OFV	1	2.0	A	X-ray	0	58	author_defined_assembly	2	15	643.3	sensitivity	eligible class but lower coverage / later PDB ID
+1777	P42679	3US4	2	1.5	A	X-ray	0	40	software_defined_assembly	2	14	507.6	primary	best resolution class; tie-break by coverage then PDB ID
+1778	Q06187	1B55	1	2.4	A	X-ray	0	59	author_and_software_defined_assembly	2	17	949.9	primary	best resolution class; tie-break by coverage then PDB ID
+1778	Q06187	1BTK	1	1.6	A	X-ray	0	59	author_and_software_defined_assembly	2	20	1008.7	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	1BWN	1	2.1	A	X-ray	0	59	author_and_software_defined_assembly	2	21	1122.6	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	1K2P	1	2.1	A	X-ray	0	59	author_defined_assembly	2	21	982.4	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	3P08	3	2.3	A	X-ray	0	59	software_defined_assembly	2	32	1608.1	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	5JRS	1	1.97	A	X-ray	0	59	author_defined_assembly	2	9	514.6	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	7I90	1	1.993	A	X-ray	0	59	author_and_software_defined_assembly	2	26	1117.8	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	7I91	1	1.93	A	X-ray	0	59	author_and_software_defined_assembly	2	26	1209.5	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	7I93	1	1.91	A	X-ray	0	59	software_defined_assembly	2	20	984.5	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	7I94	1	1.828	A	X-ray	0	59	author_and_software_defined_assembly	2	26	1091.0	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	7I95	1	1.991	A	X-ray	0	59	author_and_software_defined_assembly	2	28	1204.0	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	7I97	1	1.692	A	X-ray	0	59	author_and_software_defined_assembly	2	28	1101.6	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	7I98	1	2.07	A	X-ray	0	59	software_defined_assembly	2	28	1131.2	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	7I99	1	1.97	A	X-ray	0	59	author_and_software_defined_assembly	2	27	1216.2	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	7I9A	1	2.11	A	X-ray	0	59	author_and_software_defined_assembly	2	31	1261.4	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	7I9C	1	1.939	A	X-ray	0	59	software_defined_assembly	2	23	1064.0	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	7I9D	1	1.8	A	X-ray	0	59	author_and_software_defined_assembly	2	24	1143.3	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	7I9E	1	1.91	A	X-ray	0	59	software_defined_assembly	2	27	1135.7	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	7I9F	1	2.04	A	X-ray	0	59	author_and_software_defined_assembly	2	24	1173.6	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	7I9G	1	1.698	A	X-ray	0	59	author_and_software_defined_assembly	2	29	1336.1	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	7I9I	1	1.83	A	X-ray	0	59	author_and_software_defined_assembly	2	28	1154.6	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	8YVV	1	2.25	A	X-ray	0	59	author_and_software_defined_assembly	2	40	1859.0	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	9RL9	1	2.11	A	X-ray	0	59	author_defined_assembly	2	31	1261.4	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	9RMO	1	1.8	A	X-ray	0	59	author_defined_assembly	2	29	1140.6	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	9RN5	1	1.83	A	X-ray	0	59	author_defined_assembly	2	26	1091.3	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	9T0T	1	1.73	A	X-ray	0	59	software_defined_assembly	2	28	1255.7	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	9T1T	1	1.961	A	X-ray	0	59	software_defined_assembly	4	62	1507.6	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	9T1V	1	2.41	A	X-ray	0	59	author_defined_assembly	2	27	1083.6	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	9T21	1	1.869	A	X-ray	0	59	author_defined_assembly	2	28	1216.0	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	9T23	1	1.845	A	X-ray	0	59	author_defined_assembly	2	32	1297.1	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	9T3M	1	1.8	A	X-ray	0	59	author_defined_assembly	2	19	1037.4	sensitivity	eligible class but lower coverage / later PDB ID
+1778	Q06187	2Z0P	5	2.58	B	X-ray	0	59	software_defined_assembly	2	19	1077.5	excluded	class B while a class A structure exists
+1778	Q06187	5XYZ	1	2.64	B	X-ray	0	59	author_defined_assembly	2	10	765.3	excluded	class B while a class A structure exists
+1778	Q06187	7I92	1	2.633	B	X-ray	0	59	author_and_software_defined_assembly	2	26	1114.6	excluded	class B while a class A structure exists
+1778	Q06187	7I96	1	2.52	B	X-ray	0	59	author_and_software_defined_assembly	2	26	1123.4	excluded	class B while a class A structure exists
+1778	Q06187	7I9B	1	2.769	B	X-ray	0	59	software_defined_assembly	2	26	1132.7	excluded	class B while a class A structure exists
+1778	Q06187	7I9H	1	2.589	B	X-ray	0	59	author_and_software_defined_assembly	2	26	1150.5	excluded	class B while a class A structure exists
+179	P0AFG6	1SCZ	1	2.2	A	X-ray	0	23	author_and_software_defined_assembly	24	968	3922.6	primary	best resolution class; tie-break by coverage then PDB ID
+179	P0AFG6	1C4T	1	3.0	B	X-ray	0	23	author_and_software_defined_assembly	3	72	2647.4	excluded	class B while a class A structure exists
+179	P0AFG6	1E2O	1	3.0	B	X-ray	0	23	author_and_software_defined_assembly	24	872	3668.8	excluded	class B while a class A structure exists
+179	P0AFG6	6PBR	1	3.0	B	X-ray	0	23	author_and_software_defined_assembly	24	996	4243.8	excluded	class B while a class A structure exists
+179	P0AFG6	9DZ8	1	2.51	B	EM	0	23	author_and_software_defined_assembly	24	976	3935.6	excluded	class B while a class A structure exists
+179	P0AFG6	27NV	1	3.59	C	X-ray	23	23	author_and_software_defined_assembly	24	952	4029.1	excluded	resolution >3.5 A or missing (sensitivity only)
+18	P61495	1WAL	1	2.27	A	X-ray	16	16	author_and_software_defined_assembly	2	40	2103.1	primary	best resolution class; tie-break by coverage then PDB ID
+189	Q13526	1PIN	1	1.35	A	X-ray	40	40	author_defined_assembly	2	12	652.1	primary	best resolution class; tie-break by coverage then PDB ID
+189	Q13526	9INR	1	1.93	A	X-ray	40	40	author_defined_assembly	2	9	451.3	sensitivity	eligible class but lower coverage / later PDB ID
+2	P00651	1BVI	1	1.9	A	X-ray	34	34	author_defined_assembly	4	9	291.4	primary	best resolution class; tie-break by coverage then PDB ID
+2	P00651	1I0X	5	1.65	A	X-ray	34	34	software_defined_assembly	2	8	514.6	sensitivity	eligible class but lower coverage / later PDB ID
+2	P00651	5BIR	3	2.0	A	X-ray	34	34	software_defined_assembly	2	8	512.1	sensitivity	eligible class but lower coverage / later PDB ID
+202	P0ABQ4	1DDR	1	2.45	A	X-ray	50	50	author_and_software_defined_assembly	2	9	569.4	primary	best resolution class; tie-break by coverage then PDB ID
+202	P0ABQ4	1DDS	1	2.2	A	X-ray	50	50	author_defined_assembly	2	10	561.8	sensitivity	eligible class but lower coverage / later PDB ID
+202	P0ABQ4	1DHI	1	1.9	A	X-ray	50	50	author_defined_assembly	2	10	561.0	sensitivity	eligible class but lower coverage / later PDB ID
+202	P0ABQ4	1DHJ	1	1.8	A	X-ray	50	50	author_defined_assembly	2	9	556.8	sensitivity	eligible class but lower coverage / later PDB ID
+202	P0ABQ4	1DRA	1	1.9	A	X-ray	50	50	author_defined_assembly	2	9	571.1	sensitivity	eligible class but lower coverage / later PDB ID
+202	P0ABQ4	1DRB	1	1.96	A	X-ray	50	50	author_defined_assembly	2	9	567.3	sensitivity	eligible class but lower coverage / later PDB ID
+202	P0ABQ4	1DYH	1	1.9	A	X-ray	50	50	author_defined_assembly	2	9	536.5	sensitivity	eligible class but lower coverage / later PDB ID
+202	P0ABQ4	1DYI	1	1.9	A	X-ray	50	50	author_defined_assembly	2	9	550.8	sensitivity	eligible class but lower coverage / later PDB ID
+202	P0ABQ4	1DYJ	1	1.85	A	X-ray	50	50	author_defined_assembly	2	9	548.9	sensitivity	eligible class but lower coverage / later PDB ID
+202	P0ABQ4	1JOL	1	1.96	A	X-ray	50	50	author_defined_assembly	2	9	552.5	sensitivity	eligible class but lower coverage / later PDB ID
+202	P0ABQ4	1RB2	1	2.1	A	X-ray	50	50	author_defined_assembly	2	11	581.7	sensitivity	eligible class but lower coverage / later PDB ID
+202	P0ABQ4	1RB3	1	2.3	A	X-ray	50	50	author_defined_assembly	2	11	621.2	sensitivity	eligible class but lower coverage / later PDB ID
+202	P0ABQ4	1TDR	1	2.5	A	X-ray	50	50	author_defined_assembly	2	10	564.8	sensitivity	eligible class but lower coverage / later PDB ID
+202	P0ABQ4	2DRC	1	1.9	A	X-ray	50	50	author_defined_assembly	2	9	561.7	sensitivity	eligible class but lower coverage / later PDB ID
+202	P0ABQ4	3DRC	1	1.9	A	X-ray	50	50	author_defined_assembly	2	10	560.4	sensitivity	eligible class but lower coverage / later PDB ID
+202	P0ABQ4	3OCH	3	1.79	A	X-ray	50	50	author_defined_assembly	2	11	591.0	sensitivity	eligible class but lower coverage / later PDB ID
+202	P0ABQ4	4DFR	1	1.7	A	X-ray	50	50	author_defined_assembly	2	10	564.7	sensitivity	eligible class but lower coverage / later PDB ID
+202	P0ABQ4	7MQP	1	2.1	A	X-ray	50	50	author_and_software_defined_assembly	2	14	602.8	sensitivity	eligible class but lower coverage / later PDB ID
+202	P0ABQ4	7NAE	1	2.35	A	X-ray	50	50	author_and_software_defined_assembly	2	12	571.0	sensitivity	eligible class but lower coverage / later PDB ID
+202	P0ABQ4	7REB	1	1.91	A	X-ray	50	50	author_and_software_defined_assembly	2	12	608.7	sensitivity	eligible class but lower coverage / later PDB ID
+202	P0ABQ4	8VZ4	1	1.25	A	X-ray	50	50	author_defined_assembly	2	10	501.9	sensitivity	eligible class but lower coverage / later PDB ID
+202	P0ABQ4	1RD7	1	2.6	B	X-ray	50	50	author_defined_assembly	2	10	420.3	excluded	class B while a class A structure exists
+202	P0ABQ4	1RE7	1	2.6	B	X-ray	50	50	author_defined_assembly	2	9	519.7	excluded	class B while a class A structure exists
+2516	O75626	3DAL	1	1.65	A	X-ray	0	88	author_and_software_defined_assembly	2	12	824.1	primary	best resolution class; tie-break by coverage then PDB ID
+2516	O75626	9Q1G	1	3.703	C	X-ray	0	88	author_and_software_defined_assembly	8	90	848.5	excluded	resolution >3.5 A or missing (sensitivity only)
+28	P0A7Y4	7VSE	1	2.08	A	X-ray	29	29	author_and_software_defined_assembly	2	16	645.6	primary	best resolution class; tie-break by coverage then PDB ID
+28	P0A7Y4	1JL2	1	1.76	A	X-ray	10	29	author_defined_assembly	4	31	948.9	sensitivity	eligible class but lower coverage / later PDB ID
+32	P00648	1YVS	1	2.2	A	X-ray	70	70	author_and_software_defined_assembly	3	66	2776.8	primary	best resolution class; tie-break by coverage then PDB ID
+32	P00648	2F56	4	1.955	A	X-ray	70	70	software_defined_assembly	2	4	209.1	sensitivity	eligible class but lower coverage / later PDB ID
+32	P00648	3KCH	1	1.94	A	X-ray	70	70	author_defined_assembly	2	8	493.9	sensitivity	eligible class but lower coverage / later PDB ID
+365	P19515	5TGL	1	3.0	B	X-ray	13	13	author_defined_assembly	2	14	433.6	primary	best resolution class; tie-break by coverage then PDB ID
+372	O61594	5CG0	1	2.09	A	X-ray	20	20	author_and_software_defined_assembly	2	24	912.8	primary	best resolution class; tie-break by coverage then PDB ID
+39	P62593	4IBR	2	2.2	A	X-ray	9	9	software_defined_assembly	2	12	645.3	primary	best resolution class; tie-break by coverage then PDB ID
+4	P00720	139L	2	1.7	A	X-ray	112	112	software_defined_assembly	2	22	750.4	primary	best resolution class; tie-break by coverage then PDB ID
+4	P00720	1LWG	2	1.7	A	X-ray	112	112	software_defined_assembly	2	20	717.3	sensitivity	eligible class but lower coverage / later PDB ID
+4	P00720	1T8G	2	1.8	A	X-ray	112	112	software_defined_assembly	8	104	1763.7	sensitivity	eligible class but lower coverage / later PDB ID
+4	P00720	2HUK	1	2.0	A	X-ray	112	112	author_defined_assembly	2	4	192.3	sensitivity	eligible class but lower coverage / later PDB ID
+4	P00720	2HUL	1	1.8	A	X-ray	112	112	author_and_software_defined_assembly	2	10	306.1	sensitivity	eligible class but lower coverage / later PDB ID
+4	P00720	2HUM	1	2.35	A	X-ray	112	112	author_defined_assembly	2	22	865.6	sensitivity	eligible class but lower coverage / later PDB ID
+4	P00720	3FAD	2	1.2	A	X-ray	112	112	software_defined_assembly	2	20	661.7	sensitivity	eligible class but lower coverage / later PDB ID
+4	P00720	3HWL	1	1.8	A	X-ray	112	112	software_defined_assembly	2	20	743.8	sensitivity	eligible class but lower coverage / later PDB ID
+4	P00720	4EKP	3	1.64	A	X-ray	112	112	software_defined_assembly	2	24	1060.1	sensitivity	eligible class but lower coverage / later PDB ID
+4	P00720	4EKR	3	1.49	A	X-ray	112	112	software_defined_assembly	2	24	1064.1	sensitivity	eligible class but lower coverage / later PDB ID
+4	P00720	4EKS	3	1.64	A	X-ray	112	112	software_defined_assembly	2	28	1066.5	sensitivity	eligible class but lower coverage / later PDB ID
+4	P00720	4S0W	1	2.117	A	X-ray	112	112	author_defined_assembly	2	22	729.2	sensitivity	eligible class but lower coverage / later PDB ID
+4	P00720	3ODU	1	2.5	A	X-ray	111	112	author_and_software_defined_assembly	2	28	1222.4	sensitivity	eligible class but lower coverage / later PDB ID
+4	P00720	3SB5	1	2.46	A	X-ray	111	112	author_and_software_defined_assembly	3	21	605.1	sensitivity	eligible class but lower coverage / later PDB ID
+4	P00720	3SB9	1	2.45	A	X-ray	111	112	author_and_software_defined_assembly	2	20	876.2	sensitivity	eligible class but lower coverage / later PDB ID
+4	P00720	3SBB	1	1.434	A	X-ray	111	112	author_and_software_defined_assembly	4	72	1134.7	sensitivity	eligible class but lower coverage / later PDB ID
+4	P00720	4EPI	1	1.74	A	X-ray	111	112	author_defined_assembly	2	24	1741.7	sensitivity	eligible class but lower coverage / later PDB ID
+4	P00720	4IAP	3	2.3	A	X-ray	111	112	software_defined_assembly	2	22	1169.5	sensitivity	eligible class but lower coverage / later PDB ID
+4	P00720	6IIH	1	1.958	A	X-ray	111	112	author_and_software_defined_assembly	2	41	1966.4	sensitivity	eligible class but lower coverage / later PDB ID
+4	P00720	4EXM	1	2.6	B	X-ray	112	112	author_and_software_defined_assembly	2	30	1425.6	excluded	class B while a class A structure exists
+4	P00720	4TN3	1	3.1989	B	X-ray	112	112	author_and_software_defined_assembly	2	107	5034.6	excluded	class B while a class A structure exists
+4	P00720	3OE6	1	3.2	B	X-ray	111	112	author_and_software_defined_assembly	2	22	1045.8	excluded	class B while a class A structure exists
+4	P00720	3OE8	1	3.1	B	X-ray	111	112	author_and_software_defined_assembly	2	17	679.0	excluded	class B while a class A structure exists
+4	P00720	3OE9	1	3.1	B	X-ray	111	112	author_and_software_defined_assembly	2	20	971.5	excluded	class B while a class A structure exists
+4	P00720	3SB6	1	2.7	B	X-ray	111	112	author_and_software_defined_assembly	2	3	141.1	excluded	class B while a class A structure exists
+4	P00720	3SB7	1	2.7	B	X-ray	111	112	author_defined_assembly	3	15	370.5	excluded	class B while a class A structure exists
+4	P00720	3SB8	1	2.65	B	X-ray	111	112	author_and_software_defined_assembly	2	19	772.1	excluded	class B while a class A structure exists
+4	P00720	3SBA	1	2.75	B	X-ray	111	112	author_defined_assembly	6	110	1669.5	excluded	class B while a class A structure exists
+4	P00720	4DAJ	5	3.4	B	X-ray	111	112	software_defined_assembly	2	24	990.0	excluded	class B while a class A structure exists
+4	P00720	4DJH	1	2.9	B	X-ray	111	112	software_defined_assembly	2	19	1030.6	excluded	class B while a class A structure exists
+4	P00720	4DKL	1	2.8	B	X-ray	111	112	author_and_software_defined_assembly	2	38	1651.5	excluded	class B while a class A structure exists
+4	P00720	4N9N	1	2.9	B	X-ray	111	112	author_and_software_defined_assembly	2	12	798.0	excluded	class B while a class A structure exists
+4	P00720	6QAJ	1	2.901	B	X-ray	111	112	author_and_software_defined_assembly	2	155	6888.7	excluded	class B while a class A structure exists
+4	P00720	7XB5	1	3.44	B	X-ray	111	112	author_and_software_defined_assembly	2	20	1118.6	excluded	class B while a class A structure exists
+4	P00720	9Q1F	1	2.65	B	X-ray	111	112	author_and_software_defined_assembly	2	40	1507.6	excluded	class B while a class A structure exists
+4	P00720	5DSG	3	2.6	B	X-ray	74	112	software_defined_assembly	2	16	789.4	excluded	class B while a class A structure exists
+4	P00720	5ZKQ	1	2.9	B	X-ray	74	112	author_and_software_defined_assembly	2	16	709.1	excluded	class B while a class A structure exists
+4	P00720	4U14	2	3.57	C	X-ray	111	112	software_defined_assembly	2	22	1215.2	excluded	resolution >3.5 A or missing (sensitivity only)
+4	P00720	4W8F	3	3.541	C	X-ray	111	112	software_defined_assembly	2	4	866.1	excluded	resolution >3.5 A or missing (sensitivity only)
+4	P00720	5DGY	1	7.7	C	X-ray	111	112	author_defined_assembly	2	10	460.5	excluded	resolution >3.5 A or missing (sensitivity only)
+401	Q9ZAG3	1NU3	1	1.75	A	X-ray	35	35	author_and_software_defined_assembly	2	30	1582.1	primary	best resolution class; tie-break by coverage then PDB ID
+401	Q9ZAG3	1NWW	1	1.2	A	X-ray	35	35	author_and_software_defined_assembly	2	25	1558.4	sensitivity	eligible class but lower coverage / later PDB ID
+401	Q9ZAG3	4R9K	1	1.5	A	X-ray	35	35	author_and_software_defined_assembly	2	29	1487.7	sensitivity	eligible class but lower coverage / later PDB ID
+401	Q9ZAG3	4R9L	1	1.8	A	X-ray	35	35	author_and_software_defined_assembly	2	28	1566.9	sensitivity	eligible class but lower coverage / later PDB ID
+401	Q9ZAG3	4XBT	1	1.7	A	X-ray	35	35	author_and_software_defined_assembly	2	29	1623.1	sensitivity	eligible class but lower coverage / later PDB ID
+401	Q9ZAG3	4XBX	1	1.53	A	X-ray	35	35	author_and_software_defined_assembly	2	30	1624.7	sensitivity	eligible class but lower coverage / later PDB ID
+401	Q9ZAG3	4XBY	1	2.3	A	X-ray	35	35	author_and_software_defined_assembly	2	22	1474.7	sensitivity	eligible class but lower coverage / later PDB ID
+401	Q9ZAG3	4XDV	1	2.25	A	X-ray	35	35	author_and_software_defined_assembly	2	23	1475.2	sensitivity	eligible class but lower coverage / later PDB ID
+401	Q9ZAG3	4XDW	1	2.05	A	X-ray	35	35	software_defined_assembly	2	23	1494.2	sensitivity	eligible class but lower coverage / later PDB ID
+401	Q9ZAG3	5CF1	1	2.242	A	X-ray	35	35	author_and_software_defined_assembly	2	21	1483.5	sensitivity	eligible class but lower coverage / later PDB ID
+401	Q9ZAG3	5CK6	1	2.5	A	X-ray	35	35	author_and_software_defined_assembly	2	33	1637.2	sensitivity	eligible class but lower coverage / later PDB ID
+401	Q9ZAG3	5GKW	3	2.01	A	X-ray	35	35	software_defined_assembly	2	20	1478.6	sensitivity	eligible class but lower coverage / later PDB ID
+401	Q9ZAG3	5JPP	1	2.5	A	X-ray	35	35	author_and_software_defined_assembly	2	6	544.9	sensitivity	eligible class but lower coverage / later PDB ID
+401	Q9ZAG3	5JPU	1	1.5	A	X-ray	35	35	author_and_software_defined_assembly	2	7	537.6	sensitivity	eligible class but lower coverage / later PDB ID
+401	Q9ZAG3	5YNG	1	2.497	A	X-ray	35	35	author_and_software_defined_assembly	2	31	1615.3	sensitivity	eligible class but lower coverage / later PDB ID
+401	Q9ZAG3	5YQT	1	2.3	A	X-ray	35	35	author_and_software_defined_assembly	2	21	1501.2	sensitivity	eligible class but lower coverage / later PDB ID
+401	Q9ZAG3	7VWD	1	2.153	A	X-ray	35	35	author_and_software_defined_assembly	2	30	1578.1	sensitivity	eligible class but lower coverage / later PDB ID
+401	Q9ZAG3	7VWM	1	1.98	A	X-ray	35	35	author_and_software_defined_assembly	2	32	1602.6	sensitivity	eligible class but lower coverage / later PDB ID
+401	Q9ZAG3	7VX2	1	2.485	A	X-ray	35	35	author_and_software_defined_assembly	2	30	1529.0	sensitivity	eligible class but lower coverage / later PDB ID
+401	Q9ZAG3	7XEE	1	1.877	A	X-ray	35	35	author_and_software_defined_assembly	2	30	1523.4	sensitivity	eligible class but lower coverage / later PDB ID
+401	Q9ZAG3	7XEF	1	1.816	A	X-ray	35	35	author_and_software_defined_assembly	2	29	1548.4	sensitivity	eligible class but lower coverage / later PDB ID
+401	Q9ZAG3	5CF2	1	3.0	B	X-ray	35	35	author_and_software_defined_assembly	2	26	1570.8	excluded	class B while a class A structure exists
+401	Q9ZAG3	5CLK	1	2.701	B	X-ray	35	35	author_and_software_defined_assembly	2	26	1604.7	excluded	class B while a class A structure exists
+45	P06241	1SHF	1	1.9	A	X-ray	59	61	author_defined_assembly	4	16	384.0	primary	best resolution class; tie-break by coverage then PDB ID
+45	P06241	4U17	1	1.99	A	X-ray	0	61	author_and_software_defined_assembly	2	46	2390.9	sensitivity	eligible class but lower coverage / later PDB ID
+492	P62942	1A7X	1	2.0	A	X-ray	38	38	author_defined_assembly	2	13	630.8	primary	best resolution class; tie-break by coverage then PDB ID
+492	P62942	1BKF	1	1.6	A	X-ray	38	38	author_defined_assembly	2	10	644.3	sensitivity	eligible class but lower coverage / later PDB ID
+492	P62942	1BL4	1	1.9	A	X-ray	38	38	author_defined_assembly	2	3	222.3	sensitivity	eligible class but lower coverage / later PDB ID
+492	P62942	1D6O	3	1.85	A	X-ray	38	38	software_defined_assembly	2	8	454.0	sensitivity	eligible class but lower coverage / later PDB ID
+492	P62942	1D7H	3	1.9	A	X-ray	38	38	software_defined_assembly	2	8	473.4	sensitivity	eligible class but lower coverage / later PDB ID
+492	P62942	1D7I	3	1.9	A	X-ray	38	38	software_defined_assembly	2	10	472.1	sensitivity	eligible class but lower coverage / later PDB ID
+492	P62942	1D7J	3	1.85	A	X-ray	38	38	software_defined_assembly	2	8	452.5	sensitivity	eligible class but lower coverage / later PDB ID
+492	P62942	1EYM	1	2.0	A	X-ray	38	38	author_and_software_defined_assembly	2	20	752.3	sensitivity	eligible class but lower coverage / later PDB ID
+492	P62942	1FKD	1	1.72	A	X-ray	38	38	author_and_software_defined_assembly	2	8	648.0	sensitivity	eligible class but lower coverage / later PDB ID
+492	P62942	1FKF	1	1.7	A	X-ray	38	38	author_defined_assembly	2	8	596.6	sensitivity	eligible class but lower coverage / later PDB ID
+492	P62942	1FKI	1	2.2	A	X-ray	38	38	author_defined_assembly	2	6	337.8	sensitivity	eligible class but lower coverage / later PDB ID
+492	P62942	1FKJ	1	1.7	A	X-ray	38	38	author_and_software_defined_assembly	2	8	598.8	sensitivity	eligible class but lower coverage / later PDB ID
+492	P62942	1QPF	1	2.5	A	X-ray	38	38	author_defined_assembly	2	11	423.2	sensitivity	eligible class but lower coverage / later PDB ID
+492	P62942	2FKE	1	1.72	A	X-ray	38	38	author_and_software_defined_assembly	2	10	642.9	sensitivity	eligible class but lower coverage / later PDB ID
+492	P62942	8X6P	1	1.05	A	X-ray	38	38	author_and_software_defined_assembly	2	8	462.4	sensitivity	eligible class but lower coverage / later PDB ID
+492	P62942	1QPL	1	2.9	B	X-ray	38	38	author_defined_assembly	2	6	520.6	excluded	class B while a class A structure exists
+493	Q8WZ42	2J8H	1	1.99	A	X-ray	0	9	software_defined_assembly	4	92	1902.8	primary	best resolution class; tie-break by coverage then PDB ID
+493	Q8WZ42	5JDJ	1	1.738	A	X-ray	0	9	author_defined_assembly	2	14	614.7	sensitivity	eligible class but lower coverage / later PDB ID
+493	Q8WZ42	6HCI	1	2.12	A	X-ray	0	9	author_and_software_defined_assembly	4	45	789.7	sensitivity	eligible class but lower coverage / later PDB ID
+493	Q8WZ42	8OIY	1	2.1	A	X-ray	0	9	author_defined_assembly	6	78	1206.3	sensitivity	eligible class but lower coverage / later PDB ID
+5	P61626	1CKG	1	2.2	A	X-ray	65	65	author_defined_assembly	2	7	365.7	primary	best resolution class; tie-break by coverage then PDB ID
+5	P61626	3LN2	1	2.037	A	X-ray	65	65	author_defined_assembly	2	14	445.1	sensitivity	eligible class but lower coverage / later PDB ID
+5	P61626	5LVK	1	2.491	A	X-ray	65	65	author_and_software_defined_assembly	2	11	477.9	sensitivity	eligible class but lower coverage / later PDB ID
+5	P61626	4R0P	1	1.52	A	X-ray	4	65	author_defined_assembly	10	15	567.2	sensitivity	eligible class but lower coverage / later PDB ID
+5	P61626	8R4A	1	2.8	B	EM	65	65	author_and_software_defined_assembly	9	897	10113.2	excluded	class B while a class A structure exists
+513	P00509	1AAW	1	2.4	A	X-ray	15	15	author_and_software_defined_assembly	2	58	3169.1	primary	best resolution class; tie-break by coverage then PDB ID
+513	P00509	1AHE	1	2.3	A	X-ray	15	15	author_and_software_defined_assembly	2	64	3275.6	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1AHF	1	2.3	A	X-ray	15	15	author_and_software_defined_assembly	2	67	3251.0	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1AHG	1	2.5	A	X-ray	15	15	author_defined_assembly	2	69	3419.4	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1AHX	1	2.0	A	X-ray	15	15	author_and_software_defined_assembly	2	70	3430.3	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1AHY	1	2.3	A	X-ray	15	15	author_and_software_defined_assembly	2	69	3377.8	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1AIA	1	2.2	A	X-ray	15	15	author_and_software_defined_assembly	2	63	3133.4	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1AIC	1	2.4	A	X-ray	15	15	author_and_software_defined_assembly	2	60	3114.5	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1AMQ	1	2.2	A	X-ray	15	15	author_and_software_defined_assembly	2	62	3192.0	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1AMR	1	2.1	A	X-ray	15	15	author_and_software_defined_assembly	2	68	3235.8	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1ARG	1	2.2	A	X-ray	15	15	author_and_software_defined_assembly	2	66	3338.4	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1ARH	1	2.3	A	X-ray	15	15	author_and_software_defined_assembly	2	64	3184.5	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1ARI	1	2.3	A	X-ray	15	15	author_and_software_defined_assembly	2	65	3395.1	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1ARS	1	1.8	A	X-ray	15	15	author_and_software_defined_assembly	2	62	3009.3	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1ART	1	1.8	A	X-ray	15	15	author_and_software_defined_assembly	2	66	3202.0	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1ASA	1	2.4	A	X-ray	15	15	author_and_software_defined_assembly	2	66	3279.6	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1ASC	1	2.4	A	X-ray	15	15	author_and_software_defined_assembly	2	54	3185.3	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1ASD	1	2.2	A	X-ray	15	15	author_and_software_defined_assembly	2	66	3347.3	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1ASE	1	2.5	A	X-ray	15	15	author_and_software_defined_assembly	2	64	3239.7	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1ASM	1	2.35	A	X-ray	15	15	author_and_software_defined_assembly	2	65	3378.6	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1ASN	1	2.5	A	X-ray	15	15	author_and_software_defined_assembly	2	63	3160.4	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1B4X	1	2.45	A	X-ray	15	15	author_and_software_defined_assembly	2	66	3230.8	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1BQA	1	2.1	A	X-ray	15	15	author_and_software_defined_assembly	2	61	3085.8	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1BQD	1	2.1	A	X-ray	15	15	author_and_software_defined_assembly	2	61	3140.2	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1C9C	1	2.4	A	X-ray	15	15	author_and_software_defined_assembly	2	62	3157.5	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1CQ7	1	2.4	A	X-ray	15	15	author_and_software_defined_assembly	2	64	3288.9	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1CQ8	1	2.4	A	X-ray	15	15	author_and_software_defined_assembly	2	64	3265.3	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1CZC	1	2.5	A	X-ray	15	15	author_and_software_defined_assembly	2	68	3266.4	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1CZE	1	2.4	A	X-ray	15	15	author_and_software_defined_assembly	2	66	3248.9	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1G4V	1	2.0	A	X-ray	15	15	author_and_software_defined_assembly	2	62	3049.5	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1G4X	1	2.2	A	X-ray	15	15	author_and_software_defined_assembly	2	60	3050.4	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1G7W	1	2.2	A	X-ray	15	15	author_and_software_defined_assembly	2	66	3076.1	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1G7X	1	2.2	A	X-ray	15	15	author_and_software_defined_assembly	2	62	3079.9	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1IX6	1	2.2	A	X-ray	15	15	author_and_software_defined_assembly	2	70	3104.9	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1IX7	1	2.2	A	X-ray	15	15	author_and_software_defined_assembly	2	64	3158.8	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1IX8	1	2.2	A	X-ray	15	15	author_and_software_defined_assembly	2	68	3166.3	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1QIR	1	2.2	A	X-ray	15	15	software_defined_assembly	2	64	3259.3	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1QIS	1	1.9	A	X-ray	15	15	software_defined_assembly	2	64	3265.7	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1QIT	1	1.9	A	X-ray	15	15	software_defined_assembly	2	64	3239.2	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1SPA	1	2.0	A	X-ray	15	15	author_and_software_defined_assembly	2	66	3098.3	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1TOE	1	2.0	A	X-ray	15	15	author_and_software_defined_assembly	2	72	3168.7	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1TOG	1	2.31	A	X-ray	15	15	author_and_software_defined_assembly	2	67	3289.0	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1TOI	1	1.9	A	X-ray	15	15	author_and_software_defined_assembly	2	68	3203.5	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1TOJ	1	1.9	A	X-ray	15	15	author_and_software_defined_assembly	2	70	3393.9	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1TOK	1	1.85	A	X-ray	15	15	author_and_software_defined_assembly	2	64	3285.7	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1X28	1	2.4	A	X-ray	15	15	author_and_software_defined_assembly	2	67	3251.2	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1X29	1	2.2	A	X-ray	15	15	author_and_software_defined_assembly	2	67	3268.0	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1X2A	1	2.2	A	X-ray	15	15	author_and_software_defined_assembly	2	64	3247.5	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1YOO	1	2.4	A	X-ray	15	15	author_and_software_defined_assembly	2	62	3247.0	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	2D5Y	1	1.98	A	X-ray	15	15	author_and_software_defined_assembly	2	64	3248.9	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	2D61	1	2.01	A	X-ray	15	15	author_and_software_defined_assembly	2	68	3242.5	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	2D63	1	2.05	A	X-ray	15	15	author_and_software_defined_assembly	2	72	3270.4	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	2D64	1	2.05	A	X-ray	15	15	author_and_software_defined_assembly	2	70	3244.2	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	2D65	1	2.3	A	X-ray	15	15	author_and_software_defined_assembly	2	68	3249.4	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	2D66	1	2.18	A	X-ray	15	15	author_and_software_defined_assembly	2	70	3228.1	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	2Q7W	1	1.4	A	X-ray	15	15	author_and_software_defined_assembly	2	58	2787.5	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	2QA3	1	1.75	A	X-ray	15	15	author_and_software_defined_assembly	2	58	2801.9	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	2QB2	1	1.7	A	X-ray	15	15	author_and_software_defined_assembly	2	58	2804.1	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	2QB3	1	1.45	A	X-ray	15	15	author_and_software_defined_assembly	2	58	2789.5	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	2QBT	1	1.75	A	X-ray	15	15	author_and_software_defined_assembly	2	64	2928.6	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	3QN6	1	1.79	A	X-ray	15	15	author_and_software_defined_assembly	2	62	2974.9	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	3QPG	1	1.79	A	X-ray	15	15	author_and_software_defined_assembly	2	64	3210.1	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	3ZZJ	1	2.5	A	X-ray	15	15	software_defined_assembly	2	60	3003.8	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	3ZZK	1	1.78	A	X-ray	15	15	software_defined_assembly	2	60	3102.2	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	4A00	1	2.34	A	X-ray	15	15	software_defined_assembly	2	62	3010.0	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	4DBC	1	1.5	A	X-ray	15	15	author_and_software_defined_assembly	2	62	3213.1	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	4F5F	1	2.25	A	X-ray	15	15	author_and_software_defined_assembly	2	64	3129.4	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	4F5G	1	1.67	A	X-ray	15	15	author_and_software_defined_assembly	2	70	3150.4	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	4F5H	1	1.6	A	X-ray	15	15	author_and_software_defined_assembly	2	62	3051.0	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	4F5I	1	2.2	A	X-ray	15	15	author_and_software_defined_assembly	2	71	3254.4	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	4F5J	1	1.954	A	X-ray	15	15	author_and_software_defined_assembly	2	67	3148.8	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	4F5K	1	2.2	A	X-ray	15	15	author_and_software_defined_assembly	2	71	3126.3	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	4F5L	1	1.4	A	X-ray	15	15	author_and_software_defined_assembly	2	66	3121.1	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	4F5M	1	1.65	A	X-ray	15	15	author_and_software_defined_assembly	2	65	2979.6	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	5EAA	1	2.4	A	X-ray	15	15	author_and_software_defined_assembly	2	60	3140.1	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	5T4L	1	1.53	A	X-ray	15	15	author_and_software_defined_assembly	2	62	2953.8	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	5VWQ	1	1.8	A	X-ray	15	15	author_and_software_defined_assembly	2	62	2926.6	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	5VWR	1	1.72	A	X-ray	15	15	author_and_software_defined_assembly	2	66	3238.1	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	8E9C	1	2.18	A	X-ray	15	15	author_and_software_defined_assembly	2	69	3267.5	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	8E9D	1	1.37	A	X-ray	15	15	author_and_software_defined_assembly	2	74	3473.9	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	8E9J	1	2.09	A	X-ray	15	15	author_and_software_defined_assembly	2	65	3380.2	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	8E9K	1	1.83	A	X-ray	15	15	author_and_software_defined_assembly	2	72	3435.8	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	8E9L	1	2.31	A	X-ray	15	15	author_and_software_defined_assembly	2	69	3241.1	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	8E9M	1	1.76	A	X-ray	15	15	author_and_software_defined_assembly	2	69	3343.3	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	8E9N	1	1.88	A	X-ray	15	15	author_and_software_defined_assembly	2	69	3485.9	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	8E9O	1	1.96	A	X-ray	15	15	author_and_software_defined_assembly	2	73	3546.2	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	8E9P	1	2.08	A	X-ray	15	15	author_and_software_defined_assembly	2	68	3328.7	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	8E9Q	1	1.8	A	X-ray	15	15	author_and_software_defined_assembly	2	75	3519.0	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	8E9R	1	1.9	A	X-ray	15	15	author_and_software_defined_assembly	2	74	3399.9	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	8E9S	1	2.0	A	X-ray	15	15	author_and_software_defined_assembly	2	70	3435.5	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	8E9T	1	2.13	A	X-ray	15	15	author_and_software_defined_assembly	2	65	3258.0	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	8E9U	1	1.94	A	X-ray	15	15	author_and_software_defined_assembly	2	67	3300.8	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	8E9V	1	2.01	A	X-ray	15	15	author_and_software_defined_assembly	2	66	3296.5	sensitivity	eligible class but lower coverage / later PDB ID
+513	P00509	1AAM	1	2.8	B	X-ray	15	15	author_and_software_defined_assembly	2	68	3202.0	excluded	class B while a class A structure exists
+513	P00509	1AIB	1	2.8	B	X-ray	15	15	author_and_software_defined_assembly	2	61	3117.1	excluded	class B while a class A structure exists
+513	P00509	1AMS	1	2.7	B	X-ray	15	15	author_and_software_defined_assembly	2	56	3131.8	excluded	class B while a class A structure exists
+513	P00509	1ASB	1	2.6	B	X-ray	15	15	author_and_software_defined_assembly	2	66	3260.7	excluded	class B while a class A structure exists
+513	P00509	1ASF	1	2.8	B	X-ray	15	15	author_and_software_defined_assembly	2	58	3122.4	excluded	class B while a class A structure exists
+513	P00509	1ASG	1	2.8	B	X-ray	15	15	author_and_software_defined_assembly	2	62	3244.7	excluded	class B while a class A structure exists
+513	P00509	1ASL	1	2.6	B	X-ray	15	15	author_and_software_defined_assembly	2	64	3323.8	excluded	class B while a class A structure exists
+513	P00509	1CQ6	1	2.7	B	X-ray	15	15	author_and_software_defined_assembly	2	64	3188.3	excluded	class B while a class A structure exists
+513	P00509	2AAT	1	2.8	B	X-ray	15	15	author_and_software_defined_assembly	2	62	3150.7	excluded	class B while a class A structure exists
+513	P00509	2D7Y	1	2.66	B	X-ray	15	15	author_and_software_defined_assembly	2	60	3155.6	excluded	class B while a class A structure exists
+513	P00509	2D7Z	1	2.65	B	X-ray	15	15	author_and_software_defined_assembly	2	68	3218.2	excluded	class B while a class A structure exists
+513	P00509	3AAT	1	2.8	B	X-ray	15	15	author_and_software_defined_assembly	2	58	3149.7	excluded	class B while a class A structure exists
+5514	Q96PU5	2ONI	1	2.2	A	X-ray	0	174	author_and_software_defined_assembly	2	44	2098.9	primary	best resolution class; tie-break by coverage then PDB ID
+5568	P53671	4TPT	1	2.6	B	X-ray	0	200	author_and_software_defined_assembly	2	41	2279.8	primary	best resolution class; tie-break by coverage then PDB ID
+5568	P53671	8S3X	1	2.59	B	X-ray	0	200	author_defined_assembly	2	30	934.0	sensitivity	eligible class but lower coverage / later PDB ID
+5587	Q7RTP6	5SZG	1	2.7	B	X-ray	0	59	author_and_software_defined_assembly	2	28	1249.3	primary	best resolution class; tie-break by coverage then PDB ID
+56	P05798	1GMP	1	1.7	A	X-ray	52	52	author_defined_assembly	2	4	181.8	primary	best resolution class; tie-break by coverage then PDB ID
+56	P05798	1GMR	1	1.77	A	X-ray	52	52	author_defined_assembly	2	4	211.4	sensitivity	eligible class but lower coverage / later PDB ID
+56	P05798	1RGE	1	1.15	A	X-ray	52	52	author_defined_assembly	2	4	184.1	sensitivity	eligible class but lower coverage / later PDB ID
+56	P05798	1RGF	1	1.2	A	X-ray	52	52	author_defined_assembly	2	4	221.5	sensitivity	eligible class but lower coverage / later PDB ID
+56	P05798	1RGG	1	1.2	A	X-ray	52	52	author_defined_assembly	2	4	226.6	sensitivity	eligible class but lower coverage / later PDB ID
+56	P05798	1RGH	1	1.2	A	X-ray	52	52	author_defined_assembly	2	4	200.3	sensitivity	eligible class but lower coverage / later PDB ID
+56	P05798	4GHO	1	1.1	A	X-ray	52	52	author_and_software_defined_assembly	2	8	319.6	sensitivity	eligible class but lower coverage / later PDB ID
+56	P05798	4J5G	3	1.31	A	X-ray	52	52	software_defined_assembly	2	8	275.3	sensitivity	eligible class but lower coverage / later PDB ID
+56	P05798	4J5K	3	1.23	A	X-ray	52	52	software_defined_assembly	2	8	333.8	sensitivity	eligible class but lower coverage / later PDB ID
+5637	O96028	5VC8	1	1.8	A	X-ray	0	90	software_defined_assembly	2	21	1001.9	primary	best resolution class; tie-break by coverage then PDB ID
+5637	O96028	7LMT	1	2.27	A	X-ray	0	90	author_defined_assembly	8	135	1498.2	sensitivity	eligible class but lower coverage / later PDB ID
+5637	O96028	7MDN	1	2.42	A	X-ray	0	90	author_and_software_defined_assembly	8	138	1499.3	sensitivity	eligible class but lower coverage / later PDB ID
+5637	O96028	9KN9	1	2.0	A	X-ray	0	90	author_and_software_defined_assembly	2	19	904.2	sensitivity	eligible class but lower coverage / later PDB ID
+5637	O96028	9KNA	1	2.92	B	X-ray	0	90	author_and_software_defined_assembly	2	17	793.3	excluded	class B while a class A structure exists
+5703	P21709	2K1K	1		C	NMR	0	64	author_defined_assembly	2	16	543.4	primary	best resolution class; tie-break by coverage then PDB ID
+5703	P21709	2K1L	1		C	NMR	0	64	author_defined_assembly	2	11	386.3	excluded	resolution >3.5 A or missing (sensitivity only)
+5706	P29317	3C8X	1	1.95	A	X-ray	0	64	author_and_software_defined_assembly	2	30	1559.0	primary	best resolution class; tie-break by coverage then PDB ID
+5706	P29317	3FL7	1	2.5	A	X-ray	0	64	author_defined_assembly	2	22	822.7	sensitivity	eligible class but lower coverage / later PDB ID
+5706	P29317	4PDO	1	2.104	A	X-ray	0	64	author_and_software_defined_assembly	2	9	427.3	sensitivity	eligible class but lower coverage / later PDB ID
+5706	P29317	5EK7	1	1.901	A	X-ray	0	64	author_and_software_defined_assembly	2	23	1048.3	sensitivity	eligible class but lower coverage / later PDB ID
+5706	P29317	3HPN	7	2.52	B	X-ray	0	64	software_defined_assembly	2	24	1299.2	excluded	class B while a class A structure exists
+5706	P29317	2K9Y	1		C	NMR	0	64	author_defined_assembly	2	12	552.7	excluded	resolution >3.5 A or missing (sensitivity only)
+5715	P29323	1B4F	1	1.95	A	X-ray	64	64	author_defined_assembly	4	39	1278.8	primary	best resolution class; tie-break by coverage then PDB ID
+5775	Q96LT4	8IJR	1	3.29	B	EM	65	65	author_defined_assembly	6	54	1161.2	primary	best resolution class; tie-break by coverage then PDB ID
+5775	Q96LT4	8IJQ	1	3.45	B	EM	0	65	author_defined_assembly	6	42	1199.5	sensitivity	eligible class but lower coverage / later PDB ID
+5775	Q96LT4	8W9Y	1	3.5	B	EM	0	65	author_defined_assembly	6	47	1155.6	sensitivity	eligible class but lower coverage / later PDB ID
+5775	Q96LT4	8W9W	1	3.74	C	EM	0	65	author_defined_assembly	6	57	1242.8	excluded	resolution >3.5 A or missing (sensitivity only)
+6	P00698	2HU1	2	1.63	A	X-ray	33	33	software_defined_assembly	2	8	562.6	primary	best resolution class; tie-break by coverage then PDB ID
+6	P00698	2HU3	2	1.3	A	X-ray	33	33	software_defined_assembly	2	8	573.1	sensitivity	eligible class but lower coverage / later PDB ID
+6	P00698	3P66	2	1.36	A	X-ray	33	33	software_defined_assembly	2	8	558.8	sensitivity	eligible class but lower coverage / later PDB ID
+6	P00698	3TMU	2	1.9	A	X-ray	33	33	software_defined_assembly	2	8	564.1	sensitivity	eligible class but lower coverage / later PDB ID
+6	P00698	3TMV	2	1.9	A	X-ray	33	33	software_defined_assembly	2	8	564.4	sensitivity	eligible class but lower coverage / later PDB ID
+6	P00698	3TMW	2	1.9	A	X-ray	33	33	software_defined_assembly	2	10	570.4	sensitivity	eligible class but lower coverage / later PDB ID
+6	P00698	3TMX	2	1.9	A	X-ray	33	33	software_defined_assembly	2	10	571.2	sensitivity	eligible class but lower coverage / later PDB ID
+6	P00698	3WU7	2	2.0	A	X-ray	33	33	software_defined_assembly	2	10	393.2	sensitivity	eligible class but lower coverage / later PDB ID
+6	P00698	3WU8	2	2.0	A	X-ray	33	33	software_defined_assembly	2	10	383.7	sensitivity	eligible class but lower coverage / later PDB ID
+6	P00698	3WU9	2	2.0	A	X-ray	33	33	software_defined_assembly	2	10	389.4	sensitivity	eligible class but lower coverage / later PDB ID
+6	P00698	3WUA	2	2.0	A	X-ray	33	33	software_defined_assembly	2	10	386.1	sensitivity	eligible class but lower coverage / later PDB ID
+6	P00698	4B1A	1	1.67	A	X-ray	33	33	author_and_software_defined_assembly	2	8	550.6	sensitivity	eligible class but lower coverage / later PDB ID
+6	P00698	4LYB	2	1.21	A	X-ray	33	33	software_defined_assembly	2	10	559.3	sensitivity	eligible class but lower coverage / later PDB ID
+6	P00698	4LYC	2	1.35	A	X-ray	33	33	software_defined_assembly	2	8	558.4	sensitivity	eligible class but lower coverage / later PDB ID
+6	P00698	4PHI	2	1.811	A	X-ray	33	33	author_and_software_defined_assembly	4	40	1104.5	sensitivity	eligible class but lower coverage / later PDB ID
+6	P00698	5KKI	2	1.7	A	X-ray	33	33	software_defined_assembly	2	8	556.3	sensitivity	eligible class but lower coverage / later PDB ID
+6	P00698	5YKY	1	1.88	A	X-ray	33	33	author_and_software_defined_assembly	2	8	570.4	sensitivity	eligible class but lower coverage / later PDB ID
+6	P00698	8PTE	1	1.797	A	X-ray	33	33	author_defined_assembly	2	4	353.6	sensitivity	eligible class but lower coverage / later PDB ID
+6	P00698	9EX0	1	1.45	A	X-ray	33	33	author_defined_assembly	2	6	302.8	sensitivity	eligible class but lower coverage / later PDB ID
+6	P00698	9EX1	1	1.785	A	X-ray	33	33	author_defined_assembly	2	0	-0.0	sensitivity	eligible class but lower coverage / later PDB ID
+6	P00698	9EX2	1	1.172	A	X-ray	33	33	author_defined_assembly	2	0	0.0	sensitivity	eligible class but lower coverage / later PDB ID
+6	P00698	9I8L	1	1.831	A	X-ray	33	33	author_defined_assembly	2	6	368.4	sensitivity	eligible class but lower coverage / later PDB ID
+6	P00698	9XUA	1	1.4	A	X-ray	33	33	author_and_software_defined_assembly	2	14	439.2	sensitivity	eligible class but lower coverage / later PDB ID
+6	P00698	9J0L	1	2.29	A	EM	32	33	author_defined_assembly	26	110	nan	sensitivity	eligible class but lower coverage / later PDB ID
+6	P00698	9J0M	1	3.21	B	EM	32	33	author_defined_assembly	18	110	nan	excluded	class B while a class A structure exists
+633	P15917	1J7N	1	2.3	A	X-ray	21	21	author_and_software_defined_assembly	2	18	1244.9	primary	best resolution class; tie-break by coverage then PDB ID
+641	P38398	2ING	2	3.6	C	X-ray	18	18	software_defined_assembly	2	18	752.7	primary	best resolution class; tie-break by coverage then PDB ID
+643	Q6RYA0	1XKL	1	2.0	A	X-ray	35	35	author_defined_assembly	4	55	1163.9	primary	best resolution class; tie-break by coverage then PDB ID
+643	Q6RYA0	1Y7I	1	2.1	A	X-ray	35	35	author_and_software_defined_assembly	2	20	859.5	sensitivity	eligible class but lower coverage / later PDB ID
+643	Q6RYA0	1Y7H	1	2.52	B	X-ray	35	35	author_and_software_defined_assembly	2	18	859.6	excluded	class B while a class A structure exists
+6983	Q12923	5GLJ	1	1.6	A	X-ray	84	410	author_and_software_defined_assembly	4	51	1374.0	primary	best resolution class; tie-break by coverage then PDB ID
+6983	Q12923	3LNX	1	1.642	A	X-ray	83	410	author_defined_assembly	6	95	1364.6	sensitivity	eligible class but lower coverage / later PDB ID
+6993	P29074	2VPH	1	1.9	A	X-ray	85	85	author_and_software_defined_assembly	2	8	598.1	primary	best resolution class; tie-break by coverage then PDB ID
+7	P00929	6OSO	1	1.75	A	X-ray	7	7	software_defined_assembly	2	28	1199.4	primary	best resolution class; tie-break by coverage then PDB ID
+7	P00929	7A20	1	2.5	A	X-ray	7	7	author_and_software_defined_assembly	4	93	2115.9	sensitivity	eligible class but lower coverage / later PDB ID
+7027	O14936	1KWA	3	1.93	A	X-ray	82	82	software_defined_assembly	4	30	1088.6	primary	best resolution class; tie-break by coverage then PDB ID
+7062	Q8TBB1	3B76	1	1.75	A	X-ray	84	332	software_defined_assembly	2	27	1568.8	primary	best resolution class; tie-break by coverage then PDB ID
+7062	Q8TBB1	5H7R	1	1.7	A	X-ray	0	332	author_and_software_defined_assembly	2	12	717.3	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	4D1N	1	2.03	A	X-ray	0	80	author_and_software_defined_assembly	4	151	3587.5	primary	best resolution class; tie-break by coverage then PDB ID
+7083	P29475	4UCH	1	2.2	A	X-ray	0	80	author_and_software_defined_assembly	2	58	2711.8	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	4UH5	1	1.983	A	X-ray	0	80	author_and_software_defined_assembly	2	61	2753.1	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	4UH6	1	1.98	A	X-ray	0	80	author_and_software_defined_assembly	2	60	2724.6	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	4V3U	1	2.3	A	X-ray	0	80	author_and_software_defined_assembly	4	144	3524.9	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5ADF	1	1.966	A	X-ray	0	80	author_and_software_defined_assembly	2	60	2731.7	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5ADG	1	1.982	A	X-ray	0	80	author_and_software_defined_assembly	2	58	2722.6	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5ADI	1	2.2	A	X-ray	0	80	author_and_software_defined_assembly	2	59	2731.1	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5FVU	1	2.224	A	X-ray	0	80	author_and_software_defined_assembly	2	56	2767.0	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5FVV	1	2.05	A	X-ray	0	80	author_and_software_defined_assembly	2	59	2754.6	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5FVW	1	2.2	A	X-ray	0	80	author_and_software_defined_assembly	2	57	2743.0	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5FVX	1	2.3	A	X-ray	0	80	author_and_software_defined_assembly	2	57	2754.2	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5UO1	1	1.9	A	X-ray	0	80	author_and_software_defined_assembly	2	60	2726.8	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5UO2	1	1.947	A	X-ray	0	80	author_and_software_defined_assembly	2	58	2730.6	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5UO3	1	2.2	A	X-ray	0	80	author_and_software_defined_assembly	2	57	2687.1	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5UO4	1	2.0	A	X-ray	0	80	author_and_software_defined_assembly	2	59	2696.2	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5UO5	1	2.0	A	X-ray	0	80	author_and_software_defined_assembly	2	58	2694.6	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5UO6	1	1.96	A	X-ray	0	80	author_and_software_defined_assembly	2	52	2720.4	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5UO7	1	2.06	A	X-ray	0	80	author_and_software_defined_assembly	2	55	2707.1	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5VUV	1	1.983	A	X-ray	0	80	author_and_software_defined_assembly	2	56	2724.5	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5VUW	1	2.03	A	X-ray	0	80	author_and_software_defined_assembly	2	59	2763.8	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5VUX	1	2.3	A	X-ray	0	80	author_and_software_defined_assembly	2	60	2729.2	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5VUY	1	2.154	A	X-ray	0	80	author_and_software_defined_assembly	2	57	2683.6	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5VUZ	1	1.97	A	X-ray	0	80	author_and_software_defined_assembly	2	60	2723.9	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5VV0	1	1.8	A	X-ray	0	80	author_and_software_defined_assembly	2	61	2660.3	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5VV1	1	1.95	A	X-ray	0	80	author_and_software_defined_assembly	2	60	2674.3	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5VV2	1	2.0	A	X-ray	0	80	author_and_software_defined_assembly	2	59	2749.1	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5VV3	1	2.18	A	X-ray	0	80	author_and_software_defined_assembly	2	59	2698.9	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5VV4	1	2.1	A	X-ray	0	80	author_and_software_defined_assembly	2	60	2714.1	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	5VV5	1	2.15	A	X-ray	0	80	author_and_software_defined_assembly	2	53	2637.9	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6AUY	1	1.92	A	X-ray	0	80	author_and_software_defined_assembly	2	56	2716.8	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6AUZ	1	2.0	A	X-ray	0	80	author_and_software_defined_assembly	2	58	2737.6	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6AV0	1	1.996	A	X-ray	0	80	author_and_software_defined_assembly	2	58	2737.4	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6AV1	1	2.45	A	X-ray	0	80	author_and_software_defined_assembly	2	61	2736.6	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6AV2	1	2.1	A	X-ray	0	80	author_and_software_defined_assembly	2	60	2720.2	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6AV3	1	1.95	A	X-ray	0	80	author_and_software_defined_assembly	2	60	2740.8	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6AV4	1	1.867	A	X-ray	0	80	author_and_software_defined_assembly	2	58	2723.5	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6AV5	1	1.9	A	X-ray	0	80	author_and_software_defined_assembly	2	61	2723.1	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6CIC	1	1.752	A	X-ray	0	80	author_and_software_defined_assembly	2	60	2707.6	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6CID	1	1.75	A	X-ray	0	80	author_and_software_defined_assembly	2	60	2717.7	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6NG1	1	2.15	A	X-ray	0	80	author_and_software_defined_assembly	2	59	2705.5	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6NG2	1	1.93	A	X-ray	0	80	author_and_software_defined_assembly	2	59	2710.6	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6NG4	1	1.776	A	X-ray	0	80	author_and_software_defined_assembly	2	63	2688.2	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6NG5	1	1.96	A	X-ray	0	80	author_and_software_defined_assembly	2	57	2688.6	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6NG6	1	2.044	A	X-ray	0	80	author_and_software_defined_assembly	2	60	2733.6	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6NG7	1	2.0	A	X-ray	0	80	author_and_software_defined_assembly	2	63	2713.8	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6NG8	1	1.9	A	X-ray	0	80	author_and_software_defined_assembly	2	62	2740.4	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6NGA	1	1.98	A	X-ray	0	80	author_and_software_defined_assembly	2	60	2720.9	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6NGB	1	1.9	A	X-ray	0	80	author_and_software_defined_assembly	2	60	2742.4	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6NGC	1	1.998	A	X-ray	0	80	author_and_software_defined_assembly	2	61	2743.2	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6NGD	1	1.8	A	X-ray	0	80	author_and_software_defined_assembly	2	56	2701.6	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6NGE	1	2.102	A	X-ray	0	80	author_and_software_defined_assembly	2	60	2738.8	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6NGF	1	1.993	A	X-ray	0	80	author_and_software_defined_assembly	2	59	2714.9	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6NGH	1	2.0	A	X-ray	0	80	author_and_software_defined_assembly	2	58	2723.9	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6NGI	1	1.8	A	X-ray	0	80	author_and_software_defined_assembly	2	57	2722.9	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6NHB	1	2.03	A	X-ray	0	80	author_and_software_defined_assembly	2	56	2732.7	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6NHC	1	2.16	A	X-ray	0	80	author_and_software_defined_assembly	2	58	2669.0	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6PNA	1	1.95	A	X-ray	0	80	author_and_software_defined_assembly	2	58	2743.6	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6PNB	1	2.05	A	X-ray	0	80	author_and_software_defined_assembly	2	61	2723.0	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6PNC	1	2.15	A	X-ray	0	80	author_and_software_defined_assembly	2	59	2685.2	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6PND	1	2.4	A	X-ray	0	80	author_and_software_defined_assembly	2	62	2663.9	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6PNE	1	2.1	A	X-ray	0	80	author_and_software_defined_assembly	2	61	2716.5	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6PNF	1	2.1	A	X-ray	0	80	author_and_software_defined_assembly	2	58	2674.7	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6PNG	1	1.775	A	X-ray	0	80	author_and_software_defined_assembly	2	59	2440.7	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6PNH	1	1.85	A	X-ray	0	80	author_and_software_defined_assembly	2	57	2396.4	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6PO5	1	1.82	A	X-ray	0	80	author_and_software_defined_assembly	2	59	2701.2	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6PO7	1	1.95	A	X-ray	0	80	author_and_software_defined_assembly	2	62	2616.7	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6PO8	1	1.898	A	X-ray	0	80	author_and_software_defined_assembly	2	59	2739.4	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6PO9	1	1.808	A	X-ray	0	80	author_and_software_defined_assembly	2	59	2713.7	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6POA	1	1.809	A	X-ray	0	80	author_and_software_defined_assembly	2	64	2734.2	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6POB	1	1.95	A	X-ray	0	80	author_and_software_defined_assembly	2	61	2746.0	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6POC	1	1.998	A	X-ray	0	80	author_and_software_defined_assembly	2	63	2719.2	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	6POT	1	2.3	A	X-ray	0	80	author_and_software_defined_assembly	2	58	2715.4	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	7TS1	1	2.06	A	X-ray	0	80	author_and_software_defined_assembly	2	57	2720.1	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	7TS2	1	1.9758	A	X-ray	0	80	author_and_software_defined_assembly	2	59	2660.2	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	7TS3	1	2.099	A	X-ray	0	80	author_and_software_defined_assembly	2	59	2709.5	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	7TS4	1	1.85	A	X-ray	0	80	author_and_software_defined_assembly	2	57	2658.7	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	7TS5	1	1.84	A	X-ray	0	80	author_and_software_defined_assembly	2	57	2722.1	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	7TS6	1	1.8	A	X-ray	0	80	author_and_software_defined_assembly	2	55	2669.2	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	7TS7	1	1.9	A	X-ray	0	80	author_and_software_defined_assembly	2	57	2652.6	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	7TS8	1	2.3	A	X-ray	0	80	author_and_software_defined_assembly	2	60	2665.2	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	7UAM	1	1.837	A	X-ray	0	80	author_and_software_defined_assembly	2	54	2635.9	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	7US7	1	1.93	A	X-ray	0	80	author_and_software_defined_assembly	2	57	2663.4	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	7US8	1	1.82	A	X-ray	0	80	author_and_software_defined_assembly	2	58	2647.3	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	8FGF	1	1.83	A	X-ray	0	80	author_and_software_defined_assembly	2	62	2705.2	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	8FGG	1	1.859	A	X-ray	0	80	author_and_software_defined_assembly	2	60	2742.0	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	8FGH	1	2.17	A	X-ray	0	80	author_and_software_defined_assembly	2	57	2632.6	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	8FGI	1	2.15	A	X-ray	0	80	author_and_software_defined_assembly	2	60	2695.5	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	8FGJ	1	2.15	A	X-ray	0	80	author_and_software_defined_assembly	2	54	2620.9	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	8FGK	1	2.25	A	X-ray	0	80	author_and_software_defined_assembly	2	59	2715.9	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	8FGL	1	2.1	A	X-ray	0	80	author_and_software_defined_assembly	2	59	2677.2	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	8FGM	1	2.1	A	X-ray	0	80	author_and_software_defined_assembly	2	61	2663.8	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	8UFP	1	1.9	A	X-ray	0	80	author_and_software_defined_assembly	2	58	2513.3	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	8UFQ	1	1.98	A	X-ray	0	80	author_and_software_defined_assembly	2	57	2496.7	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9C1Y	1	2.3	A	X-ray	0	80	author_and_software_defined_assembly	2	57	2469.0	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9CVS	1	1.8	A	X-ray	0	80	author_and_software_defined_assembly	2	55	2669.2	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9CVU	1	1.94	A	X-ray	0	80	author_and_software_defined_assembly	2	60	2690.2	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9CVV	1	2.0	A	X-ray	0	80	author_and_software_defined_assembly	2	56	2671.6	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9CVW	1	1.87	A	X-ray	0	80	author_and_software_defined_assembly	2	58	2674.5	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9CVX	1	1.8	A	X-ray	0	80	author_and_software_defined_assembly	2	57	2687.3	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9CVY	1	2.391	A	X-ray	0	80	author_and_software_defined_assembly	2	56	2689.7	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9CVZ	1	2.18	A	X-ray	0	80	author_and_software_defined_assembly	2	58	2688.1	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9CW0	1	2.1	A	X-ray	0	80	author_and_software_defined_assembly	2	60	2669.8	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9CW1	1	1.9	A	X-ray	0	80	author_and_software_defined_assembly	2	57	2682.5	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9CW3	1	2.19	A	X-ray	0	80	author_and_software_defined_assembly	2	60	2682.4	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9MWA	1	2.0	A	X-ray	0	80	author_and_software_defined_assembly	2	57	2689.0	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9MWB	1	1.993	A	X-ray	0	80	author_and_software_defined_assembly	2	59	2671.4	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9MWC	1	2.5	A	X-ray	0	80	author_and_software_defined_assembly	2	55	2647.8	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9MYU	1	2.15	A	X-ray	0	80	author_and_software_defined_assembly	2	57	2730.6	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9MYV	1	2.149	A	X-ray	0	80	author_and_software_defined_assembly	2	60	2669.1	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9MYW	1	2.305	A	X-ray	0	80	author_and_software_defined_assembly	2	57	2692.6	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9Q4G	1	2.3	A	X-ray	0	80	author_and_software_defined_assembly	2	55	2686.2	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9Q4H	1	1.99	A	X-ray	0	80	author_and_software_defined_assembly	2	60	2697.4	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9Q4I	1	2.09	A	X-ray	0	80	author_and_software_defined_assembly	2	57	2679.6	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9Q4J	1	2.2	A	X-ray	0	80	author_and_software_defined_assembly	2	56	2713.5	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9Q4K	1	2.198	A	X-ray	0	80	author_and_software_defined_assembly	2	62	2659.9	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9Q4M	1	2.065	A	X-ray	0	80	author_and_software_defined_assembly	2	59	2688.5	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9Q4N	1	2.148	A	X-ray	0	80	author_and_software_defined_assembly	2	54	2616.6	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9Q4O	1	2.116	A	X-ray	0	80	author_and_software_defined_assembly	2	57	2693.4	sensitivity	eligible class but lower coverage / later PDB ID
+7083	P29475	9WHC	1	2.8	B	X-ray	80	80	author_and_software_defined_assembly	2	20	613.9	excluded	class B while a class A structure exists
+7244	Q8TF42	5VR6	1	1.87	A	X-ray	0	87	author_and_software_defined_assembly	2	46	2501.3	primary	best resolution class; tie-break by coverage then PDB ID
+7244	Q8TF42	5W5G	1	2.48	A	X-ray	0	87	author_and_software_defined_assembly	2	24	1597.0	sensitivity	eligible class but lower coverage / later PDB ID
+7244	Q8TF42	8U5M	1	2.46	A	X-ray	0	87	author_and_software_defined_assembly	2	26	1446.7	sensitivity	eligible class but lower coverage / later PDB ID
+7244	Q8TF42	8U7E	1	2.63	B	X-ray	0	87	author_and_software_defined_assembly	2	23	1370.7	excluded	class B while a class A structure exists
+7270	P22681	2OO9	1	2.1	A	X-ray	40	46	author_and_software_defined_assembly	2	10	558.6	primary	best resolution class; tie-break by coverage then PDB ID
+7270	P22681	1B47	1	2.2	A	X-ray	0	46	author_defined_assembly	3	38	977.5	sensitivity	eligible class but lower coverage / later PDB ID
+7293	Q9P0L2	3OSE	2	1.7	A	X-ray	0	37	software_defined_assembly	2	18	897.6	primary	best resolution class; tie-break by coverage then PDB ID
+7293	Q9P0L2	2HAK	9	2.6	B	X-ray	37	37	software_defined_assembly	2	22	1095.8	excluded	class B while a class A structure exists
+7294	P45974	2G45	3	1.99	A	X-ray	0	74	software_defined_assembly	2	37	2028.3	primary	best resolution class; tie-break by coverage then PDB ID
+7301	P27448	3FE3	1	1.9	A	X-ray	37	37	software_defined_assembly	2	26	1325.5	primary	best resolution class; tie-break by coverage then PDB ID
+7301	P27448	8UOH	1	2.15	A	X-ray	37	37	author_defined_assembly	2	5	305.8	sensitivity	eligible class but lower coverage / later PDB ID
+7301	P27448	8UOK	1	1.85	A	X-ray	37	37	author_defined_assembly	2	8	374.3	sensitivity	eligible class but lower coverage / later PDB ID
+7301	P27448	8UOL	1	1.9	A	X-ray	37	37	author_defined_assembly	2	3	354.7	sensitivity	eligible class but lower coverage / later PDB ID
+7301	P27448	2QNJ	1	2.7	B	X-ray	37	37	author_and_software_defined_assembly	2	5	338.8	excluded	class B while a class A structure exists
+7302	P61086	1YLA	1	2.4	A	X-ray	43	43	author_defined_assembly	2	17	797.0	primary	best resolution class; tie-break by coverage then PDB ID
+7304	Q7Z6Z7	6PFL	1	2.1	A	X-ray	0	41	author_and_software_defined_assembly	4	58	1474.4	primary	best resolution class; tie-break by coverage then PDB ID
+7304	Q7Z6Z7	8R7O	1	1.36	A	X-ray	0	41	author_defined_assembly	4	48	1502.1	sensitivity	eligible class but lower coverage / later PDB ID
+7304	Q7Z6Z7	8RD0	1	1.765	A	X-ray	0	41	software_defined_assembly	4	50	1523.9	sensitivity	eligible class but lower coverage / later PDB ID
+7304	Q7Z6Z7	8RD1	1	1.896	A	X-ray	0	41	author_and_software_defined_assembly	4	52	1552.3	sensitivity	eligible class but lower coverage / later PDB ID
+7304	Q7Z6Z7	8RD7	1	1.31	A	X-ray	0	41	author_and_software_defined_assembly	4	48	1539.8	sensitivity	eligible class but lower coverage / later PDB ID
+7304	Q7Z6Z7	5LP8	1	2.7	B	X-ray	0	41	author_and_software_defined_assembly	2	27	1357.9	excluded	class B while a class A structure exists
+7884	Q92794	8H7A	1	1.92	A	X-ray	0	96	software_defined_assembly	2	7	399.8	primary	best resolution class; tie-break by coverage then PDB ID
+7884	Q92794	9FKR	1	2.69	B	X-ray	0	96	author_defined_assembly	2	12	553.1	excluded	class B while a class A structure exists
+7887	P29375	6DQ4	2	1.392	A	X-ray	45	93	software_defined_assembly	2	20	857.1	primary	best resolution class; tie-break by coverage then PDB ID
+7887	P29375	6DQ5	2	1.89	A	X-ray	45	93	software_defined_assembly	2	12	592.8	sensitivity	eligible class but lower coverage / later PDB ID
+7887	P29375	6DQ6	2	1.587	A	X-ray	45	93	software_defined_assembly	2	14	721.3	sensitivity	eligible class but lower coverage / later PDB ID
+7887	P29375	6DQD	2	1.987	A	X-ray	45	93	software_defined_assembly	2	14	710.7	sensitivity	eligible class but lower coverage / later PDB ID
+7887	P29375	6DQE	2	1.689	A	X-ray	45	93	software_defined_assembly	2	12	540.2	sensitivity	eligible class but lower coverage / later PDB ID
+7887	P29375	5K4L	1	3.179	B	X-ray	45	93	author_defined_assembly	2	15	700.4	excluded	class B while a class A structure exists
+7896	O15164	2YYN	1	2.5	A	X-ray	0	84	author_defined_assembly	2	5	445.3	primary	best resolution class; tie-break by coverage then PDB ID
+7901	Q96L73	6KQP	1	2.4	A	X-ray	0	39	author_and_software_defined_assembly	2	24	957.3	primary	best resolution class; tie-break by coverage then PDB ID
+7911	Q96T88	3SOX	3	2.6501	B	X-ray	46	46	software_defined_assembly	2	6	341.8	primary	best resolution class; tie-break by coverage then PDB ID
+7914	Q96PU4	4PW5	1	2.204	A	X-ray	0	46	software_defined_assembly	2	0	0.0	primary	best resolution class; tie-break by coverage then PDB ID
+7914	Q96PU4	4PW7	1	2.001	A	X-ray	0	46	software_defined_assembly	2	0	0.0	sensitivity	eligible class but lower coverage / later PDB ID
+7914	Q96PU4	4PW6	1	3.789	C	X-ray	0	46	author_and_software_defined_assembly	2	0	0.0	excluded	resolution >3.5 A or missing (sensitivity only)
+7924	Q9UPP1	2WWU	1	2.15	A	X-ray	0	46	author_and_software_defined_assembly	2	22	928.7	primary	best resolution class; tie-break by coverage then PDB ID
+7924	Q9UPP1	4DO0	1	2.55	B	X-ray	0	46	author_and_software_defined_assembly	2	24	881.1	excluded	class B while a class A structure exists
+7932	Q00987	1RV1	1	2.3	A	X-ray	0	29	author_defined_assembly	3	6	457.3	primary	best resolution class; tie-break by coverage then PDB ID
+7932	Q00987	3LBK	2	2.3	A	X-ray	0	29	software_defined_assembly	2	8	560.6	sensitivity	eligible class but lower coverage / later PDB ID
+7932	Q00987	4HBM	9	1.9	A	X-ray	0	29	software_defined_assembly	2	10	581.6	sensitivity	eligible class but lower coverage / later PDB ID
+7932	Q00987	4HG7	2	1.6	A	X-ray	0	29	software_defined_assembly	2	12	594.2	sensitivity	eligible class but lower coverage / later PDB ID
+7932	Q00987	5HMH	3	1.79	A	X-ray	0	29	software_defined_assembly	2	11	452.3	sensitivity	eligible class but lower coverage / later PDB ID
+7932	Q00987	5HMI	3	1.74	A	X-ray	0	29	software_defined_assembly	2	12	426.9	sensitivity	eligible class but lower coverage / later PDB ID
+7932	Q00987	5HMK	3	2.17	A	X-ray	0	29	software_defined_assembly	2	12	405.4	sensitivity	eligible class but lower coverage / later PDB ID
+7932	Q00987	5J7F	1	2.0	A	X-ray	0	29	author_and_software_defined_assembly	2	10	554.8	sensitivity	eligible class but lower coverage / later PDB ID
+7932	Q00987	5J7G	1	1.85	A	X-ray	0	29	author_and_software_defined_assembly	2	9	448.8	sensitivity	eligible class but lower coverage / later PDB ID
+7932	Q00987	5TRF	6	2.1	A	X-ray	0	29	software_defined_assembly	2	6	526.6	sensitivity	eligible class but lower coverage / later PDB ID
+7932	Q00987	6I29	1	2.1	A	X-ray	0	29	software_defined_assembly	2	10	828.4	sensitivity	eligible class but lower coverage / later PDB ID
+7932	Q00987	7AI0	1	1.559	A	X-ray	0	29	author_defined_assembly	2	23	1326.3	sensitivity	eligible class but lower coverage / later PDB ID
+7932	Q00987	7AI1	1	2.07	A	X-ray	0	29	author_defined_assembly	2	23	1227.9	sensitivity	eligible class but lower coverage / later PDB ID
+7932	Q00987	7BJ0	1	2.0	A	X-ray	0	29	author_and_software_defined_assembly	2	41	2238.3	sensitivity	eligible class but lower coverage / later PDB ID
+7932	Q00987	8AEU	1	2.0	A	X-ray	0	29	author_and_software_defined_assembly	2	32	2041.7	sensitivity	eligible class but lower coverage / later PDB ID
+7932	Q00987	1T4E	1	2.6	B	X-ray	0	29	author_defined_assembly	2	10	483.3	excluded	class B while a class A structure exists
+7932	Q00987	3VBG	1	2.8	B	X-ray	0	29	author_defined_assembly	2	10	524.5	excluded	class B while a class A structure exists
+7932	Q00987	2HDP	1		C	NMR	0	29	author_defined_assembly	2	27	1199.9	excluded	resolution >3.5 A or missing (sensitivity only)
+7935	P49792	7MNK	1	1.1	A	X-ray	0	239	author_and_software_defined_assembly	4	56	1459.2	primary	best resolution class; tie-break by coverage then PDB ID
+7946	Q9HBD1	4Z31	1	2.5	A	X-ray	0	25	software_defined_assembly	2	0	0.0	primary	best resolution class; tie-break by coverage then PDB ID
+7977	Q9H0J9	2PQF	7	2.2	A	X-ray	0	21	software_defined_assembly	2	4	468.2	primary	best resolution class; tie-break by coverage then PDB ID
+7977	Q9H0J9	6V3W	1	2.04	A	X-ray	0	21	author_and_software_defined_assembly	2	6	637.1	sensitivity	eligible class but lower coverage / later PDB ID
+7989	O75382	8AMR	1	3.8	C	X-ray	44	44	author_defined_assembly	2	98	4804.3	primary	best resolution class; tie-break by coverage then PDB ID
+8002	Q969Q1	3DDT	1	1.9	A	X-ray	40	40	author_and_software_defined_assembly	2	12	521.3	primary	best resolution class; tie-break by coverage then PDB ID
+8002	Q969Q1	4M3L	1	2.1	A	X-ray	0	40	software_defined_assembly	4	79	1688.0	sensitivity	eligible class but lower coverage / later PDB ID
+8005	P36406	5VZV	1	1.812	A	X-ray	1	41	author_and_software_defined_assembly	2	13	815.5	primary	best resolution class; tie-break by coverage then PDB ID
+8008	O94972	3LRQ	1	2.292	A	X-ray	0	41	author_and_software_defined_assembly	2	23	1084.2	primary	best resolution class; tie-break by coverage then PDB ID
+8026	Q6ZMU5	3KB5	2	1.5	A	X-ray	0	42	software_defined_assembly	2	6	480.1	primary	best resolution class; tie-break by coverage then PDB ID
+8026	Q6ZMU5	7XT2	1	3.0	B	X-ray	42	42	author_and_software_defined_assembly	2	111	5480.2	excluded	class B while a class A structure exists
+8026	Q6ZMU5	7Y4S	1	3.5	B	EM	42	42	author_defined_assembly	2	72	3284.7	excluded	class B while a class A structure exists
+8027	Q8NG06	8PD4	1	2.714	B	X-ray	0	42	author_defined_assembly	2	32	1704.3	primary	best resolution class; tie-break by coverage then PDB ID
+8033	P19474	5OLM	1	1.95	A	X-ray	42	42	author_and_software_defined_assembly	2	25	1653.4	primary	best resolution class; tie-break by coverage then PDB ID
+8034	Q9UJV3	9R11	1	1.64	A	X-ray	0	45	author_defined_assembly	2	19	625.4	primary	best resolution class; tie-break by coverage then PDB ID
+8040	Q9C029	7Y3A	1	1.7	A	X-ray	0	41	author_defined_assembly	2	11	688.1	primary	best resolution class; tie-break by coverage then PDB ID
+8040	Q9C029	8R5B	1	1.6	A	X-ray	0	41	author_defined_assembly	2	16	534.4	sensitivity	eligible class but lower coverage / later PDB ID
+8040	Q9C029	8R5D	1	1.8	A	X-ray	0	41	author_defined_assembly	2	12	554.4	sensitivity	eligible class but lower coverage / later PDB ID
+8058	Q9NS91	2Y43	1	1.8	A	X-ray	0	35	author_and_software_defined_assembly	2	23	1133.1	primary	best resolution class; tie-break by coverage then PDB ID
+8060	Q8IV48	1ZBH	1	3.0	B	X-ray	50	50	author_defined_assembly	4	56	1176.4	primary	best resolution class; tie-break by coverage then PDB ID
+8083	Q07912	3EQP	1	2.3	A	X-ray	0	49	software_defined_assembly	2	16	636.4	primary	best resolution class; tie-break by coverage then PDB ID
+8083	Q07912	3EQR	1	2.0	A	X-ray	0	49	software_defined_assembly	2	17	729.9	sensitivity	eligible class but lower coverage / later PDB ID
+8083	Q07912	4EWH	1	2.5	A	X-ray	0	49	author_and_software_defined_assembly	2	5	225.0	sensitivity	eligible class but lower coverage / later PDB ID
+8083	Q07912	5ZXB	1	2.198	A	X-ray	0	49	author_and_software_defined_assembly	2	14	608.5	sensitivity	eligible class but lower coverage / later PDB ID
+8083	Q07912	6VQM	1	2.87	B	X-ray	1	49	author_and_software_defined_assembly	2	15	671.6	excluded	class B while a class A structure exists
+8083	Q07912	4ID7	1	3.0	B	X-ray	0	49	author_and_software_defined_assembly	2	20	797.7	excluded	class B while a class A structure exists
+8122	Q16584	5K26	1	1.2	A	X-ray	50	50	author_and_software_defined_assembly	2	11	632.9	primary	best resolution class; tie-break by coverage then PDB ID
+8122	Q16584	6AQB	1	1.5	A	X-ray	50	50	author_and_software_defined_assembly	2	23	1179.5	sensitivity	eligible class but lower coverage / later PDB ID
+8122	Q16584	6CQ7	2	2.0	A	X-ray	50	50	software_defined_assembly	2	14	913.2	sensitivity	eligible class but lower coverage / later PDB ID
+8125	Q9BYC5	6VLD	1	2.28	A	X-ray	50	50	author_and_software_defined_assembly	2	68	3287.6	primary	best resolution class; tie-break by coverage then PDB ID
+8125	Q9BYC5	6VLE	1	2.28	A	X-ray	50	50	author_and_software_defined_assembly	2	65	3201.2	sensitivity	eligible class but lower coverage / later PDB ID
+8125	Q9BYC5	6X5H	1	2.25	A	X-ray	50	50	author_and_software_defined_assembly	2	64	3235.4	sensitivity	eligible class but lower coverage / later PDB ID
+8125	Q9BYC5	6X5T	1	2.47	A	X-ray	50	50	author_and_software_defined_assembly	2	66	3261.3	sensitivity	eligible class but lower coverage / later PDB ID
+8125	Q9BYC5	9L64	1	2.49	A	X-ray	50	50	author_and_software_defined_assembly	2	71	3180.2	sensitivity	eligible class but lower coverage / later PDB ID
+8125	Q9BYC5	9L65	1	1.99	A	X-ray	50	50	author_and_software_defined_assembly	2	70	3178.1	sensitivity	eligible class but lower coverage / later PDB ID
+8125	Q9BYC5	2DE0	1	2.61	B	X-ray	50	50	author_and_software_defined_assembly	2	64	3236.3	excluded	class B while a class A structure exists
+8125	Q9BYC5	6X5U	1	3.2	B	X-ray	50	50	author_and_software_defined_assembly	2	62	3208.6	excluded	class B while a class A structure exists
+8125	Q9BYC5	9L62	1	3.04	B	X-ray	50	50	author_and_software_defined_assembly	2	65	3166.3	excluded	class B while a class A structure exists
+8125	Q9BYC5	9L63	1	2.66	B	X-ray	50	50	author_defined_assembly	2	65	3175.6	excluded	class B while a class A structure exists
+8125	Q9BYC5	9L6E	1	3.07	B	X-ray	50	50	author_and_software_defined_assembly	2	65	3141.5	excluded	class B while a class A structure exists
+8139	P80192	4UY9	1	2.81	B	X-ray	0	50	author_and_software_defined_assembly	4	72	1567.0	primary	best resolution class; tie-break by coverage then PDB ID
+8152	O43353	5AR2	1	2.44	A	X-ray	0	81	author_and_software_defined_assembly	2	36	1813.6	primary	best resolution class; tie-break by coverage then PDB ID
+8152	O43353	5NG0	1	2.0	A	X-ray	0	81	author_and_software_defined_assembly	2	25	1442.3	sensitivity	eligible class but lower coverage / later PDB ID
+8152	O43353	8X2O	1	2.26	A	X-ray	0	81	author_and_software_defined_assembly	2	32	1366.6	sensitivity	eligible class but lower coverage / later PDB ID
+8152	O43353	9F3V	1	1.943	A	X-ray	0	81	author_and_software_defined_assembly	2	35	1588.8	sensitivity	eligible class but lower coverage / later PDB ID
+8152	O43353	6GFJ	1	3.3	B	X-ray	81	81	author_and_software_defined_assembly	4	22	518.6	excluded	class B while a class A structure exists
+8152	O43353	4C8B	1	2.75	B	X-ray	0	81	author_and_software_defined_assembly	2	35	1404.1	excluded	class B while a class A structure exists
+8152	O43353	5AR3	1	3.23	B	X-ray	0	81	author_and_software_defined_assembly	2	32	1798.6	excluded	class B while a class A structure exists
+8152	O43353	5AR4	1	2.7	B	X-ray	0	81	author_and_software_defined_assembly	2	35	1839.4	excluded	class B while a class A structure exists
+8152	O43353	5AR5	1	2.66	B	X-ray	0	81	author_and_software_defined_assembly	2	36	1804.2	excluded	class B while a class A structure exists
+8152	O43353	5AR7	1	2.71	B	X-ray	0	81	author_and_software_defined_assembly	2	35	1851.4	excluded	class B while a class A structure exists
+8152	O43353	5AR8	1	2.79	B	X-ray	0	81	author_and_software_defined_assembly	2	28	1587.3	excluded	class B while a class A structure exists
+8152	O43353	5J79	1	2.69	B	X-ray	0	81	author_and_software_defined_assembly	2	36	1917.9	excluded	class B while a class A structure exists
+8152	O43353	5J7B	1	2.53	B	X-ray	0	81	author_and_software_defined_assembly	2	35	1891.7	excluded	class B while a class A structure exists
+8152	O43353	5NG2	1	2.8	B	X-ray	0	81	author_and_software_defined_assembly	2	30	1476.7	excluded	class B while a class A structure exists
+8152	O43353	5W5J	1	2.85	B	X-ray	0	81	author_and_software_defined_assembly	2	27	1523.3	excluded	class B while a class A structure exists
+8152	O43353	5W5O	1	2.89	B	X-ray	0	81	author_and_software_defined_assembly	2	33	1761.8	excluded	class B while a class A structure exists
+8152	O43353	6FU5	1	3.26	B	X-ray	0	81	author_and_software_defined_assembly	2	38	1950.6	excluded	class B while a class A structure exists
+8152	O43353	6HMX	1	2.53	B	X-ray	0	81	author_and_software_defined_assembly	2	37	1855.2	excluded	class B while a class A structure exists
+8152	O43353	6RN8	1	2.69	B	X-ray	0	81	author_and_software_defined_assembly	2	37	1805.7	excluded	class B while a class A structure exists
+8152	O43353	6RNA	1	2.62	B	X-ray	0	81	author_and_software_defined_assembly	2	37	1871.4	excluded	class B while a class A structure exists
+8152	O43353	6S1F	1	3.11	B	X-ray	0	81	software_defined_assembly	2	37	1907.4	excluded	class B while a class A structure exists
+8152	O43353	6SZE	1	2.94	B	X-ray	0	81	author_and_software_defined_assembly	2	37	1817.9	excluded	class B while a class A structure exists
+8152	O43353	6SZJ	1	2.53	B	X-ray	0	81	author_defined_assembly	2	37	1887.2	excluded	class B while a class A structure exists
+8152	O43353	5YRN	1	4.1	C	EM	81	81	author_defined_assembly	12	199	1446.6	excluded	resolution >3.5 A or missing (sensitivity only)
+8152	O43353	6GGS	1	3.94	C	EM	81	81	author_and_software_defined_assembly	10	179	1457.5	excluded	resolution >3.5 A or missing (sensitivity only)
+8156	O60341	5IT3	1	1.4	A	X-ray	79	79	author_defined_assembly	2	10	333.4	primary	best resolution class; tie-break by coverage then PDB ID
+8164	P04049	3OMV	1	4.0	C	X-ray	0	71	author_and_software_defined_assembly	2	21	1284.2	primary	best resolution class; tie-break by coverage then PDB ID
+8169	P12081	4G84	1	2.4	A	X-ray	0	38	author_and_software_defined_assembly	2	69	4176.3	primary	best resolution class; tie-break by coverage then PDB ID
+8169	P12081	4G85	1	3.11	B	X-ray	38	38	author_and_software_defined_assembly	2	74	3826.4	excluded	class B while a class A structure exists
+8169	P12081	4PHC	1	2.844	B	X-ray	38	38	author_and_software_defined_assembly	2	64	3996.8	excluded	class B while a class A structure exists
+8169	P12081	4X5O	1	2.8	B	X-ray	38	38	author_and_software_defined_assembly	2	70	3945.1	excluded	class B while a class A structure exists
+8169	P12081	6O76	1	2.787	B	X-ray	38	38	author_and_software_defined_assembly	2	67	4011.6	excluded	class B while a class A structure exists
+8169	P12081	8YP1	1	2.79	B	X-ray	38	38	author_and_software_defined_assembly	2	19	1175.9	excluded	class B while a class A structure exists
+8169	P12081	5W6M	1	3.696	C	X-ray	0	38	author_and_software_defined_assembly	2	65	3955.6	excluded	resolution >3.5 A or missing (sensitivity only)
+8172	P15056	3NY5	1	1.993	A	X-ray	76	76	author_and_software_defined_assembly	2	12	945.6	primary	best resolution class; tie-break by coverage then PDB ID
+8172	P15056	4XV1	1	2.47	A	X-ray	0	76	author_defined_assembly	2	20	1189.4	sensitivity	eligible class but lower coverage / later PDB ID
+8172	P15056	4XV2	1	2.5	A	X-ray	0	76	author_defined_assembly	2	22	1250.9	sensitivity	eligible class but lower coverage / later PDB ID
+8172	P15056	4XV9	1	2.0	A	X-ray	0	76	author_defined_assembly	2	18	1137.0	sensitivity	eligible class but lower coverage / later PDB ID
+8172	P15056	5HID	1	2.5	A	X-ray	0	76	author_and_software_defined_assembly	2	18	1162.7	sensitivity	eligible class but lower coverage / later PDB ID
+8172	P15056	5ITA	3	1.95	A	X-ray	0	76	software_defined_assembly	2	23	1273.5	sensitivity	eligible class but lower coverage / later PDB ID
+8172	P15056	5JRQ	1	2.287	A	X-ray	0	76	author_defined_assembly	2	10	308.4	sensitivity	eligible class but lower coverage / later PDB ID
+8172	P15056	5JSM	1	2.19	A	X-ray	0	76	author_defined_assembly	2	12	352.2	sensitivity	eligible class but lower coverage / later PDB ID
+8172	P15056	5VYK	1	1.749	A	X-ray	0	76	author_and_software_defined_assembly	2	80	3179.1	sensitivity	eligible class but lower coverage / later PDB ID
+8172	P15056	6P3D	1	2.11	A	X-ray	0	76	author_and_software_defined_assembly	2	16	1138.6	sensitivity	eligible class but lower coverage / later PDB ID
+8172	P15056	6XFP	1	2.0	A	X-ray	0	76	author_and_software_defined_assembly	2	14	1026.6	sensitivity	eligible class but lower coverage / later PDB ID
+8172	P15056	6XLO	1	2.493	A	X-ray	0	76	author_and_software_defined_assembly	2	17	1145.2	sensitivity	eligible class but lower coverage / later PDB ID
+8172	P15056	7K0V	1	1.93	A	X-ray	0	76	author_and_software_defined_assembly	4	80	1987.3	sensitivity	eligible class but lower coverage / later PDB ID
+8172	P15056	7P3V	1	2.37	A	X-ray	0	76	author_and_software_defined_assembly	2	52	2223.1	sensitivity	eligible class but lower coverage / later PDB ID
+8172	P15056	8C7X	1	1.65	A	X-ray	0	76	software_defined_assembly	2	20	1193.1	sensitivity	eligible class but lower coverage / later PDB ID
+8172	P15056	8C7Y	1	1.65	A	X-ray	0	76	software_defined_assembly	2	21	1177.7	sensitivity	eligible class but lower coverage / later PDB ID
+8172	P15056	1UWH	1	2.95	B	X-ray	0	76	author_and_software_defined_assembly	2	15	1211.1	excluded	class B while a class A structure exists
+8172	P15056	1UWJ	1	3.5	B	X-ray	0	76	author_and_software_defined_assembly	2	18	1251.0	excluded	class B while a class A structure exists
+8172	P15056	3II5	3	2.79	B	X-ray	0	76	software_defined_assembly	2	16	1175.5	excluded	class B while a class A structure exists
+8172	P15056	3Q96	1	3.1	B	X-ray	0	76	author_defined_assembly	2	15	1050.0	excluded	class B while a class A structure exists
+8172	P15056	4DBN	1	3.15	B	X-ray	0	76	author_defined_assembly	2	18	1168.7	excluded	class B while a class A structure exists
+8172	P15056	4E26	1	2.55	B	X-ray	0	76	author_defined_assembly	2	16	1114.0	excluded	class B while a class A structure exists
+8172	P15056	4EHE	1	3.3	B	X-ray	0	76	author_and_software_defined_assembly	2	19	1127.7	excluded	class B while a class A structure exists
+8172	P15056	4EHG	1	3.5	B	X-ray	0	76	author_and_software_defined_assembly	2	17	1100.8	excluded	class B while a class A structure exists
+8172	P15056	4FC0	1	2.95	B	X-ray	0	76	author_and_software_defined_assembly	2	17	1187.5	excluded	class B while a class A structure exists
+8172	P15056	4FK3	1	2.65	B	X-ray	0	76	author_defined_assembly	2	22	1216.2	excluded	class B while a class A structure exists
+8172	P15056	4KSP	1	2.93	B	X-ray	0	76	author_defined_assembly	2	15	1135.1	excluded	class B while a class A structure exists
+8172	P15056	4KSQ	1	3.3	B	X-ray	0	76	author_defined_assembly	2	16	1091.2	excluded	class B while a class A structure exists
+8172	P15056	4MNF	1	2.802	B	X-ray	0	76	author_and_software_defined_assembly	2	16	1091.3	excluded	class B while a class A structure exists
+8172	P15056	4RZW	1	3.493	B	X-ray	0	76	author_defined_assembly	2	21	1302.2	excluded	class B while a class A structure exists
+8172	P15056	4XV3	1	2.8	B	X-ray	0	76	author_defined_assembly	2	20	1184.7	excluded	class B while a class A structure exists
+8172	P15056	5C9C	3	2.7	B	X-ray	0	76	software_defined_assembly	2	16	1127.6	excluded	class B while a class A structure exists
+8172	P15056	5FD2	1	2.89	B	X-ray	0	76	author_defined_assembly	2	11	440.0	excluded	class B while a class A structure exists
+8172	P15056	5JT2	1	2.702	B	X-ray	0	76	author_defined_assembly	2	9	317.5	excluded	class B while a class A structure exists
+8172	P15056	6NSQ	1	3.05	B	X-ray	0	76	author_defined_assembly	2	21	1180.6	excluded	class B while a class A structure exists
+8172	P15056	6P7G	1	2.65	B	X-ray	0	76	author_defined_assembly	2	19	1158.4	excluded	class B while a class A structure exists
+8172	P15056	6UUO	1	3.288	B	X-ray	0	76	author_defined_assembly	2	20	1021.7	excluded	class B while a class A structure exists
+8172	P15056	7SHV	1	2.88	B	X-ray	0	76	author_and_software_defined_assembly	2	16	1096.0	excluded	class B while a class A structure exists
+8172	P15056	8F7P	1	2.74	B	X-ray	0	76	author_defined_assembly	2	17	1195.7	excluded	class B while a class A structure exists
+8172	P15056	4MBJ	1	3.6	C	X-ray	0	76	author_and_software_defined_assembly	2	15	1126.9	excluded	resolution >3.5 A or missing (sensitivity only)
+8172	P15056	8F7O	1	3.54	C	X-ray	0	76	author_defined_assembly	2	20	1145.9	excluded	resolution >3.5 A or missing (sensitivity only)
+8182	P51532	7VRB	1	2.389	A	X-ray	0	43	author_and_software_defined_assembly	4	61	1570.1	primary	best resolution class; tie-break by coverage then PDB ID
+8186	P55072	10QQ	1	2.13	A	EM	81	81	author_and_software_defined_assembly	12	934	8189.6	primary	best resolution class; tie-break by coverage then PDB ID
+8186	P55072	10QR	1	2.3	A	EM	81	81	author_and_software_defined_assembly	6	414	7028.0	sensitivity	eligible class but lower coverage / later PDB ID
+8186	P55072	20ZO	1	2.0	A	X-ray	81	81	author_and_software_defined_assembly	6	240	3019.4	sensitivity	eligible class but lower coverage / later PDB ID
+8186	P55072	20ZP	1	2.0	A	X-ray	81	81	author_and_software_defined_assembly	6	222	3033.5	sensitivity	eligible class but lower coverage / later PDB ID
+8186	P55072	3HU3	1	2.2	A	X-ray	81	81	author_and_software_defined_assembly	6	252	3831.1	sensitivity	eligible class but lower coverage / later PDB ID
+8186	P55072	4KO8	1	1.98	A	X-ray	81	81	author_and_software_defined_assembly	6	261	3818.3	sensitivity	eligible class but lower coverage / later PDB ID
+8186	P55072	5DYG	1	2.2	A	X-ray	81	81	author_and_software_defined_assembly	6	264	3712.4	sensitivity	eligible class but lower coverage / later PDB ID
+8186	P55072	5FTJ	1	2.3	A	EM	81	81	author_defined_assembly	6	395	6444.8	sensitivity	eligible class but lower coverage / later PDB ID
+8186	P55072	5FTK	1	2.4	A	EM	81	81	author_defined_assembly	6	426	6018.4	sensitivity	eligible class but lower coverage / later PDB ID
+8186	P55072	7LMY	1	2.4	A	EM	81	81	author_defined_assembly	6	395	7353.3	sensitivity	eligible class but lower coverage / later PDB ID
+8186	P55072	7PUX	1	1.73	A	X-ray	81	81	author_and_software_defined_assembly	6	258	3432.9	sensitivity	eligible class but lower coverage / later PDB ID
+8186	P55072	9MPQ	1	2.3	A	EM	81	81	author_defined_assembly	6	484	7178.8	sensitivity	eligible class but lower coverage / later PDB ID
+8186	P55072	9OHN	1	2.46	A	EM	81	81	author_and_software_defined_assembly	12	936	7253.4	sensitivity	eligible class but lower coverage / later PDB ID
+8186	P55072	9Y07	1	2.41	A	EM	81	81	author_and_software_defined_assembly	6	528	7149.2	sensitivity	eligible class but lower coverage / later PDB ID
+8186	P55072	9Y09	1	2.4	A	EM	81	81	author_and_software_defined_assembly	6	540	7205.2	sensitivity	eligible class but lower coverage / later PDB ID
+8186	P55072	9YP8	1	2.4	A	EM	81	81	author_and_software_defined_assembly	12	864	7477.1	sensitivity	eligible class but lower coverage / later PDB ID
+8186	P55072	3HU1	1	2.81	B	X-ray	81	81	software_defined_assembly	6	253	3999.3	excluded	class B while a class A structure exists
+8186	P55072	3HU2	1	2.85	B	X-ray	81	81	software_defined_assembly	6	270	4157.4	excluded	class B while a class A structure exists
+8186	P55072	4KLN	1	2.62	B	X-ray	81	81	author_and_software_defined_assembly	6	247	3867.2	excluded	class B while a class A structure exists
+8186	P55072	4KOD	1	2.96	B	X-ray	81	81	author_and_software_defined_assembly	6	225	2994.9	excluded	class B while a class A structure exists
+8186	P55072	5C18	1	3.3	B	X-ray	81	81	software_defined_assembly	6	514	6921.7	excluded	class B while a class A structure exists
+8186	P55072	5FTL	1	3.3	B	EM	81	81	author_defined_assembly	6	385	5582.5	excluded	class B while a class A structure exists
+8186	P55072	5FTM	1	3.2	B	EM	81	81	author_defined_assembly	6	509	6855.2	excluded	class B while a class A structure exists
+8186	P55072	5FTN	1	3.3	B	EM	81	81	author_and_software_defined_assembly	6	528	7084.4	excluded	class B while a class A structure exists
+8186	P55072	7BPA	1	3.3	B	EM	81	81	author_defined_assembly	6	369	5722.7	excluded	class B while a class A structure exists
+8186	P55072	7JY5	1	2.89	B	EM	81	81	author_defined_assembly	6	492	7114.4	excluded	class B while a class A structure exists
+8186	P55072	7L5W	1	3.34	B	EM	81	81	author_defined_assembly	12	1029	8184.3	excluded	class B while a class A structure exists
+8186	P55072	7RL7	1	3.0	B	EM	81	81	author_defined_assembly	6	565	8061.3	excluded	class B while a class A structure exists
+8186	P55072	7RL9	1	3.3	B	EM	81	81	author_defined_assembly	6	489	7276.8	excluded	class B while a class A structure exists
+8186	P55072	7RLA	1	3.1	B	EM	81	81	author_defined_assembly	6	515	7534.1	excluded	class B while a class A structure exists
+8186	P55072	7RLB	1	3.3	B	EM	81	81	author_defined_assembly	6	441	7161.8	excluded	class B while a class A structure exists
+8186	P55072	7RLC	1	3.2	B	EM	81	81	author_defined_assembly	6	439	6873.9	excluded	class B while a class A structure exists
+8186	P55072	7RLD	1	3.4	B	EM	81	81	author_defined_assembly	6	425	6859.0	excluded	class B while a class A structure exists
+8186	P55072	7RLF	1	3.1	B	EM	81	81	author_defined_assembly	6	506	7096.8	excluded	class B while a class A structure exists
+8186	P55072	7RLH	1	3.0	B	EM	81	81	author_defined_assembly	6	522	7472.1	excluded	class B while a class A structure exists
+8186	P55072	7RLI	1	3.1	B	EM	81	81	author_defined_assembly	12	1102	8116.1	excluded	class B while a class A structure exists
+8186	P55072	7VCS	1	3.32	B	EM	81	81	author_defined_assembly	12	848	8180.2	excluded	class B while a class A structure exists
+8186	P55072	7VCT	1	3.21	B	EM	81	81	author_defined_assembly	6	336	6693.7	excluded	class B while a class A structure exists
+8186	P55072	7VCU	1	3.15	B	EM	81	81	author_defined_assembly	12	844	7660.0	excluded	class B while a class A structure exists
+8186	P55072	7VCV	1	3.21	B	EM	81	81	author_defined_assembly	6	470	7508.5	excluded	class B while a class A structure exists
+8186	P55072	7VCX	1	3.24	B	EM	81	81	author_defined_assembly	6	438	6602.5	excluded	class B while a class A structure exists
+8186	P55072	8OOI	1	2.61	B	EM	81	81	author_defined_assembly	6	465	7587.1	excluded	class B while a class A structure exists
+8186	P55072	8PQX	1	3.3	B	EM	81	81	author_and_software_defined_assembly	6	441	6960.1	excluded	class B while a class A structure exists
+8186	P55072	8R0E	1	2.7	B	EM	81	81	author_and_software_defined_assembly	6	323	6139.6	excluded	class B while a class A structure exists
+8186	P55072	8RS9	1	3.4	B	EM	81	81	author_and_software_defined_assembly	6	301	5252.9	excluded	class B while a class A structure exists
+8186	P55072	8RSB	1	3.4	B	EM	81	81	author_and_software_defined_assembly	6	309	5280.0	excluded	class B while a class A structure exists
+8186	P55072	8UV2	1	3.23	B	EM	81	81	author_and_software_defined_assembly	6	510	8133.2	excluded	class B while a class A structure exists
+8186	P55072	8UVO	1	3.22	B	EM	81	81	author_defined_assembly	6	405	6292.1	excluded	class B while a class A structure exists
+8186	P55072	8UVQ	1	3.42	B	EM	81	81	author_defined_assembly	6	528	8219.0	excluded	class B while a class A structure exists
+8186	P55072	8VKU	1	3.5	B	EM	81	81	author_defined_assembly	6	141	3233.8	excluded	class B while a class A structure exists
+8186	P55072	8VLS	1	2.9	B	EM	81	81	author_defined_assembly	12	424	4046.1	excluded	class B while a class A structure exists
+8186	P55072	9BOQ	1	3.33	B	EM	81	81	author_and_software_defined_assembly	12	1224	8679.3	excluded	class B while a class A structure exists
+8186	P55072	9Y03	1	2.53	B	EM	81	81	author_and_software_defined_assembly	6	394	5705.2	excluded	class B while a class A structure exists
+8186	P55072	9Y04	1	2.55	B	EM	81	81	author_and_software_defined_assembly	6	503	7299.4	excluded	class B while a class A structure exists
+8186	P55072	9Y05	1	2.58	B	EM	81	81	author_and_software_defined_assembly	12	950	7794.6	excluded	class B while a class A structure exists
+8186	P55072	9Y06	1	2.74	B	EM	81	81	author_and_software_defined_assembly	6	412	6087.9	excluded	class B while a class A structure exists
+8186	P55072	9Y08	1	2.78	B	EM	81	81	author_and_software_defined_assembly	6	425	5974.6	excluded	class B while a class A structure exists
+8186	P55072	9Y0B	1	2.61	B	EM	81	81	author_and_software_defined_assembly	6	361	5670.4	excluded	class B while a class A structure exists
+8186	P55072	9Y0C	1	2.61	B	EM	81	81	author_and_software_defined_assembly	6	501	7013.1	excluded	class B while a class A structure exists
+8186	P55072	9YP6	1	2.8	B	EM	81	81	author_and_software_defined_assembly	6	396	6662.3	excluded	class B while a class A structure exists
+8186	P55072	5C19	1	4.2	C	X-ray	81	81	author_and_software_defined_assembly	6	425	6903.0	excluded	resolution >3.5 A or missing (sensitivity only)
+8186	P55072	5C1A	1	3.8	C	X-ray	81	81	author_and_software_defined_assembly	6	532	7441.3	excluded	resolution >3.5 A or missing (sensitivity only)
+8186	P55072	5DYI	1	3.71	C	X-ray	81	81	author_and_software_defined_assembly	6	225	3251.0	excluded	resolution >3.5 A or missing (sensitivity only)
+8186	P55072	7BP8	1	3.9	C	EM	81	81	author_defined_assembly	6	431	6516.4	excluded	resolution >3.5 A or missing (sensitivity only)
+8186	P55072	7BP9	1	3.6	C	EM	81	81	author_defined_assembly	6	404	6277.1	excluded	resolution >3.5 A or missing (sensitivity only)
+8186	P55072	7BPB	1	4.3	C	EM	81	81	author_defined_assembly	6	342	5397.8	excluded	resolution >3.5 A or missing (sensitivity only)
+8186	P55072	7K56	1	3.9	C	EM	81	81	author_defined_assembly	12	732	7561.0	excluded	resolution >3.5 A or missing (sensitivity only)
+8186	P55072	7K57	1	3.7	C	EM	81	81	author_defined_assembly	12	616	7106.4	excluded	resolution >3.5 A or missing (sensitivity only)
+8186	P55072	7K59	1	4.2	C	EM	81	81	author_defined_assembly	6	284	6260.2	excluded	resolution >3.5 A or missing (sensitivity only)
+8186	P55072	7L5X	1	6.1	C	EM	81	81	author_defined_assembly	12	311	1409.5	excluded	resolution >3.5 A or missing (sensitivity only)
+8186	P55072	7MDM	1	4.86	C	EM	81	81	author_defined_assembly	6	433	6326.9	excluded	resolution >3.5 A or missing (sensitivity only)
+8186	P55072	7MDO	1	4.12	C	EM	81	81	author_defined_assembly	6	380	5990.4	excluded	resolution >3.5 A or missing (sensitivity only)
+8186	P55072	7R7U	1	4.3	C	EM	81	81	author_defined_assembly	6	437	7060.0	excluded	resolution >3.5 A or missing (sensitivity only)
+8186	P55072	7RL6	1	3.7	C	EM	81	81	author_defined_assembly	6	495	7852.3	excluded	resolution >3.5 A or missing (sensitivity only)
+8186	P55072	7RLG	1	3.7	C	EM	81	81	author_defined_assembly	6	496	7697.5	excluded	resolution >3.5 A or missing (sensitivity only)
+8186	P55072	7RLJ	1	3.8	C	EM	81	81	author_defined_assembly	12	988	7365.4	excluded	resolution >3.5 A or missing (sensitivity only)
+8186	P55072	8RSC	1	3.6	C	EM	81	81	author_and_software_defined_assembly	6	312	5139.4	excluded	resolution >3.5 A or missing (sensitivity only)
+8186	P55072	8UVP	1	3.6	C	EM	81	81	author_and_software_defined_assembly	6	462	6571.5	excluded	resolution >3.5 A or missing (sensitivity only)
+8186	P55072	8VOV	1	3.6	C	EM	81	81	author_defined_assembly	6	165	3543.8	excluded	resolution >3.5 A or missing (sensitivity only)
+8186	P55072	6MCK	1	3.77	C	X-ray	0	81	author_and_software_defined_assembly	12	801	6358.5	excluded	resolution >3.5 A or missing (sensitivity only)
+8187	P55265	1QBJ	1	2.1	A	X-ray	65	128	author_defined_assembly	2	0	-0.0	primary	best resolution class; tie-break by coverage then PDB ID
+8187	P55265	3F21	1	2.2	A	X-ray	65	128	author_and_software_defined_assembly	2	0	0.0	sensitivity	eligible class but lower coverage / later PDB ID
+8187	P55265	3F22	1	2.5	A	X-ray	65	128	author_and_software_defined_assembly	2	0	0.0	sensitivity	eligible class but lower coverage / later PDB ID
+8187	P55265	2GXB	1	2.25	A	X-ray	61	128	author_defined_assembly	2	0	0.0	sensitivity	eligible class but lower coverage / later PDB ID
+8187	P55265	7C0I	1	2.4	A	X-ray	15	128	author_and_software_defined_assembly	2	0	0.0	sensitivity	eligible class but lower coverage / later PDB ID
+8187	P55265	7ZJ1	1	1.65	A	X-ray	0	128	author_and_software_defined_assembly	2	15	580.9	sensitivity	eligible class but lower coverage / later PDB ID
+8187	P55265	9B83	1	3.01	B	EM	128	128	author_defined_assembly	2	23	1127.3	excluded	class B while a class A structure exists
+8187	P55265	9B84	1	3.2	B	EM	128	128	author_defined_assembly	2	17	1013.6	excluded	class B while a class A structure exists
+8187	P55265	3F23	1	2.7	B	X-ray	65	128	author_defined_assembly	2	0	0.0	excluded	class B while a class A structure exists
+8187	P55265	2ACJ	1	2.6	B	X-ray	61	128	author_defined_assembly	4	2	145.5	excluded	class B while a class A structure exists
+8187	P55265	3IRQ	1	2.8	B	X-ray	61	128	author_and_software_defined_assembly	4	3	91.4	excluded	class B while a class A structure exists
+8187	P55265	3IRR	1	2.65	B	X-ray	61	128	author_defined_assembly	4	1	34.6	excluded	class B while a class A structure exists
+8187	P55265	5ZUO	1	2.902	B	X-ray	61	128	author_and_software_defined_assembly	4	0	104.9	excluded	class B while a class A structure exists
+8187	P55265	5ZUP	1	2.9	B	X-ray	61	128	author_and_software_defined_assembly	4	3	140.3	excluded	class B while a class A structure exists
+8187	P55265	5ZU1	1	3.009	B	X-ray	59	128	author_and_software_defined_assembly	4	0	99.8	excluded	class B while a class A structure exists
+8187	P55265	7C0J	1	2.75	B	X-ray	14	128	author_and_software_defined_assembly	2	0	10.9	excluded	class B while a class A structure exists
+8187	P55265	7ZLQ	1	2.8	B	X-ray	0	128	author_defined_assembly	2	15	564.8	excluded	class B while a class A structure exists
+8187	P55265	9B89	1	3.87	C	EM	128	128	author_defined_assembly	2	25	1187.2	excluded	resolution >3.5 A or missing (sensitivity only)
+8192	P78563	7KFN	1	2.5	A	X-ray	0	61	author_and_software_defined_assembly	2	24	1128.0	primary	best resolution class; tie-break by coverage then PDB ID
+8192	P78563	5ED1	1	2.77	B	X-ray	0	61	author_and_software_defined_assembly	2	23	1146.4	excluded	class B while a class A structure exists
+8192	P78563	5HP2	1	2.983	B	X-ray	0	61	author_and_software_defined_assembly	2	25	1148.1	excluded	class B while a class A structure exists
+8192	P78563	5HP3	1	3.091	B	X-ray	0	61	author_and_software_defined_assembly	2	21	1143.8	excluded	class B while a class A structure exists
+8192	P78563	6VFF	1	2.8	B	X-ray	0	61	author_and_software_defined_assembly	2	20	1058.3	excluded	class B while a class A structure exists
+8192	P78563	8E0F	1	2.7	B	X-ray	0	61	author_and_software_defined_assembly	2	23	1122.1	excluded	class B while a class A structure exists
+8192	P78563	8E4X	1	2.8	B	X-ray	0	61	author_and_software_defined_assembly	2	27	1185.7	excluded	class B while a class A structure exists
+8192	P78563	9D5J	1	2.8	B	X-ray	0	61	author_and_software_defined_assembly	2	22	1059.4	excluded	class B while a class A structure exists
+8192	P78563	9D5K	1	2.697	B	X-ray	0	61	author_and_software_defined_assembly	2	23	1052.7	excluded	class B while a class A structure exists
+8192	P78563	9OP3	1	2.59	B	X-ray	0	61	author_and_software_defined_assembly	2	21	1103.6	excluded	class B while a class A structure exists
+8194	Q05086	6SJV	1	2.029	A	X-ray	0	57	author_defined_assembly	2	28	1251.7	primary	best resolution class; tie-break by coverage then PDB ID
+8194	Q05086	6TGK	1	1.3	A	X-ray	0	57	author_and_software_defined_assembly	2	52	3118.3	sensitivity	eligible class but lower coverage / later PDB ID
+8194	Q05086	9U4A	1	3.3	B	EM	57	57	author_defined_assembly	4	87	2423.0	excluded	class B while a class A structure exists
+8194	Q05086	9U4C	1	3.49	B	EM	57	57	author_defined_assembly	2	28	1547.3	excluded	class B while a class A structure exists
+8194	Q05086	1D5F	1	2.8	B	X-ray	0	57	author_and_software_defined_assembly	3	75	2520.8	excluded	class B while a class A structure exists
+8194	Q05086	9U4B	1	3.8	C	EM	57	57	author_defined_assembly	4	90	2118.1	excluded	resolution >3.5 A or missing (sensitivity only)
+8197	Q09472	6DS6	1	1.95	A	X-ray	0	84	author_and_software_defined_assembly	2	12	1059.4	primary	best resolution class; tie-break by coverage then PDB ID
+8197	Q09472	4BHW	1	2.799	B	X-ray	0	84	author_and_software_defined_assembly	2	1	508.9	excluded	class B while a class A structure exists
+8197	Q09472	6GYR	1	3.1	B	X-ray	0	84	author_and_software_defined_assembly	2	2	318.9	excluded	class B while a class A structure exists
+8197	Q09472	5XZC	2	10.7	C	EM	0	84	author_defined_assembly	4	16	254.5	excluded	resolution >3.5 A or missing (sensitivity only)
+8216	Q86YT6	4TSE	3	2.057	A	X-ray	65	65	software_defined_assembly	2	18	1065.6	primary	best resolution class; tie-break by coverage then PDB ID
+8216	Q86YT6	4XI6	2	2.04	A	X-ray	65	65	software_defined_assembly	2	14	952.9	sensitivity	eligible class but lower coverage / later PDB ID
+8216	Q86YT6	8V0D	1	2.4	A	X-ray	0	65	author_and_software_defined_assembly	2	24	953.0	sensitivity	eligible class but lower coverage / later PDB ID
+8222	Q8NB78	4FWE	2	2.13	A	X-ray	52	52	software_defined_assembly	2	18	1128.0	primary	best resolution class; tie-break by coverage then PDB ID
+8222	Q8NB78	4FWJ	3	2.9	B	X-ray	52	52	software_defined_assembly	2	27	1549.9	excluded	class B while a class A structure exists
+8222	Q8NB78	4GU1	3	2.939	B	X-ray	52	52	software_defined_assembly	2	58	3139.0	excluded	class B while a class A structure exists
+8237	Q9BYM8	7YUJ	1	1.865	A	X-ray	43	43	author_and_software_defined_assembly	2	25	1064.1	primary	best resolution class; tie-break by coverage then PDB ID
+8237	Q9BYM8	8K6Q	1	1.59	A	X-ray	0	43	author_and_software_defined_assembly	2	20	1360.5	sensitivity	eligible class but lower coverage / later PDB ID
+8246	Q9NW38	3ZQS	1	2.0	A	X-ray	0	67	author_and_software_defined_assembly	4	40	1144.3	primary	best resolution class; tie-break by coverage then PDB ID

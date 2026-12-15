@@ -1,0 +1,128 @@
+{
+ "seeds": [
+  "1111",
+  "2222",
+  "3333"
+ ],
+ "n_pairs": 22,
+ "within_pair_sd_median": 2.87,
+ "within_pair_sd_max": 7.76,
+ "pooled_within_pair_sd": 3.64,
+ "pooled_df": 44,
+ "icc1": 0.904,
+ "icc_1_k_pair_mean": 0.966,
+ "sign_consistency": "20/22",
+ "sign_consistency_fraction": 0.909,
+ "pair_details": {
+  "1B4F_proteinmpnn": [
+   18.51,
+   22.64,
+   16.63
+  ],
+  "1B4F_solublempnn": [
+   20.02,
+   32.12,
+   31.13
+  ],
+  "1RV1_proteinmpnn": [
+   10.29,
+   14.3,
+   6.33
+  ],
+  "1RV1_solublempnn": [
+   9.93,
+   15.44,
+   15.47
+  ],
+  "1SHF_proteinmpnn": [
+   -0.52,
+   0.27,
+   0.24
+  ],
+  "1SHF_solublempnn": [
+   -1.36,
+   -4.37,
+   -4.27
+  ],
+  "1YVS_proteinmpnn": [
+   28.71,
+   31.49,
+   29.51
+  ],
+  "1YVS_solublempnn": [
+   40.84,
+   34.71,
+   37.14
+  ],
+  "2HDA_proteinmpnn": [
+   -3.47,
+   0.53,
+   -4.13
+  ],
+  "2HDA_solublempnn": [
+   6.15,
+   9.51,
+   8.07
+  ],
+  "2K1K_proteinmpnn": [
+   8.31,
+   13.65,
+   11.13
+  ],
+  "2K1K_solublempnn": [
+   31.85,
+   32.08,
+   29.89
+  ],
+  "2OO9_proteinmpnn": [
+   3.48,
+   18.98,
+   11.94
+  ],
+  "2OO9_solublempnn": [
+   18.58,
+   15.94,
+   8.91
+  ],
+  "3DDT_proteinmpnn": [
+   20.4,
+   19.76,
+   29.75
+  ],
+  "3DDT_solublempnn": [
+   23.47,
+   23.84,
+   14.22
+  ],
+  "5ZI6_proteinmpnn": [
+   7.94,
+   6.51,
+   7.49
+  ],
+  "5ZI6_solublempnn": [
+   9.79,
+   6.2,
+   3.62
+  ],
+  "6DS6_proteinmpnn": [
+   16.41,
+   13.87,
+   12.65
+  ],
+  "6DS6_solublempnn": [
+   2.2,
+   3.09,
+   0.26
+  ],
+  "7MNK_proteinmpnn": [
+   16.39,
+   23.12,
+   17.76
+  ],
+  "7MNK_solublempnn": [
+   28.57,
+   25.03,
+   27.87
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "npz_assemblies": 201,
+ "residues": 90882,
+ "entries": 748,
+ "misses": {
+  "results/mpnn_npz_backbone/proteinmpnn_2Y43_assembly1.npz: 17": 1,
+  "results/mpnn_npz_backbone/proteinmpnn_5TGL_assembly1.npz: 6 ": 1,
+  "results/mpnn_npz_backbone/proteinmpnn_5VC8_assembly1.npz: 24": 1,
+  "results/mpnn_npz_backbone/proteinmpnn_6PFL_assembly1.npz: 30": 1,
+  "results/mpnn_npz_backbone/proteinmpnn_8S1C_assembly1.npz: 12": 1,
+  "results/mpnn_npz_backbone/solublempnn_2Y43_assembly1.npz: 17": 1,
+  "missing_inputs": 1,
+  "results/mpnn_npz_backbone/solublempnn_5TGL_assembly1.npz: 6 ": 1,
+  "results/mpnn_npz_backbone/solublempnn_5VC8_assembly1.npz: 24": 1,
+  "results/mpnn_npz_backbone/solublempnn_6PFL_assembly1.npz: 30": 1,
+  "results/mpnn_npz_backbone/solublempnn_8S1C_assembly1.npz: 12": 1
+ },
+ "coverage_incomplete": [],
+ "interface_core_sign_distribution": {
+  "proteinmpnn": {
+   "enzymes_with_data": 92,
+   "negative_lt_-0.05": 87,
+   "positive_gt_0.05": 3,
+   "near_zero": 2,
+   "median": -0.6061,
+   "mean": -0.7161,
+   "min": -2.6411,
+   "max": 0.2289
+  },
+  "solublempnn": {
+   "enzymes_with_data": 92,
+   "negative_lt_-0.05": 89,
+   "positive_gt_0.05": 1,
+   "near_zero": 2,
+   "median": -0.7807,
+   "mean": -0.8454,
+   "min": -3.1054,
+   "max": 0.0673
+  }
+ }
+}

@@ -1,0 +1,3 @@
+pdb	context	n_mutations	dg_wt	dg_design	ddg	recovery	dSASA_wt	dSASA_design	n_mutations_scored_pair	ddg_per_mut	dg_design_per_100A2	dg_wt_per_100A2	rel_ddg_pct_wt
+7XT2	assembly	104	-400.19	-425.01	-24.82	0.4409	11216.1	11209.4	104	-0.2387	-3.792	-3.568	-6.2
+7XT2	single	142	-400.19	-219.11	181.08	0.2366	11216.1	8091.1	142	1.2752	-2.708	-3.568	45.25

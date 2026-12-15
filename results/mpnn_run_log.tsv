@@ -1,0 +1,3542 @@
+model	pdb	assembly_id	input	n_residues	precision	seconds	status	note
+proteinmpnn	4R0P	1	assembly	60	fp32	9.4	ok	
+proteinmpnn	4R0P	1	single	6	fp32	10.2	ok	
+proteinmpnn	2K1K	1	assembly	76	fp32	9.2	ok	
+proteinmpnn	2K1K	1	single	38	fp32	8.5	ok	
+proteinmpnn	2K1L	1	assembly	76	fp32	6.4	ok	
+proteinmpnn	2K1L	1	single	38	fp32	8.0	ok	
+proteinmpnn	5TGL	1	assembly	530	fp32	8.2	ok	
+proteinmpnn	5TGL	1	single	265	fp32	8.1	ok	
+proteinmpnn	2K9Y	1	assembly	82	fp32	6.5	ok	
+proteinmpnn	2K9Y	1	single	41	fp32	7.9	ok	
+proteinmpnn	2OO9	1	assembly	90	fp32	8.4	ok	
+proteinmpnn	2OO9	1	single	46	fp32	6.6	ok	
+proteinmpnn	3DDT	1	assembly	95	fp32	9.0	ok	
+proteinmpnn	3DDT	1	single	48	fp32	7.9	ok	
+proteinmpnn	8K6Q	1	assembly	103	fp32	8.8	ok	
+proteinmpnn	8K6Q	1	single	57	fp32	6.9	ok	
+proteinmpnn	5ZI6	1	assembly	110	fp32	9.1	ok	
+proteinmpnn	5ZI6	1	single	55	fp32	9.6	ok	
+proteinmpnn	6DS6	1	assembly	106	fp32	9.4	ok	
+proteinmpnn	6DS6	1	single	53	fp32	6.3	ok	
+proteinmpnn	7C0J	1	assembly	121	fp32	13.0	ok	
+proteinmpnn	7C0J	1	single	59	fp32	9.7	ok	
+proteinmpnn	5XZC	2	assembly	928	fp32	5.9	ok	
+proteinmpnn	5XZC	2	single	232	fp32	8.0	ok	
+proteinmpnn	3SOX	3	assembly	130	fp32	10.0	ok	
+proteinmpnn	3SOX	3	single	65	fp32	8.8	ok	
+proteinmpnn	7AI1	1	assembly	123	fp32	6.4	ok	
+proteinmpnn	7AI1	1	single	62	fp32	8.8	ok	
+proteinmpnn	7AI0	1	assembly	124	fp32	9.6	ok	
+proteinmpnn	7AI0	1	single	62	fp32	6.1	ok	
+proteinmpnn	2HDP	1	assembly	126	fp32	9.0	ok	
+proteinmpnn	2HDP	1	single	63	fp32	8.4	ok	
+proteinmpnn	2GXB	1	assembly	125	fp32	11.0	ok	
+proteinmpnn	2GXB	1	single	62	fp32	7.1	ok	
+proteinmpnn	8S1C	1	assembly	122	fp32	10.1	ok	
+proteinmpnn	8S1C	1	single	61	fp32	8.9	ok	
+proteinmpnn	2IIM	1	assembly	124	fp32	7.2	ok	
+proteinmpnn	2IIM	1	single	62	fp32	9.4	ok	
+proteinmpnn	7MNK	1	assembly	120	fp32	9.6	ok	
+proteinmpnn	7MNK	1	single	30	fp32	8.4	ok	
+proteinmpnn	3F22	1	assembly	127	fp32	7.3	ok	
+proteinmpnn	3F22	1	single	65	fp32	9.0	ok	
+proteinmpnn	3F23	1	assembly	127	fp32	9.8	ok	
+proteinmpnn	3F23	1	single	65	fp32	8.5	ok	
+proteinmpnn	1QBJ	1	assembly	128	fp32	10.3	ok	
+proteinmpnn	1QBJ	1	single	65	fp32	5.7	ok	
+proteinmpnn	7C0I	1	assembly	128	fp32	13.8	ok	
+proteinmpnn	7C0I	1	single	61	fp32	9.8	ok	
+proteinmpnn	3F21	1	assembly	130	fp32	7.0	ok	
+proteinmpnn	3F21	1	single	67	fp32	8.9	ok	
+proteinmpnn	6AQB	1	assembly	140	fp32	8.9	ok	
+proteinmpnn	6AQB	1	single	70	fp32	6.9	ok	
+proteinmpnn	6CQ7	2	assembly	146	fp32	10.3	ok	
+proteinmpnn	6CQ7	2	single	73	fp32	9.1	ok	
+proteinmpnn	6C4S	1	assembly	148	fp32	9.2	ok	
+proteinmpnn	6C4S	1	single	74	fp32	6.9	ok	
+proteinmpnn	5K26	1	assembly	152	fp32	9.7	ok	
+proteinmpnn	5K26	1	single	77	fp32	8.6	ok	
+proteinmpnn	5VZV	1	assembly	154	fp32	6.3	ok	
+proteinmpnn	5VZV	1	single	77	fp32	8.5	ok	
+proteinmpnn	8H7A	1	assembly	154	fp32	9.0	ok	
+proteinmpnn	8H7A	1	single	77	fp32	8.2	ok	
+proteinmpnn	7ZJ1	1	assembly	166	fp32	6.5	ok	
+proteinmpnn	7ZJ1	1	single	82	fp32	9.2	ok	
+proteinmpnn	7ZLQ	1	assembly	164	fp32	9.1	ok	
+proteinmpnn	7ZLQ	1	single	82	fp32	8.3	ok	
+proteinmpnn	3NY5	1	assembly	164	fp32	6.5	ok	
+proteinmpnn	3NY5	1	single	80	fp32	8.0	ok	
+proteinmpnn	3LRQ	1	assembly	166	fp32	8.8	ok	
+proteinmpnn	3LRQ	1	single	82	fp32	8.2	ok	
+proteinmpnn	3LBK	2	assembly	170	fp32	6.7	ok	
+proteinmpnn	3LBK	2	single	85	fp32	8.1	ok	
+proteinmpnn	5IT3	1	assembly	170	fp32	8.9	ok	
+proteinmpnn	5IT3	1	single	85	fp32	6.1	ok	
+proteinmpnn	3VBG	1	assembly	169	fp32	9.6	ok	
+proteinmpnn	3VBG	1	single	84	fp32	8.5	ok	
+proteinmpnn	5JDJ	1	assembly	181	fp32	10.7	ok	
+proteinmpnn	5JDJ	1	single	91	fp32	6.5	ok	
+proteinmpnn	2Y43	1	assembly	178	fp32	10.0	ok	
+proteinmpnn	2Y43	1	single	89	fp32	8.9	ok	
+proteinmpnn	2VPH	1	assembly	190	fp32	10.2	ok	
+proteinmpnn	2VPH	1	single	98	fp32	8.7	ok	
+proteinmpnn	8AEU	1	assembly	174	fp32	10.6	ok	
+proteinmpnn	8AEU	1	single	87	fp32	6.5	ok	
+proteinmpnn	5HMK	3	assembly	177	fp32	9.1	ok	
+proteinmpnn	5HMK	3	single	86	fp32	9.6	ok	
+proteinmpnn	4GHO	1	assembly	192	fp32	9.0	ok	
+proteinmpnn	4GHO	1	single	96	fp32	6.7	ok	
+proteinmpnn	4HG7	2	assembly	182	fp32	9.9	ok	
+proteinmpnn	4HG7	2	single	91	fp32	8.7	ok	
+proteinmpnn	4J5G	3	assembly	192	fp32	7.4	ok	
+proteinmpnn	4J5G	3	single	96	fp32	9.2	ok	
+proteinmpnn	5J7G	1	assembly	189	fp32	10.3	ok	
+proteinmpnn	5J7G	1	single	94	fp32	7.0	ok	
+proteinmpnn	1GMP	1	assembly	192	fp32	10.6	ok	
+proteinmpnn	1GMP	1	single	96	fp32	8.5	ok	
+proteinmpnn	1GMR	1	assembly	192	fp32	10.5	ok	
+proteinmpnn	1GMR	1	single	96	fp32	6.2	ok	
+proteinmpnn	4J5K	3	assembly	192	fp32	9.7	ok	
+proteinmpnn	4J5K	3	single	96	fp32	8.5	ok	
+proteinmpnn	1RGE	1	assembly	192	fp32	7.8	ok	
+proteinmpnn	1RGE	1	single	96	fp32	9.7	ok	
+proteinmpnn	1RGF	1	assembly	192	fp32	9.3	ok	
+proteinmpnn	1RGF	1	single	96	fp32	8.7	ok	
+proteinmpnn	1RGG	1	assembly	192	fp32	8.0	ok	
+proteinmpnn	1RGG	1	single	96	fp32	8.5	ok	
+proteinmpnn	1RGH	1	assembly	192	fp32	9.4	ok	
+proteinmpnn	1RGH	1	single	96	fp32	7.3	ok	
+proteinmpnn	3B76	1	assembly	203	fp32	9.5	ok	
+proteinmpnn	3B76	1	single	101	fp32	8.5	ok	
+proteinmpnn	7BJ0	1	assembly	187	fp32	10.4	ok	
+proteinmpnn	7BJ0	1	single	93	fp32	7.0	ok	
+proteinmpnn	6I29	1	assembly	186	fp32	9.6	ok	
+proteinmpnn	6I29	1	single	93	fp32	8.3	ok	
+proteinmpnn	3US4	2	assembly	194	fp32	7.2	ok	
+proteinmpnn	3US4	2	single	97	fp32	9.1	ok	
+proteinmpnn	1I0X	5	assembly	207	fp32	10.0	ok	
+proteinmpnn	1I0X	5	single	104	fp32	8.7	ok	
+proteinmpnn	5BIR	3	assembly	208	fp32	7.9	ok	
+proteinmpnn	5BIR	3	single	104	fp32	8.4	ok	
+proteinmpnn	5HMH	3	assembly	194	fp32	10.3	ok	
+proteinmpnn	5HMH	3	single	95	fp32	7.0	ok	
+proteinmpnn	5TRF	6	assembly	196	fp32	9.1	ok	
+proteinmpnn	5TRF	6	single	98	fp32	8.7	ok	
+proteinmpnn	1T4E	1	assembly	192	fp32	9.1	ok	
+proteinmpnn	1T4E	1	single	96	fp32	9.3	ok	
+proteinmpnn	5HMI	3	assembly	196	fp32	9.5	ok	
+proteinmpnn	5HMI	3	single	96	fp32	8.5	ok	
+proteinmpnn	5J7F	1	assembly	200	fp32	7.5	ok	
+proteinmpnn	5J7F	1	single	101	fp32	8.9	ok	
+proteinmpnn	3OSE	2	assembly	200	fp32	10.4	ok	
+proteinmpnn	3OSE	2	single	100	fp32	8.6	ok	
+proteinmpnn	4U17	1	assembly	206	fp32	10.0	ok	
+proteinmpnn	4U17	1	single	102	fp32	8.7	ok	
+proteinmpnn	1BKF	1	assembly	214	fp32	10.8	ok	
+proteinmpnn	1BKF	1	single	107	fp32	4.4	ok	
+proteinmpnn	1BL4	1	assembly	214	fp32	9.6	ok	
+proteinmpnn	1BL4	1	single	107	fp32	8.9	ok	
+proteinmpnn	1EYM	1	assembly	214	fp32	9.1	ok	
+proteinmpnn	1EYM	1	single	107	fp32	8.7	ok	
+proteinmpnn	1A7X	1	assembly	214	fp32	9.8	ok	
+proteinmpnn	1A7X	1	single	107	fp32	8.9	ok	
+proteinmpnn	1D6O	3	assembly	214	fp32	6.9	ok	
+proteinmpnn	1D6O	3	single	107	fp32	9.8	ok	
+proteinmpnn	1D7H	3	assembly	214	fp32	10.6	ok	
+proteinmpnn	1D7H	3	single	107	fp32	6.7	ok	
+proteinmpnn	1D7I	3	assembly	214	fp32	9.7	ok	
+proteinmpnn	1D7I	3	single	107	fp32	8.4	ok	
+proteinmpnn	1D7J	3	assembly	214	fp32	9.5	ok	
+proteinmpnn	1D7J	3	single	107	fp32	6.1	ok	
+proteinmpnn	1FKD	1	assembly	214	fp32	10.7	ok	
+proteinmpnn	1FKD	1	single	107	fp32	8.6	ok	
+proteinmpnn	1FKF	1	assembly	214	fp32	7.1	ok	
+proteinmpnn	1FKF	1	single	107	fp32	8.8	ok	
+proteinmpnn	1FKI	1	assembly	214	fp32	9.5	ok	
+proteinmpnn	1FKI	1	single	107	fp32	8.6	ok	
+proteinmpnn	1FKJ	1	assembly	214	fp32	7.3	ok	
+proteinmpnn	1FKJ	1	single	107	fp32	8.6	ok	
+proteinmpnn	1QPF	1	assembly	214	fp32	9.9	ok	
+proteinmpnn	1QPF	1	single	107	fp32	6.3	ok	
+proteinmpnn	1QPL	1	assembly	214	fp32	9.4	ok	
+proteinmpnn	1QPL	1	single	107	fp32	8.7	ok	
+proteinmpnn	2FKE	1	assembly	214	fp32	9.0	ok	
+proteinmpnn	2FKE	1	single	107	fp32	8.3	ok	
+proteinmpnn	4HBM	9	assembly	210	fp32	8.9	ok	
+proteinmpnn	4HBM	9	single	106	fp32	7.8	ok	
+proteinmpnn	8X6P	1	assembly	216	fp32	9.3	ok	
+proteinmpnn	8X6P	1	single	108	fp32	9.2	ok	
+proteinmpnn	6TGK	1	assembly	210	fp32	8.0	ok	
+proteinmpnn	6TGK	1	single	105	fp32	7.9	ok	
+proteinmpnn	2F56	4	assembly	216	fp32	9.8	ok	
+proteinmpnn	2F56	4	single	108	fp32	8.6	ok	
+proteinmpnn	3KCH	1	assembly	216	fp32	7.4	ok	
+proteinmpnn	3KCH	1	single	108	fp32	8.4	ok	
+proteinmpnn	9WHC	1	assembly	230	fp32	9.4	ok	
+proteinmpnn	9WHC	1	single	115	fp32	7.6	ok	
+proteinmpnn	5ZU1	1	assembly	231	fp32	11.3	ok	
+proteinmpnn	5ZU1	1	single	63	fp32	8.9	ok	
+proteinmpnn	2G45	3	assembly	234	fp32	7.9	ok	
+proteinmpnn	2G45	3	single	117	fp32	8.0	ok	
+proteinmpnn	5ZUO	1	assembly	244	fp32	11.0	ok	
+proteinmpnn	5ZUO	1	single	51	fp32	8.0	ok	
+proteinmpnn	9OFX	1	assembly	231	fp32	7.6	ok	
+proteinmpnn	9OFX	1	single	59	fp32	8.6	ok	
+proteinmpnn	4M3L	1	assembly	228	fp32	11.0	ok	
+proteinmpnn	4M3L	1	single	60	fp32	6.6	ok	
+proteinmpnn	5JPP	1	assembly	236	fp32	9.0	ok	
+proteinmpnn	5JPP	1	single	118	fp32	9.0	ok	
+proteinmpnn	5JPU	1	assembly	236	fp32	9.3	ok	
+proteinmpnn	5JPU	1	single	118	fp32	8.3	ok	
+proteinmpnn	2ACJ	1	assembly	247	fp32	11.2	ok	
+proteinmpnn	2ACJ	1	single	53	fp32	5.4	ok	
+proteinmpnn	5ZUP	1	assembly	247	fp32	10.7	ok	
+proteinmpnn	5ZUP	1	single	53	fp32	8.1	ok	
+proteinmpnn	2YYN	1	assembly	227	fp32	8.2	ok	
+proteinmpnn	2YYN	1	single	113	fp32	8.8	ok	
+proteinmpnn	1SHF	1	assembly	236	fp32	9.8	ok	
+proteinmpnn	1SHF	1	single	59	fp32	8.9	ok	
+proteinmpnn	5VC8	1	assembly	252	fp32	7.3	ok	
+proteinmpnn	5VC8	1	single	126	fp32	8.8	ok	
+proteinmpnn	3IRR	1	assembly	251	fp32	11.1	ok	
+proteinmpnn	3IRR	1	single	63	fp32	6.4	ok	
+proteinmpnn	3IRQ	1	assembly	251	fp32	9.8	ok	
+proteinmpnn	3IRQ	1	single	64	fp32	8.5	ok	
+proteinmpnn	9KNA	1	assembly	253	fp32	8.4	ok	
+proteinmpnn	9KNA	1	single	129	fp32	9.5	ok	
+proteinmpnn	5H7R	1	assembly	248	fp32	9.4	ok	
+proteinmpnn	5H7R	1	single	124	fp32	9.2	ok	
+proteinmpnn	4B1A	1	assembly	258	fp32	9.6	ok	
+proteinmpnn	4B1A	1	single	129	fp32	8.9	ok	
+proteinmpnn	5OLM	1	assembly	257	fp32	10.0	ok	
+proteinmpnn	5OLM	1	single	125	fp32	7.7	ok	
+proteinmpnn	9XUA	1	assembly	256	fp32	9.7	ok	
+proteinmpnn	9XUA	1	single	128	fp32	9.1	ok	
+proteinmpnn	9KN9	1	assembly	256	fp32	8.2	ok	
+proteinmpnn	9KN9	1	single	130	fp32	8.7	ok	
+proteinmpnn	3P66	2	assembly	258	fp32	9.6	ok	
+proteinmpnn	3P66	2	single	129	fp32	9.0	ok	
+proteinmpnn	2HU1	2	assembly	258	fp32	10.2	ok	
+proteinmpnn	2HU1	2	single	129	fp32	9.6	ok	
+proteinmpnn	2HU3	2	assembly	258	fp32	9.7	ok	
+proteinmpnn	2HU3	2	single	129	fp32	6.8	ok	
+proteinmpnn	3TMU	2	assembly	258	fp32	10.1	ok	
+proteinmpnn	3TMU	2	single	129	fp32	8.4	ok	
+proteinmpnn	3TMV	2	assembly	258	fp32	9.7	ok	
+proteinmpnn	3TMV	2	single	129	fp32	6.8	ok	
+proteinmpnn	3TMW	2	assembly	258	fp32	9.7	ok	
+proteinmpnn	3TMW	2	single	129	fp32	8.8	ok	
+proteinmpnn	3TMX	2	assembly	258	fp32	7.5	ok	
+proteinmpnn	3TMX	2	single	129	fp32	9.0	ok	
+proteinmpnn	3WU7	2	assembly	258	fp32	9.5	ok	
+proteinmpnn	3WU7	2	single	129	fp32	8.5	ok	
+proteinmpnn	3WU8	2	assembly	258	fp32	8.3	ok	
+proteinmpnn	3WU8	2	single	129	fp32	9.6	ok	
+proteinmpnn	3WU9	2	assembly	258	fp32	10.7	ok	
+proteinmpnn	3WU9	2	single	129	fp32	9.0	ok	
+proteinmpnn	3WUA	2	assembly	258	fp32	7.7	ok	
+proteinmpnn	3WUA	2	single	129	fp32	8.2	ok	
+proteinmpnn	4LYB	2	assembly	258	fp32	10.0	ok	
+proteinmpnn	4LYB	2	single	129	fp32	8.8	ok	
+proteinmpnn	4LYC	2	assembly	258	fp32	7.8	ok	
+proteinmpnn	4LYC	2	single	129	fp32	8.5	ok	
+proteinmpnn	5KKI	2	assembly	258	fp32	10.1	ok	
+proteinmpnn	5KKI	2	single	129	fp32	9.1	ok	
+proteinmpnn	5YKY	1	assembly	258	fp32	7.8	ok	
+proteinmpnn	5YKY	1	single	129	fp32	9.4	ok	
+proteinmpnn	8PTE	1	assembly	258	fp32	11.5	ok	
+proteinmpnn	8PTE	1	single	129	fp32	6.5	ok	
+proteinmpnn	9EX0	1	assembly	258	fp32	11.9	ok	
+proteinmpnn	9EX0	1	single	129	fp32	8.5	ok	
+proteinmpnn	9EX1	1	assembly	258	fp32	9.8	ok	
+proteinmpnn	9EX1	1	single	129	fp32	6.5	ok	
+proteinmpnn	9EX2	1	assembly	258	fp32	10.0	ok	
+proteinmpnn	9EX2	1	single	129	fp32	9.0	ok	
+proteinmpnn	9I8L	1	assembly	258	fp32	8.2	ok	
+proteinmpnn	9I8L	1	single	129	fp32	9.5	ok	
+proteinmpnn	3LN2	1	assembly	260	fp32	9.6	ok	
+proteinmpnn	3LN2	1	single	130	fp32	8.4	ok	
+proteinmpnn	1CKG	1	assembly	260	fp32	8.1	ok	
+proteinmpnn	1CKG	1	single	130	fp32	9.2	ok	
+proteinmpnn	5LVK	1	assembly	260	fp32	9.6	ok	
+proteinmpnn	5LVK	1	single	130	fp32	7.0	ok	
+proteinmpnn	5SZG	1	assembly	262	fp32	9.5	ok	
+proteinmpnn	5SZG	1	single	133	fp32	9.1	ok	
+proteinmpnn	1RV1	1	assembly	255	fp32	7.6	ok	
+proteinmpnn	1RV1	1	single	85	fp32	8.1	ok	
+proteinmpnn	4QF4	1	assembly	264	fp32	12.5	ok	
+proteinmpnn	4QF4	1	single	132	fp32	9.0	ok	
+proteinmpnn	3HEJ	1	assembly	270	fp32	8.2	ok	
+proteinmpnn	3HEJ	1	single	135	fp32	9.0	ok	
+proteinmpnn	3OWF	1	assembly	270	fp32	11.6	ok	
+proteinmpnn	3OWF	1	single	135	fp32	7.2	ok	
+proteinmpnn	5CF1	1	assembly	278	fp32	10.2	ok	
+proteinmpnn	5CF1	1	single	139	fp32	8.9	ok	
+proteinmpnn	9C11	1	assembly	271	fp32	7.6	ok	
+proteinmpnn	9C11	1	single	132	fp32	8.7	ok	
+proteinmpnn	7XEE	1	assembly	284	fp32	9.9	ok	
+proteinmpnn	7XEE	1	single	140	fp32	8.6	ok	
+proteinmpnn	7VWM	1	assembly	289	fp32	7.7	ok	
+proteinmpnn	7VWM	1	single	145	fp32	8.9	ok	
+proteinmpnn	8AMR	1	assembly	310	fp32	11.4	ok	
+proteinmpnn	8AMR	1	single	155	fp32	6.5	ok	
+proteinmpnn	5GKW	3	assembly	290	fp32	10.0	ok	
+proteinmpnn	5GKW	3	single	145	fp32	9.3	ok	
+proteinmpnn	4XBY	1	assembly	289	fp32	9.9	ok	
+proteinmpnn	4XBY	1	single	144	fp32	7.2	ok	
+proteinmpnn	4XDV	1	assembly	289	fp32	10.1	ok	
+proteinmpnn	4XDV	1	single	144	fp32	8.5	ok	
+proteinmpnn	5YQT	1	assembly	289	fp32	7.7	ok	
+proteinmpnn	5YQT	1	single	144	fp32	8.9	ok	
+proteinmpnn	4XDW	1	assembly	290	fp32	10.3	ok	
+proteinmpnn	4XDW	1	single	145	fp32	7.7	ok	
+proteinmpnn	1NWW	1	assembly	291	fp32	12.1	ok	
+proteinmpnn	1NWW	1	single	145	fp32	8.6	ok	
+proteinmpnn	7VWD	1	assembly	291	fp32	10.0	ok	
+proteinmpnn	7VWD	1	single	145	fp32	7.0	ok	
+proteinmpnn	1NU3	1	assembly	292	fp32	10.3	ok	
+proteinmpnn	1NU3	1	single	145	fp32	8.6	ok	
+proteinmpnn	5CF2	1	assembly	292	fp32	8.5	ok	
+proteinmpnn	5CF2	1	single	145	fp32	9.0	ok	
+proteinmpnn	9INR	1	assembly	290	fp32	10.6	ok	
+proteinmpnn	9INR	1	single	145	fp32	7.7	ok	
+proteinmpnn	4XBT	1	assembly	293	fp32	9.5	ok	
+proteinmpnn	4XBT	1	single	149	fp32	8.8	ok	
+proteinmpnn	4XBX	1	assembly	294	fp32	10.0	ok	
+proteinmpnn	4XBX	1	single	149	fp32	6.5	ok	
+proteinmpnn	7VX2	1	assembly	295	fp32	10.1	ok	
+proteinmpnn	7VX2	1	single	144	fp32	8.7	ok	
+proteinmpnn	7YUJ	1	assembly	299	fp32	7.8	ok	
+proteinmpnn	7YUJ	1	single	149	fp32	10.3	ok	
+proteinmpnn	4R9K	1	assembly	299	fp32	10.1	ok	
+proteinmpnn	4R9K	1	single	144	fp32	9.1	ok	
+proteinmpnn	4R9L	1	assembly	300	fp32	8.6	ok	
+proteinmpnn	4R9L	1	single	147	fp32	8.7	ok	
+proteinmpnn	7XEF	1	assembly	302	fp32	10.3	ok	
+proteinmpnn	7XEF	1	single	148	fp32	8.1	ok	
+proteinmpnn	5CK6	1	assembly	300	fp32	10.0	ok	
+proteinmpnn	5CK6	1	single	154	fp32	9.8	ok	
+proteinmpnn	5YNG	1	assembly	300	fp32	10.3	ok	
+proteinmpnn	5YNG	1	single	154	fp32	8.9	ok	
+proteinmpnn	5CLK	1	assembly	301	fp32	9.1	ok	
+proteinmpnn	5CLK	1	single	154	fp32	9.0	ok	
+proteinmpnn	4TSE	3	assembly	313	fp32	12.7	ok	
+proteinmpnn	4TSE	3	single	157	fp32	10.2	ok	
+proteinmpnn	1B4F	1	assembly	300	fp32	8.8	ok	
+proteinmpnn	1B4F	1	single	74	fp32	9.0	ok	
+proteinmpnn	6PFL	1	assembly	308	fp32	11.2	ok	
+proteinmpnn	6PFL	1	single	76	fp32	6.5	ok	
+proteinmpnn	1PIN	1	assembly	306	fp32	10.9	ok	
+proteinmpnn	1PIN	1	single	153	fp32	10.0	ok	
+proteinmpnn	8R7O	1	assembly	299	fp32	9.2	ok	
+proteinmpnn	8R7O	1	single	75	fp32	8.9	ok	
+proteinmpnn	7VSE	1	assembly	310	fp32	10.8	ok	
+proteinmpnn	7VSE	1	single	155	fp32	8.8	ok	
+proteinmpnn	8RD0	1	assembly	299	fp32	9.3	ok	
+proteinmpnn	8RD0	1	single	74	fp32	8.3	ok	
+proteinmpnn	8VZ4	1	assembly	311	fp32	11.4	ok	
+proteinmpnn	8VZ4	1	single	156	fp32	7.2	ok	
+proteinmpnn	8RD1	1	assembly	300	fp32	10.7	ok	
+proteinmpnn	8RD1	1	single	75	fp32	9.2	ok	
+proteinmpnn	8RD7	1	assembly	300	fp32	9.1	ok	
+proteinmpnn	8RD7	1	single	75	fp32	8.1	ok	
+proteinmpnn	1DHJ	1	assembly	318	fp32	10.4	ok	
+proteinmpnn	1DHJ	1	single	159	fp32	9.0	ok	
+proteinmpnn	1DYJ	1	assembly	318	fp32	8.1	ok	
+proteinmpnn	1DYJ	1	single	159	fp32	9.5	ok	
+proteinmpnn	1DHI	1	assembly	318	fp32	10.1	ok	
+proteinmpnn	1DHI	1	single	159	fp32	7.2	ok	
+proteinmpnn	1DYI	1	assembly	318	fp32	12.0	ok	
+proteinmpnn	1DYI	1	single	159	fp32	10.2	ok	
+proteinmpnn	2DRC	1	assembly	318	fp32	8.1	ok	
+proteinmpnn	2DRC	1	single	159	fp32	8.8	ok	
+proteinmpnn	1DDR	1	assembly	318	fp32	10.2	ok	
+proteinmpnn	1DDR	1	single	159	fp32	7.8	ok	
+proteinmpnn	1DDS	1	assembly	318	fp32	11.0	ok	
+proteinmpnn	1DDS	1	single	159	fp32	8.9	ok	
+proteinmpnn	1DRB	1	assembly	318	fp32	36.1	ok	
+proteinmpnn	1DRB	1	single	159	fp32	15.7	ok	
+proteinmpnn	1DYH	1	assembly	318	fp32	12.4	ok	
+proteinmpnn	1DYH	1	single	159	fp32	7.8	ok	
+proteinmpnn	1JOL	1	assembly	318	fp32	12.2	ok	
+proteinmpnn	1JOL	1	single	159	fp32	9.2	ok	
+proteinmpnn	3DRC	1	assembly	318	fp32	9.4	ok	
+proteinmpnn	3DRC	1	single	159	fp32	10.0	ok	
+proteinmpnn	4DFR	1	assembly	318	fp32	11.5	ok	
+proteinmpnn	4DFR	1	single	159	fp32	8.8	ok	
+proteinmpnn	1DRA	1	assembly	318	fp32	8.8	ok	
+proteinmpnn	full	1DRA	1	single	159	fp32	8.8	ok	
+proteinmpnn	full	1TDR	1	assembly	318	fp32	10.8	ok	
+proteinmpnn	full	1TDR	1	single	159	fp32	6.6	ok	
+proteinmpnn	full	7NAE	1	assembly	318	fp32	11.9	ok	
+proteinmpnn	full	7NAE	1	single	159	fp32	9.9	ok	
+proteinmpnn	full	3OCH	3	assembly	318	fp32	8.7	ok	
+proteinmpnn	full	3OCH	3	single	159	fp32	11.2	ok	
+proteinmpnn	full	1RB2	1	assembly	318	fp32	10.0	ok	
+proteinmpnn	full	1RB2	1	single	159	fp32	8.6	ok	
+proteinmpnn	full	1RB3	1	assembly	318	fp32	9.5	ok	
+proteinmpnn	full	1RB3	1	single	159	fp32	8.7	ok	
+proteinmpnn	full	1RD7	1	assembly	318	fp32	11.5	ok	
+proteinmpnn	full	1RD7	1	single	159	fp32	6.9	ok	
+proteinmpnn	full	1RE7	1	assembly	318	fp32	10.1	ok	
+proteinmpnn	full	1RE7	1	single	159	fp32	9.3	ok	
+proteinmpnn	full	3SB6	1	assembly	328	fp32	9.3	ok	
+proteinmpnn	full	3SB6	1	single	164	fp32	9.2	ok	
+proteinmpnn	full	9T3M	1	assembly	305	fp32	10.7	ok	
+proteinmpnn	full	9T3M	1	single	150	fp32	7.1	ok	
+proteinmpnn	full	3HWL	1	assembly	322	fp32	10.8	ok	
+proteinmpnn	full	3HWL	1	single	161	fp32	9.1	ok	
+proteinmpnn	full	3C8X	1	assembly	320	fp32	10.2	ok	
+proteinmpnn	full	3C8X	1	single	160	fp32	7.4	ok	
+proteinmpnn	full	7REB	1	assembly	322	fp32	13.5	ok	
+proteinmpnn	full	7REB	1	single	161	fp32	8.8	ok	
+proteinmpnn	full	9T1V	1	assembly	308	fp32	8.4	ok	
+proteinmpnn	full	9T1V	1	single	158	fp32	9.2	ok	
+proteinmpnn	full	7MQP	1	assembly	322	fp32	10.2	ok	
+proteinmpnn	full	7MQP	1	single	161	fp32	6.8	ok	
+proteinmpnn	full	9R11	1	assembly	330	fp32	11.0	ok	
+proteinmpnn	full	9R11	1	single	165	fp32	9.0	ok	
+proteinmpnn	full	3SB9	1	assembly	326	fp32	7.7	ok	
+proteinmpnn	full	3SB9	1	single	163	fp32	9.8	ok	
+proteinmpnn	full	7I93	1	assembly	310	fp32	9.8	ok	
+proteinmpnn	full	7I93	1	single	156	fp32	8.6	ok	
+proteinmpnn	full	139L	2	assembly	324	fp32	7.4	ok	
+proteinmpnn	full	139L	2	single	162	fp32	9.0	ok	
+proteinmpnn	full	4S0W	1	assembly	324	fp32	10.3	ok	
+proteinmpnn	full	4S0W	1	single	162	fp32	6.8	ok	
+proteinmpnn	full	1LWG	2	assembly	324	fp32	10.4	ok	
+proteinmpnn	full	1LWG	2	single	162	fp32	9.0	ok	
+proteinmpnn	full	1YVS	1	assembly	324	fp32	9.8	ok	
+proteinmpnn	full	1YVS	1	single	108	fp32	8.1	ok	
+proteinmpnn	full	3FAD	2	assembly	328	fp32	11.5	ok	
+proteinmpnn	full	3FAD	2	single	164	fp32	6.9	ok	
+proteinmpnn	full	3SB8	1	assembly	329	fp32	10.2	ok	
+proteinmpnn	full	3SB8	1	single	165	fp32	10.7	ok	
+proteinmpnn	full	7I94	1	assembly	315	fp32	10.8	ok	
+proteinmpnn	full	7I94	1	single	162	fp32	7.0	ok	
+proteinmpnn	full	9RN5	1	assembly	315	fp32	10.5	ok	
+proteinmpnn	full	9RN5	1	single	162	fp32	9.1	ok	
+proteinmpnn	full	2HUM	1	assembly	328	fp32	9.5	ok	
+proteinmpnn	full	2HUM	1	single	164	fp32	8.8	ok	
+proteinmpnn	full	2HUK	1	assembly	328	fp32	12.4	ok	
+proteinmpnn	full	2HUK	1	single	164	fp32	6.5	ok	
+proteinmpnn	full	2HUL	1	assembly	328	fp32	10.0	ok	
+proteinmpnn	full	2HUL	1	single	164	fp32	9.2	ok	
+proteinmpnn	full	2Z0P	5	assembly	319	fp32	7.8	ok	
+proteinmpnn	full	2Z0P	5	single	158	fp32	8.3	ok	
+proteinmpnn	full	7I97	1	assembly	320	fp32	10.2	ok	
+proteinmpnn	full	7I97	1	single	163	fp32	8.8	ok	
+proteinmpnn	full	7I9D	1	assembly	321	fp32	8.6	ok	
+proteinmpnn	full	7I9D	1	single	159	fp32	9.2	ok	
+proteinmpnn	full	1BTK	1	assembly	329	fp32	10.4	ok	
+proteinmpnn	full	1BTK	1	single	160	fp32	6.4	ok	
+proteinmpnn	full	9RMO	1	assembly	322	fp32	10.0	ok	
+proteinmpnn	full	9RMO	1	single	164	fp32	8.9	ok	
+proteinmpnn	full	7I9B	1	assembly	322	fp32	9.1	ok	
+proteinmpnn	full	7I9B	1	single	164	fp32	8.9	ok	
+proteinmpnn	full	7I9H	1	assembly	322	fp32	10.5	ok	
+proteinmpnn	full	7I9H	1	single	164	fp32	10.3	ok	
+proteinmpnn	full	8R5B	1	assembly	338	fp32	10.2	ok	
+proteinmpnn	full	8R5B	1	single	169	fp32	9.3	ok	
+proteinmpnn	full	9T0T	1	assembly	323	fp32	11.4	ok	
+proteinmpnn	full	9T0T	1	single	167	fp32	6.4	ok	
+proteinmpnn	full	7I90	1	assembly	324	fp32	10.4	ok	
+proteinmpnn	full	7I90	1	single	167	fp32	8.7	ok	
+proteinmpnn	full	7I92	1	assembly	324	fp32	8.0	ok	
+proteinmpnn	full	7I92	1	single	167	fp32	9.7	ok	
+proteinmpnn	full	7I96	1	assembly	324	fp32	7.9	ok	
+proteinmpnn	full	7I96	1	single	167	fp32	9.2	ok	
+proteinmpnn	full	7I9F	1	assembly	324	fp32	11.4	ok	
+proteinmpnn	full	7I9F	1	single	167	fp32	6.3	ok	
+proteinmpnn	full	8R5D	1	assembly	344	fp32	10.7	ok	
+proteinmpnn	full	8R5D	1	single	172	fp32	10.9	ok	
+proteinmpnn	full	7I9C	1	assembly	325	fp32	8.7	ok	
+proteinmpnn	full	7I9C	1	single	167	fp32	10.7	ok	
+proteinmpnn	full	7I9E	1	assembly	325	fp32	14.1	ok	
+proteinmpnn	full	7I9E	1	single	167	fp32	6.7	ok	
+proteinmpnn	full	1B55	1	assembly	325	fp32	11.0	ok	
+proteinmpnn	full	1B55	1	single	163	fp32	9.1	ok	
+proteinmpnn	full	7I91	1	assembly	326	fp32	7.7	ok	
+proteinmpnn	full	7I91	1	single	167	fp32	10.9	ok	
+proteinmpnn	full	7I9I	1	assembly	326	fp32	12.2	ok	
+proteinmpnn	full	7I9I	1	single	167	fp32	7.6	ok	
+proteinmpnn	full	1BWN	1	assembly	327	fp32	10.3	ok	
+proteinmpnn	full	1BWN	1	single	166	fp32	9.1	ok	
+proteinmpnn	full	7I98	1	assembly	327	fp32	8.1	ok	
+proteinmpnn	full	7I98	1	single	167	fp32	8.7	ok	
+proteinmpnn	full	7I99	1	assembly	328	fp32	10.1	ok	
+proteinmpnn	full	7I99	1	single	167	fp32	7.4	ok	
+proteinmpnn	full	9T21	1	assembly	327	fp32	10.0	ok	
+proteinmpnn	full	9T21	1	single	159	fp32	9.2	ok	
+proteinmpnn	full	1KWA	3	assembly	348	fp32	10.3	ok	
+proteinmpnn	full	1KWA	3	single	88	fp32	5.8	ok	
+proteinmpnn	full	4EKR	3	assembly	349	fp32	10.2	ok	
+proteinmpnn	full	4EKR	3	single	175	fp32	9.4	ok	
+proteinmpnn	full	4EKP	3	assembly	349	fp32	9.3	ok	
+proteinmpnn	full	4EKP	3	single	175	fp32	9.2	ok	
+proteinmpnn	full	4EKS	3	assembly	349	fp32	14.2	ok	
+proteinmpnn	full	4EKS	3	single	175	fp32	8.5	ok	
+proteinmpnn	full	7I95	1	assembly	334	fp32	13.0	ok	
+proteinmpnn	full	7I95	1	single	167	fp32	11.1	ok	
+proteinmpnn	full	7I9A	1	assembly	334	fp32	7.8	ok	
+proteinmpnn	full	7I9A	1	single	167	fp32	9.1	ok	
+proteinmpnn	full	7I9G	1	assembly	334	fp32	12.2	ok	
+proteinmpnn	full	7I9G	1	single	167	fp32	6.7	ok	
+proteinmpnn	full	9RL9	1	assembly	334	fp32	10.9	ok	
+proteinmpnn	full	9RL9	1	single	167	fp32	8.8	ok	
+proteinmpnn	full	9T23	1	assembly	334	fp32	8.2	ok	
+proteinmpnn	full	9T23	1	single	167	fp32	9.2	ok	
+proteinmpnn	full	1BU1	1	assembly	339	fp32	10.8	ok	
+proteinmpnn	full	1BU1	1	single	57	fp32	8.1	ok	
+proteinmpnn	full	3HPN	7	assembly	348	fp32	7.7	ok	
+proteinmpnn	full	3HPN	7	single	174	fp32	9.1	ok	
+proteinmpnn	full	5GLJ	1	assembly	379	fp32	28.5	ok	
+proteinmpnn	full	5GLJ	1	single	96	fp32	9.5	ok	
+proteinmpnn	full	3DAL	1	assembly	345	fp32	9.2	ok	
+proteinmpnn	full	3DAL	1	single	179	fp32	9.2	ok	
+proteinmpnn	full	7Y3A	1	assembly	359	fp32	12.4	ok	
+proteinmpnn	full	7Y3A	1	single	181	fp32	6.7	ok	
+proteinmpnn	full	2HDA	2	assembly	354	fp32	13.0	ok	
+proteinmpnn	full	2HDA	2	single	59	fp32	8.4	ok	
+proteinmpnn	full	1WPN	1	assembly	374	fp32	8.2	ok	
+proteinmpnn	full	1WPN	1	single	187	fp32	9.0	ok	
+proteinmpnn	full	4PW5	1	assembly	377	fp32	11.0	ok	
+proteinmpnn	full	4PW5	1	single	189	fp32	8.5	ok	
+proteinmpnn	full	4PW6	1	assembly	376	fp32	10.6	ok	
+proteinmpnn	full	4PW6	1	single	188	fp32	10.3	ok	
+proteinmpnn	full	6V3W	1	assembly	366	fp32	9.5	ok	
+proteinmpnn	full	6V3W	1	single	183	fp32	11.3	ok	
+proteinmpnn	full	2PQF	7	assembly	368	fp32	13.2	ok	
+proteinmpnn	full	2PQF	7	single	185	fp32	6.7	ok	
+proteinmpnn	full	9TJY	1	assembly	402	fp32	13.1	ok	
+proteinmpnn	full	9TJY	1	single	201	fp32	9.2	ok	
+proteinmpnn	full	5VYK	1	assembly	405	fp32	18.1	ok	
+proteinmpnn	full	5VYK	1	single	202	fp32	11.0	ok	
+proteinmpnn	full	4PW7	1	assembly	386	fp32	9.0	ok	
+proteinmpnn	full	4PW7	1	single	197	fp32	9.3	ok	
+proteinmpnn	full	3KB5	2	assembly	386	fp32	14.0	ok	
+proteinmpnn	full	3KB5	2	single	193	fp32	7.9	ok	
+proteinmpnn	full	6HCI	1	assembly	389	fp32	10.6	ok	
+proteinmpnn	full	6HCI	1	single	97	fp32	8.5	ok	
+proteinmpnn	full	1BVI	1	assembly	416	fp32	8.5	ok	
+proteinmpnn	full	1BVI	1	single	104	fp32	9.3	ok	
+proteinmpnn	full	8PD4	1	assembly	398	fp32	11.2	ok	
+proteinmpnn	full	8PD4	1	single	199	fp32	6.6	ok	
+proteinmpnn	full	1YLA	1	assembly	402	fp32	14.5	ok	
+proteinmpnn	full	1YLA	1	single	201	fp32	9.7	ok	
+proteinmpnn	full	2ING	2	assembly	416	fp32	14.2	ok	
+proteinmpnn	full	2ING	2	single	208	fp32	8.9	ok	
+proteinmpnn	full	8V0D	1	assembly	424	fp32	20.2	ok	
+proteinmpnn	full	8V0D	1	single	213	fp32	8.9	ok	
+proteinmpnn	full	7VRB	1	assembly	435	fp32	11.5	ok	
+proteinmpnn	full	7VRB	1	single	112	fp32	8.9	ok	
+proteinmpnn	full	9UKZ	1	assembly	693	fp32	13.8	ok	
+proteinmpnn	full	9UKZ	1	single	233	fp32	10.8	ok	
+proteinmpnn	full	6KQP	1	assembly	440	fp32	13.1	ok	
+proteinmpnn	full	6KQP	1	single	220	fp32	10.4	ok	
+proteinmpnn	full	6UUO	1	assembly	506	fp32	15.0	ok	
+proteinmpnn	full	6UUO	1	single	254	fp32	7.9	ok	
+proteinmpnn	full	3V8W	3	assembly	485	fp32	14.1	ok	
+proteinmpnn	full	3V8W	3	single	243	fp32	7.8	ok	
+proteinmpnn	full	4PPC	3	assembly	464	fp32	12.8	ok	
+proteinmpnn	full	4PPC	3	single	233	fp32	11.0	ok	
+proteinmpnn	full	8U7E	1	assembly	506	fp32	11.9	ok	
+proteinmpnn	full	8U7E	1	single	253	fp32	10.6	ok	
+proteinmpnn	full	3V8T	3	assembly	482	fp32	13.3	ok	
+proteinmpnn	full	3V8T	3	single	238	fp32	7.0	ok	
+proteinmpnn	full	3SB5	1	assembly	489	fp32	17.0	ok	
+proteinmpnn	full	3SB5	1	single	163	fp32	7.7	ok	
+proteinmpnn	full	5XYZ	1	assembly	464	fp32	16.0	ok	
+proteinmpnn	full	5XYZ	1	single	230	fp32	9.3	ok	
+proteinmpnn	full	3V5L	5	assembly	486	fp32	9.3	ok	
+proteinmpnn	full	3V5L	5	single	240	fp32	9.7	ok	
+proteinmpnn	full	1V7Y	3	assembly	497	fp32	13.9	ok	
+proteinmpnn	full	1V7Y	3	single	248	fp32	8.2	ok	
+proteinmpnn	full	8JF3	1	assembly	480	fp32	14.8	ok	
+proteinmpnn	full	8JF3	1	single	242	fp32	8.4	ok	
+proteinmpnn	full	8U5M	1	assembly	513	fp32	14.1	ok	
+proteinmpnn	full	8U5M	1	single	257	fp32	9.7	ok	
+proteinmpnn	full	4MF0	1	assembly	477	fp32	9.5	ok	
+proteinmpnn	full	4MF0	1	single	240	fp32	11.1	ok	
+proteinmpnn	full	4PPA	3	assembly	478	fp32	12.8	ok	
+proteinmpnn	full	4PPA	3	single	239	fp32	9.2	ok	
+proteinmpnn	full	4PPB	3	assembly	478	fp32	13.7	ok	
+proteinmpnn	full	4PPB	3	single	239	fp32	6.7	ok	
+proteinmpnn	full	3SB7	1	assembly	486	fp32	13.0	ok	
+proteinmpnn	full	3SB7	1	single	162	fp32	10.1	ok	
+proteinmpnn	full	5JRQ	1	assembly	504	fp32	12.3	ok	
+proteinmpnn	full	5JRQ	1	single	258	fp32	9.3	ok	
+proteinmpnn	full	5ZXB	1	assembly	481	fp32	13.5	ok	
+proteinmpnn	full	5ZXB	1	single	240	fp32	9.1	ok	
+proteinmpnn	full	6OSO	1	assembly	516	fp32	13.5	ok	
+proteinmpnn	full	6OSO	1	single	258	fp32	9.8	ok	
+proteinmpnn	full	4XV3	1	assembly	482	fp32	12.6	ok	
+proteinmpnn	full	4XV3	1	single	244	fp32	9.4	ok	
+proteinmpnn	full	4PHI	2	assembly	508	fp32	11.0	ok	
+proteinmpnn	full	4PHI	2	single	127	fp32	8.7	ok	
+proteinmpnn	full	4MF1	1	assembly	489	fp32	13.1	ok	
+proteinmpnn	full	4MF1	1	single	243	fp32	8.4	ok	
+proteinmpnn	full	2OFV	1	assembly	488	fp32	12.4	ok	
+proteinmpnn	full	2OFV	1	single	244	fp32	12.4	ok	
+proteinmpnn	full	5JT2	1	assembly	508	fp32	13.2	ok	
+proteinmpnn	full	5JT2	1	single	257	fp32	9.5	ok	
+proteinmpnn	full	5JRS	1	assembly	498	fp32	12.2	ok	
+proteinmpnn	full	5JRS	1	single	258	fp32	9.9	ok	
+proteinmpnn	full	4XV1	1	assembly	488	fp32	14.6	ok	
+proteinmpnn	full	4XV1	1	single	239	fp32	6.6	ok	
+proteinmpnn	full	4L7S	3	assembly	500	fp32	16.4	ok	
+proteinmpnn	full	4L7S	3	single	250	fp32	6.6	ok	
+proteinmpnn	full	4LP6	3	assembly	514	fp32	16.4	ok	
+proteinmpnn	full	4LP6	3	single	257	fp32	9.5	ok	
+proteinmpnn	full	4PP9	3	assembly	493	fp32	10.9	ok	
+proteinmpnn	full	4PP9	3	single	246	fp32	11.7	ok	
+proteinmpnn	full	5W5G	1	assembly	517	fp32	12.5	ok	
+proteinmpnn	full	5W5G	1	single	262	fp32	7.0	ok	
+proteinmpnn	full	5C9C	3	assembly	505	fp32	13.8	ok	
+proteinmpnn	full	5C9C	3	single	254	fp32	6.8	ok	
+proteinmpnn	full	4XV2	1	assembly	496	fp32	12.3	ok	
+proteinmpnn	full	4XV2	1	single	247	fp32	9.4	ok	
+proteinmpnn	full	6NSQ	1	assembly	527	fp32	11.0	ok	
+proteinmpnn	full	6NSQ	1	single	253	fp32	9.5	ok	
+proteinmpnn	full	5FD2	1	assembly	498	fp32	12.4	ok	
+proteinmpnn	full	5FD2	1	single	264	fp32	7.0	ok	
+proteinmpnn	full	5W5J	1	assembly	508	fp32	14.6	ok	
+proteinmpnn	full	5W5J	1	single	251	fp32	11.8	ok	
+proteinmpnn	full	8YP1	1	assembly	505	fp32	9.8	ok	
+proteinmpnn	full	8YP1	1	single	250	fp32	9.5	ok	
+proteinmpnn	full	5ITA	3	assembly	502	fp32	16.4	ok	
+proteinmpnn	full	5ITA	3	single	250	fp32	7.8	ok	
+proteinmpnn	full	4RZW	1	assembly	503	fp32	15.6	ok	
+proteinmpnn	full	4RZW	1	single	251	fp32	12.0	ok	
+proteinmpnn	full	4IBR	2	assembly	526	fp32	11.5	ok	
+proteinmpnn	full	4IBR	2	single	263	fp32	9.8	ok	
+proteinmpnn	full	4FK3	1	assembly	508	fp32	11.3	ok	
+proteinmpnn	full	4FK3	1	single	251	fp32	11.3	ok	
+proteinmpnn	full	8S3X	1	assembly	541	fp32	15.3	ok	
+proteinmpnn	full	8S3X	1	single	268	fp32	7.1	ok	
+proteinmpnn	full	6XLO	1	assembly	508	fp32	14.7	ok	
+proteinmpnn	full	6XLO	1	single	258	fp32	10.9	ok	
+proteinmpnn	full	3Q96	1	assembly	515	fp32	11.7	ok	
+proteinmpnn	full	3Q96	1	single	253	fp32	10.4	ok	
+proteinmpnn	full	1Y7H	1	assembly	516	fp32	12.4	ok	
+proteinmpnn	full	1Y7H	1	single	257	fp32	11.1	ok	
+proteinmpnn	full	4KSQ	1	assembly	513	fp32	12.4	ok	
+proteinmpnn	full	4KSQ	1	single	258	fp32	6.9	ok	
+proteinmpnn	full	3L14	1	assembly	514	fp32	14.0	ok	
+proteinmpnn	full	3L14	1	single	257	fp32	10.0	ok	
+proteinmpnn	full	4KSP	1	assembly	513	fp32	11.2	ok	
+proteinmpnn	full	4KSP	1	single	257	fp32	10.3	ok	
+proteinmpnn	full	6VQM	1	assembly	534	fp32	11.8	ok	
+proteinmpnn	full	6VQM	1	single	267	fp32	9.7	ok	
+proteinmpnn	full	4MNF	1	assembly	514	fp32	15.5	ok	
+proteinmpnn	full	4MNF	1	single	257	fp32	7.1	ok	
+proteinmpnn	full	1Y7I	1	assembly	520	fp32	13.1	ok	
+proteinmpnn	full	1Y7I	1	single	258	fp32	10.3	ok	
+proteinmpnn	full	1SND	1	assembly	516	fp32	11.1	ok	
+proteinmpnn	full	1SND	1	single	129	fp32	8.9	ok	
+proteinmpnn	full	4FC0	1	assembly	517	fp32	10.6	ok	
+proteinmpnn	full	4FC0	1	single	254	fp32	12.9	ok	
+proteinmpnn	full	3QRJ	3	assembly	523	fp32	13.6	ok	
+proteinmpnn	full	3QRJ	3	single	258	fp32	7.5	ok	
+proteinmpnn	full	3II5	3	assembly	519	fp32	14.2	ok	
+proteinmpnn	full	3II5	3	single	262	fp32	10.0	ok	
+proteinmpnn	full	3LNX	1	assembly	564	fp32	13.1	ok	
+proteinmpnn	full	3LNX	1	single	94	fp32	9.7	ok	
+proteinmpnn	full	4IAP	3	assembly	512	fp32	22.3	ok	
+proteinmpnn	full	4IAP	3	single	256	fp32	12.6	ok	
+proteinmpnn	full	5VR6	1	assembly	530	fp32	12.7	ok	
+proteinmpnn	full	5VR6	1	single	264	fp32	9.9	ok	
+proteinmpnn	full	4DBN	1	assembly	520	fp32	13.0	ok	
+proteinmpnn	full	4DBN	1	single	257	fp32	10.1	ok	
+proteinmpnn	full	8F7P	1	assembly	520	fp32	12.6	ok	
+proteinmpnn	full	8F7P	1	single	255	fp32	9.1	ok	
+proteinmpnn	full	4XV9	1	assembly	522	fp32	16.3	ok	
+proteinmpnn	full	4XV9	1	single	261	fp32	7.3	ok	
+proteinmpnn	full	8YVV	1	assembly	509	fp32	14.5	ok	
+proteinmpnn	full	8YVV	1	single	262	fp32	11.6	ok	
+proteinmpnn	full	7SHV	1	assembly	523	fp32	11.0	ok	
+proteinmpnn	full	7SHV	1	single	261	fp32	9.9	ok	
+proteinmpnn	full	4EHG	1	assembly	522	fp32	11.6	ok	
+proteinmpnn	full	4EHG	1	single	262	fp32	10.4	ok	
+proteinmpnn	full	1K2P	1	assembly	516	fp32	16.3	ok	
+proteinmpnn	full	1K2P	1	single	258	fp32	10.0	ok	
+proteinmpnn	full	4PDO	1	assembly	522	fp32	12.7	ok	
+proteinmpnn	full	4PDO	1	single	261	fp32	9.6	ok	
+proteinmpnn	full	5JSM	1	assembly	528	fp32	12.2	ok	
+proteinmpnn	full	5JSM	1	single	265	fp32	12.8	ok	
+proteinmpnn	full	7P3V	1	assembly	530	fp32	13.7	ok	
+proteinmpnn	full	7P3V	1	single	258	fp32	11.7	ok	
+proteinmpnn	full	1UWH	1	assembly	528	fp32	9.8	ok	
+proteinmpnn	full	1UWH	1	single	264	fp32	9.6	ok	
+proteinmpnn	full	3P08	3	assembly	510	fp32	14.9	ok	
+proteinmpnn	full	3P08	3	single	252	fp32	7.6	ok	
+proteinmpnn	full	8F7O	1	assembly	526	fp32	14.0	ok	
+proteinmpnn	full	8F7O	1	single	263	fp32	13.0	ok	
+proteinmpnn	full	6NPE	1	assembly	520	fp32	12.9	ok	
+proteinmpnn	full	6NPE	1	single	264	fp32	10.0	ok	
+proteinmpnn	full	5HID	1	assembly	526	fp32	14.3	ok	
+proteinmpnn	full	5HID	1	single	257	fp32	10.9	ok	
+proteinmpnn	full	7W7X	1	assembly	529	fp32	12.1	ok	
+proteinmpnn	full	7W7X	1	single	266	fp32	10.3	ok	
+proteinmpnn	full	1UWJ	1	assembly	527	fp32	15.4	ok	
+proteinmpnn	full	1UWJ	1	single	264	fp32	9.5	ok	
+proteinmpnn	full	6P3D	1	assembly	528	fp32	16.2	ok	
+proteinmpnn	full	6P3D	1	single	264	fp32	7.0	ok	
+proteinmpnn	full	6NPU	1	assembly	521	fp32	14.9	ok	
+proteinmpnn	full	6NPU	1	single	264	fp32	12.0	ok	
+proteinmpnn	full	6P7G	1	assembly	529	fp32	11.7	ok	
+proteinmpnn	full	6P7G	1	single	256	fp32	8.0	ok	
+proteinmpnn	full	3OMV	1	assembly	528	fp32	13.6	ok	
+proteinmpnn	full	3OMV	1	single	264	fp32	11.6	ok	
+proteinmpnn	full	8C7Y	1	assembly	534	fp32	10.9	ok	
+proteinmpnn	full	8C7Y	1	single	275	fp32	9.9	ok	
+proteinmpnn	full	7W7Y	1	assembly	534	fp32	10.2	ok	
+proteinmpnn	full	7W7Y	1	single	268	fp32	11.1	ok	
+proteinmpnn	full	4E26	1	assembly	534	fp32	13.0	ok	
+proteinmpnn	full	4E26	1	single	270	fp32	8.1	ok	
+proteinmpnn	full	5AR8	1	assembly	529	fp32	15.1	ok	
+proteinmpnn	full	5AR8	1	single	255	fp32	10.5	ok	
+proteinmpnn	full	8C7X	1	assembly	536	fp32	13.4	ok	
+proteinmpnn	full	8C7X	1	single	274	fp32	9.9	ok	
+proteinmpnn	full	4ID7	1	assembly	536	fp32	11.4	ok	
+proteinmpnn	full	4ID7	1	single	268	fp32	9.6	ok	
+proteinmpnn	full	4C8B	1	assembly	560	fp32	14.2	ok	
+proteinmpnn	full	4C8B	1	single	279	fp32	7.9	ok	
+proteinmpnn	full	9FKR	1	assembly	521	fp32	13.5	ok	
+proteinmpnn	full	9FKR	1	single	264	fp32	10.8	ok	
+proteinmpnn	full	3EQP	1	assembly	538	fp32	12.8	ok	
+proteinmpnn	full	3EQP	1	single	270	fp32	10.3	ok	
+proteinmpnn	full	3GVU	2	assembly	542	fp32	14.0	ok	
+proteinmpnn	full	3GVU	2	single	271	fp32	9.6	ok	
+proteinmpnn	full	3QRI	3	assembly	537	fp32	13.9	ok	
+proteinmpnn	full	3QRI	3	single	275	fp32	11.1	ok	
+proteinmpnn	full	3EQR	1	assembly	541	fp32	15.7	ok	
+proteinmpnn	full	3EQR	1	single	270	fp32	7.7	ok	
+proteinmpnn	full	4EHE	1	assembly	542	fp32	16.4	ok	
+proteinmpnn	full	4EHE	1	single	266	fp32	7.6	ok	
+proteinmpnn	full	5W5O	1	assembly	550	fp32	16.5	ok	
+proteinmpnn	full	5W5O	1	single	275	fp32	9.9	ok	
+proteinmpnn	full	5ZJ6	1	assembly	541	fp32	10.3	ok	
+proteinmpnn	full	5ZJ6	1	single	271	fp32	9.6	ok	
+proteinmpnn	full	6XFP	1	assembly	544	fp32	13.1	ok	
+proteinmpnn	full	6XFP	1	single	272	fp32	10.0	ok	
+proteinmpnn	full	8X2O	1	assembly	565	fp32	17.0	ok	
+proteinmpnn	full	8X2O	1	single	278	fp32	7.8	ok	
+proteinmpnn	full	4MBJ	1	assembly	545	fp32	14.9	ok	
+proteinmpnn	full	4MBJ	1	single	269	fp32	9.6	ok	
+proteinmpnn	full	4EWH	1	assembly	547	fp32	11.5	ok	
+proteinmpnn	full	4EWH	1	single	273	fp32	11.6	ok	
+proteinmpnn	full	4TPT	1	assembly	556	fp32	10.6	ok	
+proteinmpnn	full	4TPT	1	single	279	fp32	12.7	ok	
+proteinmpnn	full	1JL2	1	assembly	562	fp32	12.4	ok	
+proteinmpnn	full	1JL2	1	single	150	fp32	8.7	ok	
+proteinmpnn	full	6SZE	1	assembly	550	fp32	16.2	ok	
+proteinmpnn	full	6SZE	1	single	274	fp32	6.8	ok	
+proteinmpnn	full	5J7B	1	assembly	558	fp32	14.8	ok	
+proteinmpnn	full	5J7B	1	single	277	fp32	12.3	ok	
+proteinmpnn	full	5AR3	1	assembly	555	fp32	11.2	ok	
+proteinmpnn	full	5AR3	1	single	279	fp32	9.9	ok	
+proteinmpnn	full	5NG0	1	assembly	556	fp32	12.0	ok	
+proteinmpnn	full	5NG0	1	single	274	fp32	10.5	ok	
+proteinmpnn	full	5AR4	1	assembly	553	fp32	16.2	ok	
+proteinmpnn	full	5AR4	1	single	274	fp32	7.0	ok	
+proteinmpnn	full	6SZJ	1	assembly	562	fp32	13.9	ok	
+proteinmpnn	full	6SZJ	1	single	279	fp32	9.9	ok	
+proteinmpnn	full	8OIY	1	assembly	606	fp32	11.1	ok	
+proteinmpnn	full	8OIY	1	single	101	fp32	9.9	ok	
+proteinmpnn	full	9F3V	1	assembly	549	fp32	11.7	ok	
+proteinmpnn	full	9F3V	1	single	271	fp32	9.8	ok	
+proteinmpnn	full	5NG2	1	assembly	552	fp32	15.9	ok	
+proteinmpnn	full	5NG2	1	single	274	fp32	7.0	ok	
+proteinmpnn	full	5AR7	1	assembly	557	fp32	16.5	ok	
+proteinmpnn	full	5AR7	1	single	278	fp32	7.0	ok	
+proteinmpnn	full	5J79	1	assembly	560	fp32	13.3	ok	
+proteinmpnn	full	5J79	1	single	283	fp32	9.8	ok	
+proteinmpnn	full	6RNA	1	assembly	561	fp32	13.9	ok	
+proteinmpnn	full	6RNA	1	single	277	fp32	10.7	ok	
+proteinmpnn	full	4Z31	1	assembly	588	fp32	13.9	ok	
+proteinmpnn	full	4Z31	1	single	293	fp32	10.3	ok	
+proteinmpnn	full	6HMX	1	assembly	562	fp32	13.6	ok	
+proteinmpnn	full	6HMX	1	single	280	fp32	7.1	ok	
+proteinmpnn	full	5AR2	1	assembly	562	fp32	16.8	ok	
+proteinmpnn	full	5AR2	1	single	277	fp32	6.9	ok	
+proteinmpnn	full	6FU5	1	assembly	568	fp32	15.4	ok	
+proteinmpnn	full	6FU5	1	single	282	fp32	9.6	ok	
+proteinmpnn	full	5AR5	1	assembly	563	fp32	15.5	ok	
+proteinmpnn	full	5AR5	1	single	284	fp32	6.2	ok	
+proteinmpnn	full	5EK7	1	assembly	572	fp32	13.4	ok	
+proteinmpnn	full	5EK7	1	single	286	fp32	12.8	ok	
+proteinmpnn	full	6DQE	2	assembly	588	fp32	15.4	ok	
+proteinmpnn	full	6DQE	2	single	294	fp32	12.4	ok	
+proteinmpnn	full	6DQ5	2	assembly	596	fp32	15.6	ok	
+proteinmpnn	full	6DQ5	2	single	298	fp32	10.5	ok	
+proteinmpnn	full	6RN8	1	assembly	565	fp32	15.6	ok	
+proteinmpnn	full	6RN8	1	single	281	fp32	7.0	ok	
+proteinmpnn	full	6S1F	1	assembly	577	fp32	14.7	ok	
+proteinmpnn	full	6S1F	1	single	291	fp32	10.8	ok	
+proteinmpnn	full	6DQ6	2	assembly	596	fp32	15.8	ok	
+proteinmpnn	full	6DQ6	2	single	298	fp32	10.9	ok	
+proteinmpnn	full	1K23	1	assembly	614	fp32	12.9	ok	
+proteinmpnn	full	1K23	1	single	307	fp32	10.1	ok	
+proteinmpnn	full	1WPM	1	assembly	615	fp32	13.0	ok	
+proteinmpnn	full	1WPM	1	single	307	fp32	11.9	ok	
+proteinmpnn	full	2HAW	1	assembly	615	fp32	16.7	ok	
+proteinmpnn	full	2HAW	1	single	307	fp32	7.0	ok	
+proteinmpnn	full	2IW4	1	assembly	617	fp32	16.7	ok	
+proteinmpnn	full	2IW4	1	single	308	fp32	9.7	ok	
+proteinmpnn	full	6DQD	2	assembly	612	fp32	18.5	ok	
+proteinmpnn	full	6DQD	2	single	306	fp32	9.7	ok	
+proteinmpnn	full	4EXM	1	assembly	622	fp32	14.3	ok	
+proteinmpnn	full	4EXM	1	single	291	fp32	12.0	ok	
+proteinmpnn	full	7Y4S	1	assembly	686	fp32	14.8	ok	
+proteinmpnn	full	7Y4S	1	single	343	fp32	11.0	ok	
+proteinmpnn	full	6DQ4	2	assembly	624	fp32	15.8	ok	
+proteinmpnn	full	6DQ4	2	single	312	fp32	11.9	ok	
+proteinmpnn	full	1C4T	1	assembly	667	fp32	12.6	ok	
+proteinmpnn	full	1C4T	1	single	226	fp32	9.4	ok	
+proteinmpnn	full	8UOL	1	assembly	614	fp32	14.3	ok	
+proteinmpnn	full	8UOL	1	single	308	fp32	10.7	ok	
+proteinmpnn	full	2QNJ	1	assembly	640	fp32	15.0	ok	
+proteinmpnn	full	2QNJ	1	single	318	fp32	7.7	ok	
+proteinmpnn	full	2HAK	9	assembly	636	fp32	17.9	ok	
+proteinmpnn	full	2HAK	9	single	318	fp32	7.1	ok	
+proteinmpnn	full	3SBB	1	assembly	652	fp32	16.8	ok	
+proteinmpnn	full	3SBB	1	single	163	fp32	9.0	ok	
+proteinmpnn	full	3FE3	1	assembly	634	fp32	12.1	ok	
+proteinmpnn	full	3FE3	1	single	317	fp32	11.5	ok	
+proteinmpnn	full	1WAL	1	assembly	690	fp32	14.1	ok	
+proteinmpnn	full	1WAL	1	single	345	fp32	11.2	ok	
+proteinmpnn	full	8UOK	1	assembly	638	fp32	15.3	ok	
+proteinmpnn	full	8UOK	1	single	319	fp32	7.2	ok	
+proteinmpnn	full	4EPI	1	assembly	658	fp32	15.0	ok	
+proteinmpnn	full	4EPI	1	single	329	fp32	7.6	ok	
+proteinmpnn	full	5ZKQ	1	assembly	678	fp32	21.5	ok	
+proteinmpnn	full	5ZKQ	1	single	279	fp32	8.9	ok	
+proteinmpnn	full	8UOH	1	assembly	655	fp32	15.2	ok	
+proteinmpnn	full	8UOH	1	single	327	fp32	10.0	ok	
+proteinmpnn	full	9T1T	1	assembly	640	fp32	14.1	ok	
+proteinmpnn	full	9T1T	1	single	161	fp32	9.8	ok	
+proteinmpnn	full	4XI6	2	assembly	726	fp32	14.1	ok	
+proteinmpnn	full	4XI6	2	single	363	fp32	11.6	ok	
+proteinmpnn	full	9B84	1	assembly	739	fp32	13.9	ok	
+proteinmpnn	full	9B84	1	single	384	fp32	13.0	ok	
+proteinmpnn	full	9B83	1	assembly	735	fp32	14.1	ok	
+proteinmpnn	full	9B83	1	single	385	fp32	11.4	ok	
+proteinmpnn	full	7XB5	1	assembly	716	fp32	18.8	ok	
+proteinmpnn	full	7XB5	1	single	358	fp32	7.6	ok	
+proteinmpnn	full	4DO0	1	assembly	726	fp32	18.1	ok	
+proteinmpnn	full	4DO0	1	single	363	fp32	8.0	ok	
+proteinmpnn	full	9Q1F	1	assembly	734	fp32	18.3	ok	
+proteinmpnn	full	9Q1F	1	single	372	fp32	9.8	ok	
+proteinmpnn	full	4TN3	1	assembly	721	fp32	18.1	ok	
+proteinmpnn	full	4TN3	1	single	359	fp32	7.5	ok	
+proteinmpnn	full	2WWU	1	assembly	726	fp32	16.1	ok	
+proteinmpnn	full	2WWU	1	single	363	fp32	11.5	ok	
+proteinmpnn	full	7KFN	1	assembly	739	fp32	15.6	ok	
+proteinmpnn	full	7KFN	1	single	384	fp32	12.4	ok	
+proteinmpnn	full	2Q7W	1	assembly	756	fp32	15.2	ok	
+proteinmpnn	full	2Q7W	1	single	378	fp32	10.8	ok	
+proteinmpnn	full	2QB3	1	assembly	764	fp32	15.1	ok	
+proteinmpnn	full	2QB3	1	single	382	fp32	14.6	ok	
+proteinmpnn	full	2QA3	1	assembly	768	fp32	15.0	ok	
+proteinmpnn	full	2QA3	1	single	384	fp32	11.3	ok	
+proteinmpnn	full	2QB2	1	assembly	766	fp32	15.6	ok	
+proteinmpnn	full	2QB2	1	single	383	fp32	13.2	ok	
+proteinmpnn	full	3ZQS	1	assembly	744	fp32	14.4	ok	
+proteinmpnn	full	3ZQS	1	single	186	fp32	9.1	ok	
+proteinmpnn	full	8E9C	1	assembly	777	fp32	16.6	ok	
+proteinmpnn	full	8E9C	1	single	378	fp32	14.2	ok	
+proteinmpnn	full	1X2A	1	assembly	792	fp32	15.6	ok	
+proteinmpnn	full	1X2A	1	single	396	fp32	14.9	ok	
+proteinmpnn	full	1X28	1	assembly	792	fp32	14.8	ok	
+proteinmpnn	full	1X28	1	single	396	fp32	13.6	ok	
+proteinmpnn	full	1X29	1	assembly	792	fp32	15.9	ok	
+proteinmpnn	full	1X29	1	single	396	fp32	13.2	ok	
+proteinmpnn	full	8E9L	1	assembly	796	fp32	17.8	ok	
+proteinmpnn	full	8E9L	1	single	398	fp32	11.3	ok	
+proteinmpnn	full	3QN6	1	assembly	788	fp32	15.6	ok	
+proteinmpnn	full	3QN6	1	single	394	fp32	10.9	ok	
+proteinmpnn	full	8E9T	1	assembly	794	fp32	18.1	ok	
+proteinmpnn	full	8E9T	1	single	397	fp32	9.1	ok	
+proteinmpnn	full	8E9V	1	assembly	794	fp32	18.9	ok	
+proteinmpnn	full	8E9V	1	single	397	fp32	8.6	ok	
+proteinmpnn	full	8E9U	1	assembly	796	fp32	18.9	ok	
+proteinmpnn	full	8E9U	1	single	398	fp32	8.3	ok	
+proteinmpnn	full	2QBT	1	assembly	790	fp32	18.5	ok	
+proteinmpnn	full	2QBT	1	single	395	fp32	11.3	ok	
+proteinmpnn	full	8E9M	1	assembly	794	fp32	14.5	ok	
+proteinmpnn	full	8E9M	1	single	397	fp32	12.3	ok	
+proteinmpnn	full	2J8H	1	assembly	780	fp32	16.1	ok	
+proteinmpnn	full	2J8H	1	single	195	fp32	9.0	ok	
+proteinmpnn	full	8E9K	1	assembly	798	fp32	19.1	ok	
+proteinmpnn	full	8E9K	1	single	399	fp32	7.9	ok	
+proteinmpnn	full	8E9R	1	assembly	798	fp32	18.0	ok	
+proteinmpnn	full	8E9R	1	single	399	fp32	9.2	ok	
+proteinmpnn	full	8E9J	1	assembly	798	fp32	18.8	ok	
+proteinmpnn	full	8E9J	1	single	399	fp32	8.7	ok	
+proteinmpnn	full	8E9P	1	assembly	798	fp32	17.6	ok	
+proteinmpnn	full	8E9P	1	single	399	fp32	10.5	ok	
+proteinmpnn	full	1BQD	1	assembly	790	fp32	18.8	ok	
+proteinmpnn	full	1BQD	1	single	395	fp32	9.3	ok	
+proteinmpnn	full	3QPG	1	assembly	792	fp32	18.2	ok	
+proteinmpnn	full	3QPG	1	single	396	fp32	11.7	ok	
+proteinmpnn	full	5VWR	1	assembly	792	fp32	16.0	ok	
+proteinmpnn	full	5VWR	1	single	396	fp32	11.3	ok	
+proteinmpnn	full	1AAM	1	assembly	790	fp32	14.9	ok	
+proteinmpnn	full	1AAM	1	single	395	fp32	10.9	ok	
+proteinmpnn	full	4F5G	1	assembly	796	fp32	16.1	ok	
+proteinmpnn	full	4F5G	1	single	398	fp32	11.1	ok	
+proteinmpnn	full	1BQA	1	assembly	790	fp32	15.7	ok	
+proteinmpnn	full	1BQA	1	single	395	fp32	10.7	ok	
+proteinmpnn	full	1TOJ	1	assembly	790	fp32	15.1	ok	
+proteinmpnn	full	1TOJ	1	single	395	fp32	10.9	ok	
+proteinmpnn	full	1TOK	1	assembly	790	fp32	15.4	ok	
+proteinmpnn	full	1TOK	1	single	395	fp32	10.8	ok	
+proteinmpnn	full	8E9O	1	assembly	798	fp32	17.3	ok	
+proteinmpnn	full	8E9O	1	single	399	fp32	14.9	ok	
+proteinmpnn	full	1G7X	1	assembly	792	fp32	15.1	ok	
+proteinmpnn	full	1G7X	1	single	396	fp32	10.9	ok	
+proteinmpnn	full	4F5J	1	assembly	796	fp32	18.8	ok	
+proteinmpnn	full	4F5J	1	single	398	fp32	8.0	ok	
+proteinmpnn	full	4F5L	1	assembly	796	fp32	18.0	ok	
+proteinmpnn	full	4F5L	1	single	398	fp32	10.7	ok	
+proteinmpnn	full	8E9N	1	assembly	798	fp32	18.5	ok	
+proteinmpnn	full	8E9N	1	single	399	fp32	10.7	ok	
+proteinmpnn	full	1TOG	1	assembly	790	fp32	19.1	ok	
+proteinmpnn	full	1TOG	1	single	395	fp32	11.2	ok	
+proteinmpnn	full	8E9S	1	assembly	798	fp32	18.7	ok	
+proteinmpnn	full	8E9S	1	single	399	fp32	9.4	ok	
+proteinmpnn	full	1ARH	1	assembly	792	fp32	19.7	ok	
+proteinmpnn	full	1ARH	1	single	396	fp32	7.8	ok	
+proteinmpnn	full	4F5K	1	assembly	796	fp32	19.9	ok	
+proteinmpnn	full	4F5K	1	single	398	fp32	10.9	ok	
+proteinmpnn	full	1G4X	1	assembly	792	fp32	19.6	ok	
+proteinmpnn	full	1G4X	1	single	396	fp32	9.6	ok	
+proteinmpnn	full	1G7W	1	assembly	792	fp32	19.1	ok	
+proteinmpnn	full	1G7W	1	single	396	fp32	8.2	ok	
+proteinmpnn	full	2D66	1	assembly	792	fp32	19.0	ok	
+proteinmpnn	full	2D66	1	single	396	fp32	8.3	ok	
+proteinmpnn	full	2D7Z	1	assembly	792	fp32	18.0	ok	
+proteinmpnn	full	2D7Z	1	single	396	fp32	10.6	ok	
+proteinmpnn	full	5T4L	1	assembly	792	fp32	19.0	ok	
+proteinmpnn	full	5T4L	1	single	396	fp32	12.2	ok	
+proteinmpnn	full	5VWQ	1	assembly	792	fp32	17.6	ok	
+proteinmpnn	full	5VWQ	1	single	396	fp32	10.6	ok	
+proteinmpnn	full	4F5H	1	assembly	795	fp32	18.2	ok	
+proteinmpnn	full	4F5H	1	single	396	fp32	11.8	ok	
+proteinmpnn	full	1ARI	1	assembly	792	fp32	18.0	ok	
+proteinmpnn	full	1ARI	1	single	396	fp32	9.0	ok	
+proteinmpnn	full	1G4V	1	assembly	792	fp32	18.7	ok	
+proteinmpnn	full	1G4V	1	single	396	fp32	8.7	ok	
+proteinmpnn	full	1TOE	1	assembly	790	fp32	17.8	ok	
+proteinmpnn	full	1TOE	1	single	395	fp32	13.1	ok	
+proteinmpnn	full	1TOI	1	assembly	790	fp32	16.6	ok	
+proteinmpnn	full	1TOI	1	single	395	fp32	10.7	ok	
+proteinmpnn	full	2AAT	1	assembly	792	fp32	17.2	ok	
+proteinmpnn	full	2AAT	1	single	396	fp32	10.7	ok	
+proteinmpnn	full	4DBC	1	assembly	792	fp32	15.9	ok	
+proteinmpnn	full	4DBC	1	single	396	fp32	13.0	ok	
+proteinmpnn	full	4F5M	1	assembly	794	fp32	15.7	ok	
+proteinmpnn	full	4F5M	1	single	399	fp32	10.9	ok	
+proteinmpnn	full	1ASB	1	assembly	792	fp32	15.3	ok	
+proteinmpnn	full	1ASB	1	single	396	fp32	11.5	ok	
+proteinmpnn	full	1ASC	1	assembly	792	fp32	15.5	ok	
+proteinmpnn	full	1ASC	1	single	396	fp32	11.8	ok	
+proteinmpnn	full	1SPA	1	assembly	792	fp32	16.0	ok	
+proteinmpnn	full	1SPA	1	single	396	fp32	12.5	ok	
+proteinmpnn	full	2D61	1	assembly	792	fp32	16.9	ok	
+proteinmpnn	full	2D61	1	single	396	fp32	12.1	ok	
+proteinmpnn	full	2D63	1	assembly	792	fp32	15.1	ok	
+proteinmpnn	full	2D63	1	single	396	fp32	12.6	ok	
+proteinmpnn	full	2D64	1	assembly	792	fp32	16.9	ok	
+proteinmpnn	full	2D64	1	single	396	fp32	10.9	ok	
+proteinmpnn	full	2D65	1	assembly	792	fp32	15.6	ok	
+proteinmpnn	full	2D65	1	single	396	fp32	11.5	ok	
+proteinmpnn	full	2D7Y	1	assembly	792	fp32	19.0	ok	
+proteinmpnn	full	2D7Y	1	single	396	fp32	7.9	ok	
+proteinmpnn	full	4A00	1	assembly	792	fp32	19.2	ok	
+proteinmpnn	full	4A00	1	single	396	fp32	9.4	ok	
+proteinmpnn	full	1ASF	1	assembly	792	fp32	17.7	ok	
+proteinmpnn	full	1ASF	1	single	396	fp32	8.1	ok	
+proteinmpnn	full	1ASG	1	assembly	792	fp32	18.6	ok	
+proteinmpnn	full	1ASG	1	single	396	fp32	8.0	ok	
+proteinmpnn	full	3AAT	1	assembly	792	fp32	17.7	ok	
+proteinmpnn	full	3AAT	1	single	396	fp32	9.7	ok	
+proteinmpnn	full	3ZZJ	1	assembly	792	fp32	19.0	ok	
+proteinmpnn	full	3ZZJ	1	single	396	fp32	10.8	ok	
+proteinmpnn	full	3ZZK	1	assembly	792	fp32	15.4	ok	
+proteinmpnn	full	3ZZK	1	single	396	fp32	14.7	ok	
+proteinmpnn	full	1AAW	1	assembly	792	fp32	16.7	ok	
+proteinmpnn	full	1AAW	1	single	396	fp32	11.2	ok	
+proteinmpnn	full	1AMQ	1	assembly	792	fp32	15.1	ok	
+proteinmpnn	full	1AMQ	1	single	396	fp32	11.5	ok	
+proteinmpnn	full	1AMR	1	assembly	792	fp32	15.6	ok	
+proteinmpnn	full	1AMR	1	single	396	fp32	11.6	ok	
+proteinmpnn	full	1AMS	1	assembly	792	fp32	15.9	ok	
+proteinmpnn	full	1AMS	1	single	396	fp32	12.3	ok	
+proteinmpnn	full	1ARG	1	assembly	792	fp32	16.1	ok	
+proteinmpnn	full	1ARG	1	single	396	fp32	12.8	ok	
+proteinmpnn	full	1ARS	1	assembly	792	fp32	16.0	ok	
+proteinmpnn	full	1ARS	1	single	396	fp32	12.0	ok	
+proteinmpnn	full	1ART	1	assembly	792	fp32	15.7	ok	
+proteinmpnn	full	1ART	1	single	396	fp32	11.2	ok	
+proteinmpnn	full	1ASA	1	assembly	792	fp32	15.8	ok	
+proteinmpnn	full	1ASA	1	single	396	fp32	10.9	ok	
+proteinmpnn	full	1ASD	1	assembly	792	fp32	16.2	ok	
+proteinmpnn	full	1ASD	1	single	396	fp32	12.8	ok	
+proteinmpnn	full	1ASE	1	assembly	792	fp32	15.7	ok	
+proteinmpnn	full	1ASE	1	single	396	fp32	11.0	ok	
+proteinmpnn	full	1ASL	1	assembly	792	fp32	19.0	ok	
+proteinmpnn	full	1ASL	1	single	396	fp32	9.5	ok	
+proteinmpnn	full	1ASM	1	assembly	792	fp32	19.9	ok	
+proteinmpnn	full	1ASM	1	single	396	fp32	11.5	ok	
+proteinmpnn	full	1ASN	1	assembly	792	fp32	18.2	ok	
+proteinmpnn	full	1ASN	1	single	396	fp32	10.8	ok	
+proteinmpnn	full	1B4X	1	assembly	792	fp32	18.9	ok	
+proteinmpnn	full	1B4X	1	single	396	fp32	10.6	ok	
+proteinmpnn	full	1C9C	1	assembly	792	fp32	19.9	ok	
+proteinmpnn	full	1C9C	1	single	396	fp32	12.3	ok	
+proteinmpnn	full	1CQ6	1	assembly	792	fp32	17.7	ok	
+proteinmpnn	full	1CQ6	1	single	396	fp32	7.8	ok	
+proteinmpnn	full	1CQ7	1	assembly	792	fp32	20.0	ok	
+proteinmpnn	full	1CQ7	1	single	396	fp32	8.2	ok	
+proteinmpnn	full	1CQ8	1	assembly	792	fp32	18.0	ok	
+proteinmpnn	full	1CQ8	1	single	396	fp32	7.6	ok	
+proteinmpnn	full	1YOO	1	assembly	792	fp32	20.1	ok	
+proteinmpnn	full	1YOO	1	single	396	fp32	11.3	ok	
+proteinmpnn	full	5EAA	1	assembly	792	fp32	19.3	ok	
+proteinmpnn	full	5EAA	1	single	396	fp32	10.1	ok	
+proteinmpnn	full	7XT2	1	assembly	776	fp32	18.5	ok	
+proteinmpnn	full	7XT2	1	single	388	fp32	9.2	ok	
+proteinmpnn	full	1AIA	1	assembly	792	fp32	18.2	ok	
+proteinmpnn	full	1AIA	1	single	396	fp32	9.2	ok	
+proteinmpnn	full	1AIB	1	assembly	792	fp32	19.4	ok	
+proteinmpnn	full	1AIB	1	single	396	fp32	10.5	ok	
+proteinmpnn	full	1AIC	1	assembly	792	fp32	19.7	ok	
+proteinmpnn	full	1AIC	1	single	396	fp32	10.9	ok	
+proteinmpnn	full	1IX8	1	assembly	792	fp32	18.5	ok	
+proteinmpnn	full	1IX8	1	single	396	fp32	10.4	ok	
+proteinmpnn	full	1AHE	1	assembly	792	fp32	18.0	ok	
+proteinmpnn	full	1AHE	1	single	396	fp32	11.5	ok	
+proteinmpnn	full	1AHF	1	assembly	792	fp32	18.7	ok	
+proteinmpnn	full	1AHF	1	single	396	fp32	10.9	ok	
+proteinmpnn	full	1AHG	1	assembly	792	fp32	18.1	ok	
+proteinmpnn	full	1AHG	1	single	396	fp32	11.2	ok	
+proteinmpnn	full	1AHX	1	assembly	792	fp32	18.4	ok	
+proteinmpnn	full	1AHX	1	single	396	fp32	9.5	ok	
+proteinmpnn	full	1AHY	1	assembly	792	fp32	18.3	ok	
+proteinmpnn	full	1AHY	1	single	396	fp32	12.2	ok	
+proteinmpnn	full	1CZC	1	assembly	792	fp32	18.3	ok	
+proteinmpnn	full	1CZC	1	single	396	fp32	9.3	ok	
+proteinmpnn	full	1CZE	1	assembly	792	fp32	20.0	ok	
+proteinmpnn	full	1CZE	1	single	396	fp32	8.9	ok	
+proteinmpnn	full	1IX6	1	assembly	792	fp32	19.2	ok	
+proteinmpnn	full	1IX6	1	single	396	fp32	8.0	ok	
+proteinmpnn	full	1IX7	1	assembly	792	fp32	19.7	ok	
+proteinmpnn	full	1IX7	1	single	396	fp32	9.7	ok	
+proteinmpnn	full	1QIS	1	assembly	792	fp32	18.2	ok	
+proteinmpnn	full	1QIS	1	single	396	fp32	11.5	ok	
+proteinmpnn	full	2D5Y	1	assembly	792	fp32	17.8	ok	
+proteinmpnn	full	2D5Y	1	single	396	fp32	12.2	ok	
+proteinmpnn	full	8E9D	1	assembly	798	fp32	17.3	ok	
+proteinmpnn	full	8E9D	1	single	399	fp32	10.7	ok	
+proteinmpnn	full	1QIR	1	assembly	792	fp32	18.0	ok	
+proteinmpnn	full	1QIR	1	single	396	fp32	12.1	ok	
+proteinmpnn	full	4F5I	1	assembly	798	fp32	18.6	ok	
+proteinmpnn	full	4F5I	1	single	399	fp32	11.7	ok	
+proteinmpnn	full	1QIT	1	assembly	792	fp32	19.4	ok	
+proteinmpnn	full	1QIT	1	single	396	fp32	8.1	ok	
+proteinmpnn	full	4F5F	1	assembly	797	fp32	20.4	ok	
+proteinmpnn	full	4F5F	1	single	398	fp32	11.0	ok	
+proteinmpnn	full	5HP3	1	assembly	791	fp32	15.4	ok	
+proteinmpnn	full	5HP3	1	single	394	fp32	12.2	ok	
+proteinmpnn	full	8E9Q	1	assembly	798	fp32	18.3	ok	
+proteinmpnn	full	8E9Q	1	single	399	fp32	12.0	ok	
+proteinmpnn	full	5HP2	1	assembly	793	fp32	16.5	ok	
+proteinmpnn	full	5HP2	1	single	396	fp32	10.7	ok	
+proteinmpnn	full	5DSG	3	assembly	791	fp32	31.3	ok	
+proteinmpnn	full	5DSG	3	single	392	fp32	12.1	ok	
+proteinmpnn	full	5ED1	1	assembly	793	fp32	18.7	ok	
+proteinmpnn	full	5ED1	1	single	396	fp32	9.5	ok	
+proteinmpnn	full	2ONI	1	assembly	754	fp32	18.3	ok	
+proteinmpnn	full	2ONI	1	single	377	fp32	11.0	ok	
+proteinmpnn	full	4X5O	1	assembly	784	fp32	20.8	ok	
+proteinmpnn	full	4X5O	1	single	434	fp32	10.3	ok	
+proteinmpnn	full	5W6M	1	assembly	784	fp32	17.4	ok	
+proteinmpnn	full	5W6M	1	single	434	fp32	13.2	ok	
+proteinmpnn	full	9B89	1	assembly	817	fp32	17.7	ok	
+proteinmpnn	full	9B89	1	single	467	fp32	12.4	ok	
+proteinmpnn	full	6VFF	1	assembly	818	fp32	17.7	ok	
+proteinmpnn	full	6VFF	1	single	382	fp32	11.0	ok	
+proteinmpnn	full	4G85	1	assembly	853	fp32	17.4	ok	
+proteinmpnn	full	4G85	1	single	427	fp32	13.3	ok	
+proteinmpnn	full	9D5K	1	assembly	826	fp32	16.8	ok	
+proteinmpnn	full	9D5K	1	single	384	fp32	14.8	ok	
+proteinmpnn	full	8E0F	1	assembly	838	fp32	17.2	ok	
+proteinmpnn	full	8E0F	1	single	384	fp32	14.7	ok	
+proteinmpnn	full	8E4X	1	assembly	838	fp32	19.5	ok	
+proteinmpnn	full	8E4X	1	single	384	fp32	6.5	ok	
+proteinmpnn	full	9D5J	1	assembly	838	fp32	20.9	ok	
+proteinmpnn	full	9D5J	1	single	384	fp32	9.3	ok	
+proteinmpnn	full	9OP3	1	assembly	839	fp32	20.4	ok	
+proteinmpnn	full	9OP3	1	single	384	fp32	8.4	ok	
+proteinmpnn	full	5FVV	1	assembly	821	fp32	20.6	ok	
+proteinmpnn	full	5FVV	1	single	413	fp32	8.5	ok	
+proteinmpnn	full	5VUX	1	assembly	821	fp32	19.4	ok	
+proteinmpnn	full	5VUX	1	single	413	fp32	12.2	ok	
+proteinmpnn	full	5VUY	1	assembly	821	fp32	17.4	ok	
+proteinmpnn	full	5VUY	1	single	413	fp32	15.0	ok	
+proteinmpnn	full	5VUZ	1	assembly	821	fp32	16.3	ok	
+proteinmpnn	full	5VUZ	1	single	413	fp32	13.1	ok	
+proteinmpnn	full	5VV0	1	assembly	821	fp32	17.5	ok	
+proteinmpnn	full	5VV0	1	single	413	fp32	12.4	ok	
+proteinmpnn	full	5VV1	1	assembly	821	fp32	16.7	ok	
+proteinmpnn	full	5VV1	1	single	413	fp32	11.9	ok	
+proteinmpnn	full	5VV2	1	assembly	821	fp32	16.8	ok	
+proteinmpnn	full	5VV2	1	single	413	fp32	15.5	ok	
+proteinmpnn	full	5VV3	1	assembly	821	fp32	16.9	ok	
+proteinmpnn	full	5VV3	1	single	413	fp32	12.8	ok	
+proteinmpnn	full	5VV4	1	assembly	821	fp32	16.1	ok	
+proteinmpnn	full	5VV4	1	single	413	fp32	12.0	ok	
+proteinmpnn	full	6AUZ	1	assembly	821	fp32	17.8	ok	
+proteinmpnn	full	6AUZ	1	single	413	fp32	11.7	ok	
+proteinmpnn	full	6AV1	1	assembly	821	fp32	15.5	ok	
+proteinmpnn	full	6AV1	1	single	413	fp32	13.9	ok	
+proteinmpnn	full	6AV3	1	assembly	821	fp32	17.2	ok	
+proteinmpnn	full	6AV3	1	single	413	fp32	15.0	ok	
+proteinmpnn	full	6NG6	1	assembly	821	fp32	16.8	ok	
+proteinmpnn	full	6NG6	1	single	413	fp32	11.2	ok	
+proteinmpnn	full	6NG7	1	assembly	821	fp32	17.1	ok	
+proteinmpnn	full	6NG7	1	single	413	fp32	14.2	ok	
+proteinmpnn	full	6NG8	1	assembly	821	fp32	15.9	ok	
+proteinmpnn	full	6NG8	1	single	413	fp32	12.9	ok	
+proteinmpnn	full	6NGA	1	assembly	821	fp32	16.5	ok	
+proteinmpnn	full	6NGA	1	single	413	fp32	15.8	ok	
+proteinmpnn	full	6NGB	1	assembly	821	fp32	16.8	ok	
+proteinmpnn	full	6NGB	1	single	413	fp32	12.1	ok	
+proteinmpnn	full	6NGC	1	assembly	821	fp32	20.2	ok	
+proteinmpnn	full	6NGC	1	single	413	fp32	8.7	ok	
+proteinmpnn	full	6POA	1	assembly	821	fp32	20.0	ok	
+proteinmpnn	full	6POA	1	single	413	fp32	11.8	ok	
+proteinmpnn	full	4UCH	1	assembly	823	fp32	21.0	ok	
+proteinmpnn	full	4UCH	1	single	414	fp32	8.3	ok	
+proteinmpnn	full	4UH6	1	assembly	822	fp32	20.2	ok	
+proteinmpnn	full	4UH6	1	single	413	fp32	8.1	ok	
+proteinmpnn	full	5ADF	1	assembly	822	fp32	19.5	ok	
+proteinmpnn	full	5ADF	1	single	413	fp32	9.3	ok	
+proteinmpnn	full	5ADG	1	assembly	822	fp32	20.2	ok	
+proteinmpnn	full	5ADG	1	single	413	fp32	11.5	ok	
+proteinmpnn	full	5ADI	1	assembly	822	fp32	20.2	ok	
+proteinmpnn	full	5ADI	1	single	413	fp32	10.3	ok	
+proteinmpnn	full	5FVU	1	assembly	822	fp32	19.4	ok	
+proteinmpnn	full	5FVU	1	single	413	fp32	11.0	ok	
+proteinmpnn	full	6PNG	1	assembly	821	fp32	19.0	ok	
+proteinmpnn	full	6PNG	1	single	412	fp32	9.6	ok	
+proteinmpnn	full	6PNH	1	assembly	821	fp32	20.3	ok	
+proteinmpnn	full	6PNH	1	single	412	fp32	10.4	ok	
+proteinmpnn	full	5UO1	1	assembly	822	fp32	20.5	ok	
+proteinmpnn	full	5UO1	1	single	413	fp32	10.1	ok	
+proteinmpnn	full	5UO3	1	assembly	822	fp32	18.8	ok	
+proteinmpnn	full	5UO3	1	single	413	fp32	8.7	ok	
+proteinmpnn	full	5VUW	1	assembly	822	fp32	19.4	ok	
+proteinmpnn	full	5VUW	1	single	413	fp32	11.0	ok	
+proteinmpnn	full	6AV0	1	assembly	822	fp32	20.2	ok	
+proteinmpnn	full	6AV0	1	single	413	fp32	12.8	ok	
+proteinmpnn	full	6AV2	1	assembly	822	fp32	19.4	ok	
+proteinmpnn	full	6AV2	1	single	413	fp32	11.8	ok	
+proteinmpnn	full	6AV5	1	assembly	822	fp32	19.0	ok	
+proteinmpnn	full	6AV5	1	single	413	fp32	9.6	ok	
+proteinmpnn	full	6NGF	1	assembly	822	fp32	20.1	ok	
+proteinmpnn	full	6NGF	1	single	413	fp32	8.5	ok	
+proteinmpnn	full	6PNF	1	assembly	822	fp32	19.6	ok	
+proteinmpnn	full	6PNF	1	single	414	fp32	12.3	ok	
+proteinmpnn	full	5FVW	1	assembly	823	fp32	20.7	ok	
+proteinmpnn	full	5FVW	1	single	413	fp32	12.9	ok	
+proteinmpnn	full	5FVX	1	assembly	823	fp32	16.2	ok	
+proteinmpnn	full	5FVX	1	single	413	fp32	12.1	ok	
+proteinmpnn	full	5VUV	1	assembly	822	fp32	17.4	ok	
+proteinmpnn	full	5VUV	1	single	413	fp32	13.5	ok	
+proteinmpnn	full	8FGJ	1	assembly	822	fp32	16.2	ok	
+proteinmpnn	full	8FGJ	1	single	409	fp32	11.3	ok	
+proteinmpnn	full	5UO6	1	assembly	823	fp32	17.9	ok	
+proteinmpnn	full	5UO6	1	single	413	fp32	15.5	ok	
+proteinmpnn	full	5UO4	1	assembly	823	fp32	16.8	ok	
+proteinmpnn	full	5UO4	1	single	415	fp32	12.6	ok	
+proteinmpnn	full	6NG1	1	assembly	823	fp32	16.0	ok	
+proteinmpnn	full	6NG1	1	single	413	fp32	12.9	ok	
+proteinmpnn	full	6PNE	1	assembly	823	fp32	16.6	ok	
+proteinmpnn	full	6PNE	1	single	413	fp32	11.4	ok	
+proteinmpnn	full	6PO8	1	assembly	823	fp32	17.4	ok	
+proteinmpnn	full	6PO8	1	single	414	fp32	11.4	ok	
+proteinmpnn	full	9Q4N	1	assembly	823	fp32	20.4	ok	
+proteinmpnn	full	9Q4N	1	single	409	fp32	11.1	ok	
+proteinmpnn	full	6PNB	1	assembly	823	fp32	16.4	ok	
+proteinmpnn	full	6PNB	1	single	414	fp32	12.3	ok	
+proteinmpnn	full	6PND	1	assembly	823	fp32	16.1	ok	
+proteinmpnn	full	6PND	1	single	414	fp32	13.6	ok	
+proteinmpnn	full	3OE6	1	assembly	836	fp32	30.1	ok	
+proteinmpnn	full	3OE6	1	single	418	fp32	15.1	ok	
+proteinmpnn	full	6AUY	1	assembly	824	fp32	16.9	ok	
+proteinmpnn	full	6AUY	1	single	415	fp32	11.2	ok	
+proteinmpnn	full	6AV4	1	assembly	824	fp32	17.2	ok	
+proteinmpnn	full	6AV4	1	single	415	fp32	14.1	ok	
+proteinmpnn	full	6NGE	1	assembly	824	fp32	16.9	ok	
+proteinmpnn	full	6NGE	1	single	414	fp32	11.3	ok	
+proteinmpnn	full	6NG4	1	assembly	824	fp32	17.5	ok	
+proteinmpnn	full	6NG4	1	single	414	fp32	13.2	ok	
+proteinmpnn	full	6NG5	1	assembly	824	fp32	17.8	ok	
+proteinmpnn	full	6NG5	1	single	414	fp32	12.3	ok	
+proteinmpnn	full	4UH5	1	assembly	825	fp32	17.0	ok	
+proteinmpnn	full	4UH5	1	single	416	fp32	11.3	ok	
+proteinmpnn	full	5UO2	1	assembly	825	fp32	17.3	ok	
+proteinmpnn	full	5UO2	1	single	416	fp32	15.9	ok	
+proteinmpnn	full	5VV5	1	assembly	825	fp32	17.2	ok	
+proteinmpnn	full	5VV5	1	single	416	fp32	14.6	ok	
+proteinmpnn	full	5UO7	1	assembly	825	fp32	16.7	ok	
+proteinmpnn	full	5UO7	1	single	414	fp32	12.5	ok	
+proteinmpnn	full	7TS8	1	assembly	825	fp32	16.3	ok	
+proteinmpnn	full	7TS8	1	single	414	fp32	15.6	ok	
+proteinmpnn	full	5UO5	1	assembly	825	fp32	16.8	ok	
+proteinmpnn	full	5UO5	1	single	415	fp32	11.2	ok	
+proteinmpnn	full	6NG2	1	assembly	825	fp32	17.4	ok	
+proteinmpnn	full	6NG2	1	single	415	fp32	13.0	ok	
+proteinmpnn	full	6PNA	1	assembly	825	fp32	17.3	ok	
+proteinmpnn	full	6PNA	1	single	415	fp32	11.3	ok	
+proteinmpnn	full	8FGL	1	assembly	825	fp32	17.3	ok	
+proteinmpnn	full	8FGL	1	single	411	fp32	13.9	ok	
+proteinmpnn	full	6NGD	1	assembly	825	fp32	16.0	ok	
+proteinmpnn	full	6NGD	1	single	416	fp32	11.3	ok	
+proteinmpnn	full	3OE9	1	assembly	835	fp32	33.3	ok	
+proteinmpnn	full	3OE9	1	single	420	fp32	12.4	ok	
+proteinmpnn	full	6NGH	1	assembly	826	fp32	19.5	ok	
+proteinmpnn	full	6NGH	1	single	416	fp32	12.0	ok	
+proteinmpnn	full	4DAJ	5	assembly	859	fp32	33.3	ok	
+proteinmpnn	full	4DAJ	5	single	429	fp32	12.4	ok	
+proteinmpnn	full	6PO7	1	assembly	826	fp32	19.7	ok	
+proteinmpnn	full	6PO7	1	single	416	fp32	12.4	ok	
+proteinmpnn	full	8FGH	1	assembly	827	fp32	16.1	ok	
+proteinmpnn	full	8FGH	1	single	413	fp32	12.4	ok	
+proteinmpnn	full	8UFP	1	assembly	827	fp32	17.9	ok	
+proteinmpnn	full	8UFP	1	single	416	fp32	12.1	ok	
+proteinmpnn	full	6PO9	1	assembly	827	fp32	16.4	ok	
+proteinmpnn	full	6PO9	1	single	416	fp32	11.9	ok	
+proteinmpnn	full	6POB	1	assembly	827	fp32	20.3	ok	
+proteinmpnn	full	6POB	1	single	416	fp32	10.2	ok	
+proteinmpnn	full	8FGG	1	assembly	827	fp32	20.6	ok	
+proteinmpnn	full	8FGG	1	single	416	fp32	8.1	ok	
+proteinmpnn	full	8FGI	1	assembly	827	fp32	20.5	ok	
+proteinmpnn	full	8FGI	1	single	416	fp32	10.3	ok	
+proteinmpnn	full	6PO5	1	assembly	828	fp32	20.4	ok	
+proteinmpnn	full	6PO5	1	single	417	fp32	12.5	ok	
+proteinmpnn	full	8FGF	1	assembly	828	fp32	20.5	ok	
+proteinmpnn	full	8FGF	1	single	417	fp32	10.5	ok	
+proteinmpnn	full	6POT	1	assembly	828	fp32	19.3	ok	
+proteinmpnn	full	6POT	1	single	416	fp32	9.1	ok	
+proteinmpnn	full	6POC	1	assembly	829	fp32	20.6	ok	
+proteinmpnn	full	6POC	1	single	416	fp32	9.9	ok	
+proteinmpnn	full	6NHC	1	assembly	830	fp32	19.5	ok	
+proteinmpnn	full	6NHC	1	single	416	fp32	11.4	ok	
+proteinmpnn	full	6NGI	1	assembly	830	fp32	20.1	ok	
+proteinmpnn	full	6NGI	1	single	416	fp32	11.0	ok	
+proteinmpnn	full	6NHB	1	assembly	830	fp32	19.6	ok	
+proteinmpnn	full	6NHB	1	single	416	fp32	9.2	ok	
+proteinmpnn	full	9MYV	1	assembly	830	fp32	20.5	ok	
+proteinmpnn	full	9MYV	1	single	411	fp32	8.8	ok	
+proteinmpnn	full	9CW0	1	assembly	830	fp32	19.5	ok	
+proteinmpnn	full	9CW0	1	single	411	fp32	9.1	ok	
+proteinmpnn	full	9CW3	1	assembly	831	fp32	20.0	ok	
+proteinmpnn	full	9CW3	1	single	413	fp32	8.8	ok	
+proteinmpnn	full	9Q4O	1	assembly	831	fp32	20.1	ok	
+proteinmpnn	full	9Q4O	1	single	419	fp32	10.4	ok	
+proteinmpnn	full	7TS6	1	assembly	832	fp32	20.0	ok	
+proteinmpnn	full	7TS6	1	single	418	fp32	9.9	ok	
+proteinmpnn	full	7UAM	1	assembly	832	fp32	19.6	ok	
+proteinmpnn	full	7UAM	1	single	418	fp32	8.8	ok	
+proteinmpnn	full	7US7	1	assembly	832	fp32	18.8	ok	
+proteinmpnn	full	7US7	1	single	418	fp32	8.2	ok	
+proteinmpnn	full	7US8	1	assembly	832	fp32	19.7	ok	
+proteinmpnn	full	7US8	1	single	418	fp32	9.5	ok	
+proteinmpnn	full	9CVS	1	assembly	832	fp32	21.2	ok	
+proteinmpnn	full	9CVS	1	single	418	fp32	8.3	ok	
+proteinmpnn	full	9CVV	1	assembly	832	fp32	20.9	ok	
+proteinmpnn	full	9CVV	1	single	418	fp32	8.8	ok	
+proteinmpnn	full	9CVW	1	assembly	832	fp32	19.9	ok	
+proteinmpnn	full	9CVW	1	single	418	fp32	11.2	ok	
+proteinmpnn	full	9CVX	1	assembly	832	fp32	20.5	ok	
+proteinmpnn	full	9CVX	1	single	418	fp32	8.9	ok	
+proteinmpnn	full	9CW1	1	assembly	832	fp32	20.3	ok	
+proteinmpnn	full	9CW1	1	single	418	fp32	13.1	ok	
+proteinmpnn	full	9MWA	1	assembly	832	fp32	20.5	ok	
+proteinmpnn	full	9MWA	1	single	418	fp32	9.0	ok	
+proteinmpnn	full	9MYW	1	assembly	832	fp32	20.1	ok	
+proteinmpnn	full	9MYW	1	single	418	fp32	11.6	ok	
+proteinmpnn	full	9Q4G	1	assembly	832	fp32	19.7	ok	
+proteinmpnn	full	9Q4G	1	single	418	fp32	9.1	ok	
+proteinmpnn	full	9Q4J	1	assembly	832	fp32	19.5	ok	
+proteinmpnn	full	9Q4J	1	single	418	fp32	10.7	ok	
+proteinmpnn	full	9MYU	1	assembly	832	fp32	19.4	ok	
+proteinmpnn	full	9MYU	1	single	419	fp32	9.4	ok	
+proteinmpnn	full	9Q4I	1	assembly	832	fp32	20.9	ok	
+proteinmpnn	full	9Q4I	1	single	419	fp32	10.1	ok	
+proteinmpnn	full	9MWC	1	assembly	832	fp32	19.5	ok	
+proteinmpnn	full	9MWC	1	single	419	fp32	12.5	ok	
+proteinmpnn	full	7TS3	1	assembly	833	fp32	16.3	ok	
+proteinmpnn	full	7TS3	1	single	420	fp32	11.8	ok	
+proteinmpnn	full	9C1Y	1	assembly	833	fp32	19.7	ok	
+proteinmpnn	full	9C1Y	1	single	420	fp32	11.8	ok	
+proteinmpnn	full	9CVY	1	assembly	833	fp32	17.3	ok	
+proteinmpnn	full	9CVY	1	single	420	fp32	15.0	ok	
+proteinmpnn	full	9Q4M	1	assembly	833	fp32	17.2	ok	
+proteinmpnn	full	9Q4M	1	single	420	fp32	13.4	ok	
+proteinmpnn	full	7TS4	1	assembly	833	fp32	17.0	ok	
+proteinmpnn	full	7TS4	1	single	419	fp32	12.8	ok	
+proteinmpnn	full	7TS1	1	assembly	834	fp32	16.7	ok	
+proteinmpnn	full	7TS1	1	single	421	fp32	11.8	ok	
+proteinmpnn	full	7TS5	1	assembly	834	fp32	17.3	ok	
+proteinmpnn	full	7TS5	1	single	421	fp32	13.7	ok	
+proteinmpnn	full	9CVZ	1	assembly	833	fp32	16.3	ok	
+proteinmpnn	full	9CVZ	1	single	414	fp32	11.7	ok	
+proteinmpnn	full	9Q4H	1	assembly	833	fp32	16.8	ok	
+proteinmpnn	full	9Q4H	1	single	414	fp32	13.5	ok	
+proteinmpnn	full	9Q4K	1	assembly	833	fp32	20.1	ok	
+proteinmpnn	full	9Q4K	1	single	414	fp32	12.7	ok	
+proteinmpnn	full	7TS2	1	assembly	834	fp32	13.6	ok	
+proteinmpnn	full	7TS2	1	single	420	fp32	11.5	ok	
+proteinmpnn	full	7TS7	1	assembly	834	fp32	16.0	ok	
+proteinmpnn	full	7TS7	1	single	420	fp32	16.4	ok	
+proteinmpnn	full	8FGK	1	assembly	834	fp32	18.5	ok	
+proteinmpnn	full	8FGK	1	single	420	fp32	12.1	ok	
+proteinmpnn	full	4N9N	1	assembly	856	fp32	22.2	ok	
+proteinmpnn	full	4N9N	1	single	428	fp32	12.4	ok	
+proteinmpnn	full	9CVU	1	assembly	834	fp32	18.9	ok	
+proteinmpnn	full	9CVU	1	single	415	fp32	9.5	ok	
+proteinmpnn	full	9MWB	1	assembly	834	fp32	18.9	ok	
+proteinmpnn	full	9MWB	1	single	415	fp32	8.7	ok	
+proteinmpnn	full	8FGM	1	assembly	834	fp32	21.1	ok	
+proteinmpnn	full	8FGM	1	single	415	fp32	12.4	ok	
+proteinmpnn	full	8UFQ	1	assembly	837	fp32	20.5	ok	
+proteinmpnn	full	8UFQ	1	single	417	fp32	8.3	ok	
+proteinmpnn	full	4U14	2	assembly	872	fp32	34.6	ok	
+proteinmpnn	full	4U14	2	single	436	fp32	14.8	ok	
+proteinmpnn	full	3OE8	1	assembly	854	fp32	33.2	ok	
+proteinmpnn	full	3OE8	1	single	426	fp32	15.4	ok	
+proteinmpnn	full	6PNC	1	assembly	840	fp32	17.1	ok	
+proteinmpnn	full	6PNC	1	single	421	fp32	13.7	ok	
+proteinmpnn	full	6CIC	1	assembly	840	fp32	16.7	ok	
+proteinmpnn	full	6CIC	1	single	421	fp32	15.4	ok	
+proteinmpnn	full	6CID	1	assembly	840	fp32	18.9	ok	
+proteinmpnn	full	6CID	1	single	421	fp32	11.5	ok	
+proteinmpnn	full	6GGS	1	assembly	860	fp32	17.4	ok	
+proteinmpnn	full	6GGS	1	single	86	fp32	9.7	ok	
+proteinmpnn	full	4G84	1	assembly	871	fp32	19.0	ok	
+proteinmpnn	full	4G84	1	single	433	fp32	11.9	ok	
+proteinmpnn	full	4DJH	1	assembly	895	fp32	35.6	ok	
+proteinmpnn	full	4DJH	1	single	447	fp32	15.8	ok	
+proteinmpnn	full	2HCK	1	assembly	874	fp32	18.8	ok	
+proteinmpnn	full	2HCK	1	single	437	fp32	13.5	ok	
+proteinmpnn	full	6O76	1	assembly	889	fp32	19.6	ok	
+proteinmpnn	full	6O76	1	single	438	fp32	13.4	ok	
+proteinmpnn	full	4DKL	1	assembly	884	fp32	33.0	ok	
+proteinmpnn	full	4DKL	1	single	442	fp32	14.4	ok	
+proteinmpnn	full	6QAJ	1	assembly	880	fp32	20.7	ok	
+proteinmpnn	full	6QAJ	1	single	439	fp32	11.2	ok	
+proteinmpnn	full	4PHC	1	assembly	885	fp32	19.0	ok	
+proteinmpnn	full	4PHC	1	single	444	fp32	10.8	ok	
+proteinmpnn	full	5LP8	1	assembly	848	fp32	17.4	ok	
+proteinmpnn	full	5LP8	1	single	416	fp32	11.5	ok	
+proteinmpnn	full	9L63	1	assembly	882	fp32	20.0	ok	
+proteinmpnn	full	9L63	1	single	438	fp32	10.7	ok	
+proteinmpnn	full	9L64	1	assembly	885	fp32	19.5	ok	
+proteinmpnn	full	9L64	1	single	441	fp32	13.7	ok	
+proteinmpnn	full	9L65	1	assembly	885	fp32	19.3	ok	
+proteinmpnn	full	9L65	1	single	438	fp32	13.7	ok	
+proteinmpnn	full	9L6E	1	assembly	889	fp32	19.6	ok	
+proteinmpnn	full	9L6E	1	single	447	fp32	10.5	ok	
+proteinmpnn	full	1OPL	3	assembly	902	fp32	19.5	ok	
+proteinmpnn	full	1OPL	3	single	451	fp32	13.6	ok	
+proteinmpnn	full	6IIH	1	assembly	883	fp32	20.1	ok	
+proteinmpnn	full	6IIH	1	single	446	fp32	12.1	ok	
+proteinmpnn	full	1XCF	1	assembly	952	fp32	22.0	ok	
+proteinmpnn	full	1XCF	1	single	238	fp32	10.4	ok	
+proteinmpnn	full	1XC4	1	assembly	960	fp32	22.0	ok	
+proteinmpnn	full	1XC4	1	single	240	fp32	8.8	ok	
+proteinmpnn	full	3FL7	1	assembly	964	fp32	21.3	ok	
+proteinmpnn	full	3FL7	1	single	482	fp32	12.5	ok	
+proteinmpnn	full	9L62	1	assembly	903	fp32	19.8	ok	
+proteinmpnn	full	9L62	1	single	443	fp32	11.8	ok	
+proteinmpnn	full	3V5J	4	assembly	964	fp32	23.2	ok	
+proteinmpnn	full	3V5J	4	single	241	fp32	11.1	ok	
+proteinmpnn	full	3ODU	1	assembly	922	fp32	37.2	ok	
+proteinmpnn	full	3ODU	1	single	466	fp32	14.9	ok	
+proteinmpnn	full	1B47	1	assembly	912	fp32	20.0	ok	
+proteinmpnn	full	1B47	1	single	304	fp32	10.0	ok	
+proteinmpnn	full	6X5H	1	assembly	917	fp32	20.2	ok	
+proteinmpnn	full	6X5H	1	single	467	fp32	14.7	ok	
+proteinmpnn	full	7MDN	1	assembly	1011	fp32	22.5	ok	
+proteinmpnn	full	7MDN	1	single	128	fp32	8.2	ok	
+proteinmpnn	full	7LMT	1	assembly	1012	fp32	22.5	ok	
+proteinmpnn	full	7LMT	1	single	128	fp32	8.0	ok	
+proteinmpnn	full	6VLD	1	assembly	920	fp32	20.0	ok	
+proteinmpnn	full	6VLD	1	single	467	fp32	15.3	ok	
+proteinmpnn	full	6VLE	1	assembly	918	fp32	20.7	ok	
+proteinmpnn	full	6VLE	1	single	460	fp32	10.9	ok	
+proteinmpnn	full	2DE0	1	assembly	920	fp32	19.5	ok	
+proteinmpnn	full	2DE0	1	single	460	fp32	10.5	ok	
+proteinmpnn	full	6X5T	1	assembly	934	fp32	20.3	ok	
+proteinmpnn	full	6X5T	1	single	467	fp32	14.2	ok	
+proteinmpnn	full	6X5U	1	assembly	934	fp32	20.0	ok	
+proteinmpnn	full	6X5U	1	single	467	fp32	11.1	ok	
+proteinmpnn	full	3SBA	1	assembly	976	fp32	20.9	ok	
+proteinmpnn	full	3SBA	1	single	162	fp32	8.3	ok	
+proteinmpnn	full	1WQ5	3	assembly	1038	fp32	23.1	ok	
+proteinmpnn	full	1WQ5	3	single	258	fp32	9.6	ok	
+proteinmpnn	full	5CG0	1	assembly	976	fp32	21.0	ok	
+proteinmpnn	full	5CG0	1	single	488	fp32	11.8	ok	
+proteinmpnn	full	1XKL	1	assembly	1028	fp32	22.9	ok	
+proteinmpnn	full	1XKL	1	single	258	fp32	10.1	ok	
+proteinmpnn	full	5YRN	1	assembly	1044	fp32	22.7	ok	
+proteinmpnn	full	5YRN	1	single	87	fp32	7.7	ok	
+proteinmpnn	full	6SJV	1	assembly	1058	fp32	100.4	ok	
+proteinmpnn	full	6SJV	1	single	529	fp32	24.6	ok	
+proteinmpnn	full	1ZBH	1	assembly	1028	fp32	23.2	ok	
+proteinmpnn	full	1ZBH	1	single	289	fp32	11.0	ok	
+proteinmpnn	full	5ZF6	1	assembly	1108	fp32	26.7	ok	
+proteinmpnn	full	5ZF6	1	single	560	fp32	14.4	ok	
+proteinmpnn	full	7K0V	1	assembly	1064	fp32	23.9	ok	
+proteinmpnn	full	7K0V	1	single	262	fp32	8.9	ok	
+proteinmpnn	full	1D5F	1	assembly	1050	fp32	22.8	ok	
+proteinmpnn	full	1D5F	1	single	350	fp32	9.5	ok	
+proteinmpnn	full	4BHW	1	assembly	1126	fp32	27.8	ok	
+proteinmpnn	full	4BHW	1	single	563	fp32	13.8	ok	
+proteinmpnn	full	5K4L	1	assembly	1154	fp32	31.6	ok	
+proteinmpnn	full	5K4L	1	single	577	fp32	14.0	ok	
+proteinmpnn	full	8R4A	1	assembly	1170	fp32	26.4	ok	
+proteinmpnn	full	8R4A	1	single	130	fp32	9.0	ok	
+proteinmpnn	full	6GYR	1	assembly	1163	fp32	27.4	ok	
+proteinmpnn	full	6GYR	1	single	588	fp32	13.0	ok	
+proteinmpnn	full	4UY9	1	assembly	1256	fp32	29.0	ok	
+proteinmpnn	full	4UY9	1	single	313	fp32	11.1	ok	
+proteinmpnn	full	7A20	1	assembly	1289	fp32	30.6	ok	
+proteinmpnn	full	7A20	1	single	256	fp32	11.1	ok	
+proteinmpnn	full	1T8G	2	assembly	1264	fp32	29.8	ok	
+proteinmpnn	full	1T8G	2	single	158	fp32	10.0	ok	
+proteinmpnn	full	9Q1G	1	assembly	1253	fp32	30.9	ok	
+proteinmpnn	full	9Q1G	1	single	155	fp32	8.7	ok	
+proteinmpnn	full	9U4C	1	assembly	1340	fp32	34.6	ok	
+proteinmpnn	full	9U4C	1	single	670	fp32	16.5	ok	
+proteinmpnn	full	4FWJ	3	assembly	1492	fp32	38.7	ok	
+proteinmpnn	full	4FWJ	3	single	750	fp32	17.4	ok	
+proteinmpnn	full	4FWE	2	assembly	1500	fp32	39.3	ok	
+proteinmpnn	full	4FWE	2	single	750	fp32	16.8	ok	
+proteinmpnn	full	4GU1	3	assembly	1492	fp32	39.4	ok	
+proteinmpnn	full	4GU1	3	single	746	fp32	17.2	ok	
+proteinmpnn	full	1J7N	1	assembly	1461	fp32	38.7	ok	
+proteinmpnn	full	1J7N	1	single	725	fp32	15.2	ok	
+proteinmpnn	full	5DGY	1	assembly	1622	fp32	79.2	ok	
+proteinmpnn	full	5DGY	1	single	833	fp32	24.6	ok	
+proteinmpnn	full	8VKU	1	assembly	1644	fp32	49.3	ok	
+proteinmpnn	full	8VKU	1	single	274	fp32	9.4	ok	
+proteinmpnn	full	8IJQ	1	assembly	1584	fp32	41.8	ok	
+proteinmpnn	full	8IJQ	1	single	264	fp32	11.7	ok	
+proteinmpnn	full	8IJR	1	assembly	1584	fp32	41.7	ok	
+proteinmpnn	full	8IJR	1	single	264	fp32	11.8	ok	
+proteinmpnn	full	8W9W	1	assembly	1584	fp32	41.8	ok	
+proteinmpnn	full	8W9W	1	single	264	fp32	9.1	ok	
+proteinmpnn	full	8W9Y	1	assembly	1584	fp32	41.9	ok	
+proteinmpnn	full	8W9Y	1	single	264	fp32	10.7	ok	
+proteinmpnn	full	4D1N	1	assembly	1662	fp32	45.3	ok	
+proteinmpnn	full	4D1N	1	single	420	fp32	14.1	ok	
+proteinmpnn	full	4V3U	1	assembly	1662	fp32	45.7	ok	
+proteinmpnn	full	4V3U	1	single	420	fp32	11.4	ok	
+proteinmpnn	full	8VOV	1	assembly	1734	fp32	51.7	ok	
+proteinmpnn	full	8VOV	1	single	289	fp32	11.7	ok	
+proteinmpnn	full	6GFJ	1	assembly	1822	fp32	52.7	ok	
+proteinmpnn	full	6GFJ	1	single	457	fp32	14.9	ok	
+proteinmpnn	full	3U1K	1	assembly	1857	fp32	54.4	ok	
+proteinmpnn	full	3U1K	1	single	619	fp32	14.1	ok	
+proteinmpnn	full	9NJE	1	assembly	1855	fp32	56.3	ok	
+proteinmpnn	full	9NJE	1	single	624	fp32	16.3	ok	
+proteinmpnn	full	9NJB	1	assembly	1861	fp32	55.1	ok	
+proteinmpnn	full	9NJB	1	single	620	fp32	15.5	ok	
+proteinmpnn	full	9NJD	1	assembly	1869	fp32	55.5	ok	
+proteinmpnn	full	9NJD	1	single	622	fp32	15.4	ok	
+proteinmpnn	full	9NJC	1	assembly	1871	fp32	54.8	ok	
+proteinmpnn	full	9NJC	1	single	624	fp32	14.9	ok	
+proteinmpnn	full	9NO0	1	assembly	1871	fp32	55.3	ok	
+proteinmpnn	full	9NO0	1	single	624	fp32	13.5	ok	
+proteinmpnn	full	9XYI	1	assembly	1871	fp32	54.7	ok	
+proteinmpnn	full	9XYI	1	single	624	fp32	14.8	ok	
+proteinmpnn	full	9XZF	1	assembly	1871	fp32	55.9	ok	
+proteinmpnn	full	9XZF	1	single	624	fp32	16.5	ok	
+proteinmpnn	full	9KJR	1	assembly	2130	fp32	70.2	ok	
+proteinmpnn	full	9KJR	1	single	710	fp32	16.5	ok	
+proteinmpnn	full	9KJT	1	assembly	2130	fp32	69.7	ok	
+proteinmpnn	full	9KJT	1	single	710	fp32	16.7	ok	
+proteinmpnn	full	20ZP	1	assembly	2622	fp32	104.3	ok	
+proteinmpnn	full	20ZP	1	single	437	fp32	13.9	ok	
+proteinmpnn	full	9J0M	1	assembly	2250	fp32	77.2	ok	
+proteinmpnn	full	9J0M	1	single	125	fp32	8.9	ok	
+proteinmpnn	full	20ZO	1	assembly	2622	fp32	105.0	ok	
+proteinmpnn	full	20ZO	1	single	437	fp32	14.0	ok	
+proteinmpnn	full	4KOD	1	assembly	2631	fp32	106.2	ok	
+proteinmpnn	full	4KOD	1	single	438	fp32	14.0	ok	
+proteinmpnn	full	5DYI	1	assembly	2631	fp32	106.8	ok	
+proteinmpnn	full	5DYI	1	single	440	fp32	10.7	ok	
+proteinmpnn	full	7PUX	1	assembly	2664	fp32	108.9	ok	
+proteinmpnn	full	7PUX	1	single	444	fp32	14.4	ok	
+proteinmpnn	full	5DYG	1	assembly	2676	fp32	108.8	ok	
+proteinmpnn	full	5DYG	1	single	446	fp32	10.6	ok	
+proteinmpnn	full	3HU3	1	assembly	2697	fp32	111.2	ok	
+proteinmpnn	full	3HU3	1	single	453	fp32	11.9	ok	
+proteinmpnn	full	3HU1	1	assembly	2706	fp32	111.9	ok	
+proteinmpnn	full	3HU1	1	single	451	fp32	12.7	ok	
+proteinmpnn	full	4KO8	1	assembly	2700	fp32	111.6	ok	
+proteinmpnn	full	4KO8	1	single	456	fp32	12.9	ok	
+proteinmpnn	full	3HU2	1	assembly	2712	fp32	112.6	ok	
+proteinmpnn	full	3HU2	1	single	452	fp32	10.7	ok	
+proteinmpnn	full	4KLN	1	assembly	2706	fp32	111.0	ok	
+proteinmpnn	full	4KLN	1	single	451	fp32	13.2	ok	
+proteinmpnn	full	9U4A	1	assembly	2642	fp32	122.8	ok	
+proteinmpnn	full	9U4A	1	single	666	fp32	15.9	ok	
+proteinmpnn	full	9U4B	1	assembly	2692	fp32	127.5	ok	
+proteinmpnn	full	9U4B	1	single	670	fp32	14.6	ok	
+proteinmpnn	full	7MDO	1	assembly	3186	fp32	176.4	ok	
+proteinmpnn	full	7MDO	1	single	531	fp32	12.4	ok	
+proteinmpnn	full	7R7U	1	assembly	3240	fp32	178.9	ok	
+proteinmpnn	full	7R7U	1	single	538	fp32	12.4	ok	
+proteinmpnn	full	9Y03	1	assembly	3264	fp32	177.4	ok	
+proteinmpnn	full	9Y03	1	single	544	fp32	14.3	ok	
+proteinmpnn	full	9Y06	1	assembly	3264	fp32	176.8	ok	
+proteinmpnn	full	9Y06	1	single	544	fp32	12.6	ok	
+proteinmpnn	full	9Y08	1	assembly	3264	fp32	177.8	ok	
+proteinmpnn	full	9Y08	1	single	544	fp32	11.9	ok	
+proteinmpnn	full	9Y0B	1	assembly	3264	fp32	178.1	ok	
+proteinmpnn	full	9Y0B	1	single	544	fp32	15.0	ok	
+proteinmpnn	full	9Y04	1	assembly	3294	fp32	182.2	ok	
+proteinmpnn	full	9Y04	1	single	549	fp32	13.1	ok	
+proteinmpnn	full	9Y07	1	assembly	3294	fp32	182.3	ok	
+proteinmpnn	full	9Y07	1	single	549	fp32	12.0	ok	
+proteinmpnn	full	9Y09	1	assembly	3294	fp32	182.4	ok	
+proteinmpnn	full	9Y09	1	single	549	fp32	13.7	ok	
+proteinmpnn	full	9Y0C	1	assembly	3294	fp32	182.1	ok	
+proteinmpnn	full	9Y0C	1	single	549	fp32	14.1	ok	
+proteinmpnn	full	8UVO	1	assembly	3294	fp32	179.4	ok	
+proteinmpnn	full	8UVO	1	single	549	fp32	15.4	ok	
+proteinmpnn	full	8UVP	1	assembly	3330	fp32	183.7	ok	
+proteinmpnn	full	8UVP	1	single	555	fp32	13.4	ok	
+proteinmpnn	full	8VLS	1	assembly	3372	fp32	210.9	ok	
+proteinmpnn	full	8VLS	1	single	281	fp32	10.4	ok	
+proteinmpnn	full	9J0L	1	assembly	3250	fp32	169.4	ok	
+proteinmpnn	full	9J0L	1	single	125	fp32	9.4	ok	
+proteinmpnn	backbone	4R0P	1	assembly	60	fp32	12.3	fail	npz missing after run
+proteinmpnn	backbone	4R0P	1	single	6	fp32	9.2	fail	npz missing after run
+proteinmpnn	backbone	2K1K	1	assembly	76	fp32	10.8	fail	npz missing after run
+proteinmpnn	backbone	2K1K	1	single	38	fp32	10.4	fail	npz missing after run
+proteinmpnn	backbone	2K1L	1	assembly	76	fp32	9.8	fail	npz missing after run
+proteinmpnn	backbone	2K1L	1	single	38	fp32	10.1	fail	npz missing after run
+proteinmpnn	backbone	5TGL	1	assembly	530	fp32	9.7	fail	npz missing after run
+proteinmpnn	backbone	5TGL	1	single	265	fp32	9.9	fail	npz missing after run
+proteinmpnn	backbone	2K9Y	1	assembly	82	fp32	9.9	fail	npz missing after run
+proteinmpnn	backbone	2K9Y	1	single	41	fp32	9.8	fail	npz missing after run
+proteinmpnn	backbone	2OO9	1	assembly	90	fp32	10.1	fail	npz missing after run
+proteinmpnn	backbone	2OO9	1	single	46	fp32	10.3	fail	npz missing after run
+proteinmpnn	backbone	3DDT	1	assembly	95	fp32	10.3	fail	npz missing after run
+proteinmpnn	backbone	3DDT	1	single	48	fp32	9.5	fail	npz missing after run
+proteinmpnn	backbone	8K6Q	1	assembly	103	fp32	11.3	fail	npz missing after run
+proteinmpnn	backbone	8K6Q	1	single	57	fp32	10.2	fail	npz missing after run
+proteinmpnn	backbone	5ZI6	1	assembly	110	fp32	10.0	fail	npz missing after run
+proteinmpnn	backbone	5ZI6	1	single	55	fp32	9.4	fail	npz missing after run
+proteinmpnn	backbone	6DS6	1	assembly	106	fp32	11.9	fail	npz missing after run
+proteinmpnn	backbone	6DS6	1	single	53	fp32	9.6	fail	npz missing after run
+proteinmpnn	backbone	7C0J	1	assembly	121	fp32	13.2	fail	npz missing after run
+proteinmpnn	backbone	7C0J	1	single	59	fp32	11.7	fail	npz missing after run
+proteinmpnn	backbone	5XZC	2	assembly	928	fp32	10.7	fail	npz missing after run
+proteinmpnn	backbone	5XZC	2	single	232	fp32	9.0	fail	npz missing after run
+proteinmpnn	backbone	3SOX	3	assembly	130	fp32	10.7	fail	npz missing after run
+proteinmpnn	backbone	3SOX	3	single	65	fp32	9.8	fail	npz missing after run
+proteinmpnn	backbone	7AI1	1	assembly	123	fp32	10.5	fail	npz missing after run
+proteinmpnn	backbone	7AI1	1	single	62	fp32	9.9	fail	npz missing after run
+proteinmpnn	backbone	7AI0	1	assembly	124	fp32	10.3	fail	npz missing after run
+proteinmpnn	backbone	7AI0	1	single	62	fp32	9.7	fail	npz missing after run
+proteinmpnn	backbone	2HDP	1	assembly	126	fp32	9.9	fail	npz missing after run
+proteinmpnn	backbone	2HDP	1	single	63	fp32	10.7	fail	npz missing after run
+proteinmpnn	backbone	2GXB	1	assembly	125	fp32	10.6	fail	npz missing after run
+proteinmpnn	backbone	2GXB	1	single	62	fp32	9.8	fail	npz missing after run
+proteinmpnn	backbone	8S1C	1	assembly	122	fp32	11.7	fail	npz missing after run
+proteinmpnn	backbone	8S1C	1	single	61	fp32	10.9	fail	npz missing after run
+proteinmpnn	backbone	2IIM	1	assembly	124	fp32	10.4	fail	npz missing after run
+proteinmpnn	backbone	2IIM	1	single	62	fp32	9.7	fail	npz missing after run
+proteinmpnn	backbone	7MNK	1	assembly	120	fp32	11.0	fail	npz missing after run
+proteinmpnn	backbone	7MNK	1	single	30	fp32	10.1	fail	npz missing after run
+proteinmpnn	backbone	3F22	1	assembly	127	fp32	10.4	fail	npz missing after run
+proteinmpnn	backbone	3F22	1	single	65	fp32	9.5	fail	npz missing after run
+proteinmpnn	backbone	3F23	1	assembly	127	fp32	10.4	fail	npz missing after run
+proteinmpnn	backbone	3F23	1	single	65	fp32	9.9	fail	npz missing after run
+proteinmpnn	backbone	1QBJ	1	assembly	128	fp32	10.2	fail	npz missing after run
+proteinmpnn	backbone	1QBJ	1	single	65	fp32	10.7	fail	npz missing after run
+proteinmpnn	backbone	7C0I	1	assembly	128	fp32	13.3	fail	npz missing after run
+proteinmpnn	backbone	7C0I	1	single	61	fp32	14.2	fail	npz missing after run
+proteinmpnn	backbone	3F21	1	assembly	130	fp32	11.4	fail	npz missing after run
+proteinmpnn	backbone	3F21	1	single	67	fp32	9.7	fail	npz missing after run
+proteinmpnn	backbone	6AQB	1	assembly	140	fp32	10.7	fail	npz missing after run
+proteinmpnn	backbone	6AQB	1	single	70	fp32	10.7	fail	npz missing after run
+proteinmpnn	backbone	6CQ7	2	assembly	146	fp32	11.2	fail	npz missing after run
+proteinmpnn	backbone	6CQ7	2	single	73	fp32	9.7	fail	npz missing after run
+proteinmpnn	backbone	6C4S	1	assembly	148	fp32	10.7	fail	npz missing after run
+proteinmpnn	backbone	6C4S	1	single	74	fp32	10.5	fail	npz missing after run
+proteinmpnn	backbone	5K26	1	assembly	152	fp32	10.4	fail	npz missing after run
+proteinmpnn	backbone	5K26	1	single	77	fp32	9.8	fail	npz missing after run
+proteinmpnn	backbone	5VZV	1	assembly	154	fp32	10.8	fail	npz missing after run
+proteinmpnn	backbone	5VZV	1	single	77	fp32	11.2	fail	npz missing after run
+proteinmpnn	backbone	8H7A	1	assembly	154	fp32	11.2	fail	npz missing after run
+proteinmpnn	backbone	8H7A	1	single	77	fp32	9.7	fail	npz missing after run
+proteinmpnn	backbone	7ZJ1	1	assembly	166	fp32	13.0	fail	npz missing after run
+proteinmpnn	backbone	7ZJ1	1	single	82	fp32	10.3	fail	npz missing after run
+proteinmpnn	backbone	7ZLQ	1	assembly	164	fp32	11.1	fail	npz missing after run
+proteinmpnn	backbone	7ZLQ	1	single	82	fp32	9.9	fail	npz missing after run
+proteinmpnn	backbone	3NY5	1	assembly	164	fp32	12.5	fail	npz missing after run
+proteinmpnn	backbone	3NY5	1	single	80	fp32	10.8	fail	npz missing after run
+proteinmpnn	backbone	3LRQ	1	assembly	166	fp32	11.4	fail	npz missing after run
+proteinmpnn	backbone	3LRQ	1	single	82	fp32	10.6	fail	npz missing after run
+proteinmpnn	backbone	3LBK	2	assembly	170	fp32	11.4	fail	npz missing after run
+proteinmpnn	backbone	3LBK	2	single	85	fp32	9.8	fail	npz missing after run
+proteinmpnn	backbone	5IT3	1	assembly	170	fp32	13.9	fail	npz missing after run
+proteinmpnn	backbone	5IT3	1	single	85	fp32	10.1	fail	npz missing after run
+proteinmpnn	backbone	3VBG	1	assembly	169	fp32	11.0	fail	npz missing after run
+proteinmpnn	backbone	3VBG	1	single	84	fp32	9.8	fail	npz missing after run
+proteinmpnn	backbone	5JDJ	1	assembly	181	fp32	11.5	fail	npz missing after run
+proteinmpnn	backbone	5JDJ	1	single	91	fp32	11.6	fail	npz missing after run
+proteinmpnn	backbone	2Y43	1	assembly	178	fp32	10.7	fail	npz missing after run
+proteinmpnn	backbone	2Y43	1	single	89	fp32	11.3	fail	npz missing after run
+solublempnn	full	4R0P	1	assembly	60	fp32	7.6	ok	
+solublempnn	full	4R0P	1	single	6	fp32	8.8	ok	
+solublempnn	full	2K1K	1	assembly	76	fp32	7.7	ok	
+solublempnn	full	2K1K	1	single	38	fp32	7.4	ok	
+solublempnn	full	2K1L	1	assembly	76	fp32	7.3	ok	
+solublempnn	full	2K1L	1	single	38	fp32	7.1	ok	
+solublempnn	full	5TGL	1	assembly	530	fp32	7.0	ok	
+solublempnn	full	5TGL	1	single	265	fp32	7.1	ok	
+solublempnn	full	2K9Y	1	assembly	82	fp32	7.5	ok	
+solublempnn	full	2K9Y	1	single	41	fp32	7.1	ok	
+solublempnn	full	2OO9	1	assembly	90	fp32	7.5	ok	
+solublempnn	full	2OO9	1	single	46	fp32	7.3	ok	
+solublempnn	full	3DDT	1	assembly	95	fp32	8.4	ok	
+solublempnn	full	3DDT	1	single	48	fp32	7.3	ok	
+solublempnn	full	8K6Q	1	assembly	103	fp32	7.8	ok	
+solublempnn	full	8K6Q	1	single	57	fp32	7.2	ok	
+solublempnn	full	5ZI6	1	assembly	110	fp32	7.9	ok	
+solublempnn	full	5ZI6	1	single	55	fp32	7.3	ok	
+solublempnn	full	6DS6	1	assembly	106	fp32	7.8	ok	
+solublempnn	full	6DS6	1	single	53	fp32	7.8	ok	
+solublempnn	full	7C0J	1	assembly	121	fp32	11.0	ok	
+solublempnn	full	7C0J	1	single	59	fp32	7.9	ok	
+solublempnn	full	5XZC	2	assembly	928	fp32	6.7	ok	
+solublempnn	full	5XZC	2	single	232	fp32	6.6	ok	
+solublempnn	full	3SOX	3	assembly	130	fp32	8.4	ok	
+solublempnn	full	3SOX	3	single	65	fp32	8.0	ok	
+solublempnn	full	7AI1	1	assembly	123	fp32	7.8	ok	
+solublempnn	full	7AI1	1	single	62	fp32	7.9	ok	
+solublempnn	full	7AI0	1	assembly	124	fp32	8.9	ok	
+solublempnn	full	7AI0	1	single	62	fp32	7.6	ok	
+solublempnn	full	2HDP	1	assembly	126	fp32	7.7	ok	
+solublempnn	full	2HDP	1	single	63	fp32	7.9	ok	
+solublempnn	full	2GXB	1	assembly	125	fp32	8.7	ok	
+solublempnn	full	2GXB	1	single	62	fp32	7.6	ok	
+solublempnn	full	8S1C	1	assembly	122	fp32	8.3	ok	
+solublempnn	full	8S1C	1	single	61	fp32	7.2	ok	
+solublempnn	full	2IIM	1	assembly	124	fp32	7.7	ok	
+solublempnn	full	2IIM	1	single	62	fp32	7.3	ok	
+solublempnn	full	7MNK	1	assembly	120	fp32	9.2	ok	
+solublempnn	full	7MNK	1	single	30	fp32	7.4	ok	
+solublempnn	full	3F22	1	assembly	127	fp32	9.1	ok	
+solublempnn	full	3F22	1	single	65	fp32	7.5	ok	
+solublempnn	full	3F23	1	assembly	127	fp32	7.8	ok	
+solublempnn	full	3F23	1	single	65	fp32	7.7	ok	
+solublempnn	full	1QBJ	1	assembly	128	fp32	8.0	ok	
+solublempnn	full	1QBJ	1	single	65	fp32	7.4	ok	
+solublempnn	full	7C0I	1	assembly	128	fp32	11.0	ok	
+solublempnn	full	7C0I	1	single	61	fp32	8.1	ok	
+solublempnn	full	3F21	1	assembly	130	fp32	7.7	ok	
+solublempnn	full	3F21	1	single	67	fp32	8.3	ok	
+solublempnn	full	6AQB	1	assembly	140	fp32	9.0	ok	
+solublempnn	full	6AQB	1	single	70	fp32	7.4	ok	
+solublempnn	full	6CQ7	2	assembly	146	fp32	7.9	ok	
+solublempnn	full	6CQ7	2	single	73	fp32	7.5	ok	
+solublempnn	full	6C4S	1	assembly	148	fp32	7.9	ok	
+solublempnn	full	6C4S	1	single	74	fp32	7.5	ok	
+solublempnn	full	5K26	1	assembly	152	fp32	8.4	ok	
+solublempnn	full	5K26	1	single	77	fp32	8.3	ok	
+solublempnn	full	5VZV	1	assembly	154	fp32	8.4	ok	
+solublempnn	full	5VZV	1	single	77	fp32	7.6	ok	
+solublempnn	full	8H7A	1	assembly	154	fp32	9.5	ok	
+solublempnn	full	8H7A	1	single	77	fp32	8.4	ok	
+solublempnn	full	7ZJ1	1	assembly	166	fp32	8.3	ok	
+solublempnn	full	7ZJ1	1	single	82	fp32	8.3	ok	
+solublempnn	full	7ZLQ	1	assembly	164	fp32	8.7	ok	
+solublempnn	full	7ZLQ	1	single	82	fp32	7.6	ok	
+solublempnn	full	3NY5	1	assembly	164	fp32	8.0	ok	
+solublempnn	full	3NY5	1	single	80	fp32	7.5	ok	
+solublempnn	full	3LRQ	1	assembly	166	fp32	8.7	ok	
+solublempnn	full	3LRQ	1	single	82	fp32	8.0	ok	
+solublempnn	full	3LBK	2	assembly	170	fp32	8.1	ok	
+solublempnn	full	3LBK	2	single	85	fp32	8.1	ok	
+solublempnn	full	5IT3	1	assembly	170	fp32	9.3	ok	
+solublempnn	full	5IT3	1	single	85	fp32	7.6	ok	
+solublempnn	full	3VBG	1	assembly	169	fp32	9.2	ok	
+solublempnn	full	3VBG	1	single	84	fp32	7.5	ok	
+solublempnn	full	5JDJ	1	assembly	181	fp32	8.1	ok	
+solublempnn	full	5JDJ	1	single	91	fp32	7.6	ok	
+solublempnn	full	2Y43	1	assembly	178	fp32	8.9	ok	
+solublempnn	full	2Y43	1	single	89	fp32	7.8	ok	
+solublempnn	full	2VPH	1	assembly	190	fp32	10.6	ok	
+solublempnn	full	2VPH	1	single	98	fp32	7.9	ok	
+solublempnn	full	8AEU	1	assembly	174	fp32	9.0	ok	
+solublempnn	full	8AEU	1	single	87	fp32	7.3	ok	
+solublempnn	full	5HMK	3	assembly	177	fp32	8.5	ok	
+solublempnn	full	5HMK	3	single	86	fp32	7.8	ok	
+solublempnn	full	4GHO	1	assembly	192	fp32	8.4	ok	
+solublempnn	full	4GHO	1	single	96	fp32	8.7	ok	
+solublempnn	full	4HG7	2	assembly	182	fp32	8.0	ok	
+solublempnn	full	4HG7	2	single	91	fp32	7.6	ok	
+solublempnn	full	4J5G	3	assembly	192	fp32	8.3	ok	
+solublempnn	full	4J5G	3	single	96	fp32	7.8	ok	
+solublempnn	full	5J7G	1	assembly	189	fp32	9.3	ok	
+solublempnn	full	5J7G	1	single	94	fp32	7.5	ok	
+solublempnn	full	1GMP	1	assembly	192	fp32	8.1	ok	
+solublempnn	full	1GMP	1	single	96	fp32	7.5	ok	
+solublempnn	full	1GMR	1	assembly	192	fp32	8.5	ok	
+solublempnn	full	1GMR	1	single	96	fp32	7.5	ok	
+solublempnn	full	4J5K	3	assembly	192	fp32	10.1	ok	
+solublempnn	full	4J5K	3	single	96	fp32	7.7	ok	
+solublempnn	full	1RGE	1	assembly	192	fp32	8.0	ok	
+solublempnn	full	1RGE	1	single	96	fp32	7.5	ok	
+solublempnn	full	1RGF	1	assembly	192	fp32	9.0	ok	
+solublempnn	full	1RGF	1	single	96	fp32	7.8	ok	
+solublempnn	full	1RGG	1	assembly	192	fp32	8.5	ok	
+solublempnn	full	1RGG	1	single	96	fp32	7.5	ok	
+solublempnn	full	1RGH	1	assembly	192	fp32	8.2	ok	
+solublempnn	full	1RGH	1	single	96	fp32	7.7	ok	
+solublempnn	full	3B76	1	assembly	203	fp32	7.9	ok	
+solublempnn	full	3B76	1	single	101	fp32	7.8	ok	
+solublempnn	full	7BJ0	1	assembly	187	fp32	8.4	ok	
+solublempnn	full	7BJ0	1	single	93	fp32	7.4	ok	
+solublempnn	full	6I29	1	assembly	186	fp32	7.8	ok	
+solublempnn	full	6I29	1	single	93	fp32	7.4	ok	
+solublempnn	full	3US4	2	assembly	194	fp32	8.1	ok	
+solublempnn	full	3US4	2	single	97	fp32	7.6	ok	
+solublempnn	full	1I0X	5	assembly	207	fp32	8.3	ok	
+solublempnn	full	1I0X	5	single	104	fp32	7.6	ok	
+solublempnn	full	5BIR	3	assembly	208	fp32	9.3	ok	
+solublempnn	full	5BIR	3	single	104	fp32	7.6	ok	
+solublempnn	full	5HMH	3	assembly	194	fp32	8.1	ok	
+solublempnn	full	5HMH	3	single	95	fp32	7.9	ok	
+solublempnn	full	5TRF	6	assembly	196	fp32	8.1	ok	
+solublempnn	full	5TRF	6	single	98	fp32	7.6	ok	
+solublempnn	full	1T4E	1	assembly	192	fp32	7.9	ok	
+solublempnn	full	1T4E	1	single	96	fp32	8.4	ok	
+solublempnn	full	5HMI	3	assembly	196	fp32	8.2	ok	
+solublempnn	full	5HMI	3	single	96	fp32	7.3	ok	
+solublempnn	full	5J7F	1	assembly	200	fp32	8.4	ok	
+solublempnn	full	5J7F	1	single	101	fp32	7.3	ok	
+solublempnn	full	3OSE	2	assembly	200	fp32	8.2	ok	
+solublempnn	full	3OSE	2	single	100	fp32	7.6	ok	
+solublempnn	full	4U17	1	assembly	206	fp32	9.4	ok	
+solublempnn	full	4U17	1	single	102	fp32	7.7	ok	
+solublempnn	full	1BKF	1	assembly	214	fp32	8.4	ok	
+solublempnn	full	1BKF	1	single	107	fp32	7.5	ok	
+solublempnn	full	1BL4	1	assembly	214	fp32	8.5	ok	
+solublempnn	full	1BL4	1	single	107	fp32	8.4	ok	
+solublempnn	full	1EYM	1	assembly	214	fp32	8.6	ok	
+solublempnn	full	1EYM	1	single	107	fp32	7.7	ok	
+solublempnn	full	1A7X	1	assembly	214	fp32	9.8	ok	
+solublempnn	full	1A7X	1	single	107	fp32	8.2	ok	
+solublempnn	full	1D6O	3	assembly	214	fp32	9.0	ok	
+solublempnn	full	1D6O	3	single	107	fp32	8.0	ok	
+solublempnn	full	1D7H	3	assembly	214	fp32	8.1	ok	
+solublempnn	full	1D7H	3	single	107	fp32	7.3	ok	
+solublempnn	full	1D7I	3	assembly	214	fp32	8.7	ok	
+solublempnn	full	1D7I	3	single	107	fp32	8.6	ok	
+solublempnn	full	1D7J	3	assembly	214	fp32	9.3	ok	
+solublempnn	full	1D7J	3	single	107	fp32	7.8	ok	
+solublempnn	full	1FKD	1	assembly	214	fp32	9.1	ok	
+solublempnn	full	1FKD	1	single	107	fp32	7.9	ok	
+solublempnn	full	1FKF	1	assembly	214	fp32	8.5	ok	
+solublempnn	full	1FKF	1	single	107	fp32	7.6	ok	
+solublempnn	full	1FKI	1	assembly	214	fp32	9.0	ok	
+solublempnn	full	1FKI	1	single	107	fp32	7.7	ok	
+solublempnn	full	1FKJ	1	assembly	214	fp32	9.3	ok	
+solublempnn	full	1FKJ	1	single	107	fp32	8.4	ok	
+solublempnn	full	1QPF	1	assembly	214	fp32	8.4	ok	
+solublempnn	full	1QPF	1	single	107	fp32	7.4	ok	
+solublempnn	full	1QPL	1	assembly	214	fp32	8.6	ok	
+solublempnn	full	1QPL	1	single	107	fp32	7.4	ok	
+solublempnn	full	2FKE	1	assembly	214	fp32	9.4	ok	
+solublempnn	full	2FKE	1	single	107	fp32	8.3	ok	
+solublempnn	full	4HBM	9	assembly	210	fp32	9.1	ok	
+solublempnn	full	4HBM	9	single	106	fp32	7.6	ok	
+solublempnn	full	8X6P	1	assembly	216	fp32	8.6	ok	
+solublempnn	full	8X6P	1	single	108	fp32	7.8	ok	
+solublempnn	full	6TGK	1	assembly	210	fp32	8.6	ok	
+solublempnn	full	6TGK	1	single	105	fp32	7.7	ok	
+solublempnn	full	2F56	4	assembly	216	fp32	8.2	ok	
+solublempnn	full	2F56	4	single	108	fp32	7.6	ok	
+solublempnn	full	3KCH	1	assembly	216	fp32	8.5	ok	
+solublempnn	full	3KCH	1	single	108	fp32	7.6	ok	
+solublempnn	full	9WHC	1	assembly	230	fp32	8.5	ok	
+solublempnn	full	9WHC	1	single	115	fp32	7.4	ok	
+solublempnn	full	5ZU1	1	assembly	231	fp32	9.7	ok	
+solublempnn	full	5ZU1	1	single	63	fp32	7.9	ok	
+solublempnn	full	2G45	3	assembly	234	fp32	8.8	ok	
+solublempnn	full	2G45	3	single	117	fp32	7.7	ok	
+solublempnn	full	5ZUO	1	assembly	244	fp32	10.0	ok	
+solublempnn	full	5ZUO	1	single	51	fp32	7.0	ok	
+solublempnn	full	9OFX	1	assembly	231	fp32	8.4	ok	
+solublempnn	full	9OFX	1	single	59	fp32	7.2	ok	
+solublempnn	full	4M3L	1	assembly	228	fp32	9.8	ok	
+solublempnn	full	4M3L	1	single	60	fp32	7.2	ok	
+solublempnn	full	5JPP	1	assembly	236	fp32	8.2	ok	
+solublempnn	full	5JPP	1	single	118	fp32	8.4	ok	
+solublempnn	full	5JPU	1	assembly	236	fp32	9.3	ok	
+solublempnn	full	5JPU	1	single	118	fp32	8.9	ok	
+solublempnn	full	2ACJ	1	assembly	247	fp32	9.7	ok	
+solublempnn	full	2ACJ	1	single	53	fp32	7.3	ok	
+solublempnn	full	5ZUP	1	assembly	247	fp32	10.4	ok	
+solublempnn	full	5ZUP	1	single	53	fp32	7.0	ok	
+solublempnn	full	2YYN	1	assembly	227	fp32	8.6	ok	
+solublempnn	full	2YYN	1	single	113	fp32	7.5	ok	
+solublempnn	full	1SHF	1	assembly	236	fp32	9.3	ok	
+solublempnn	full	1SHF	1	single	59	fp32	7.1	ok	
+solublempnn	full	5VC8	1	assembly	252	fp32	9.1	ok	
+solublempnn	full	5VC8	1	single	126	fp32	7.7	ok	
+solublempnn	full	3IRR	1	assembly	251	fp32	8.7	ok	
+solublempnn	full	3IRR	1	single	63	fp32	7.1	ok	
+solublempnn	full	3IRQ	1	assembly	251	fp32	8.5	ok	
+solublempnn	full	3IRQ	1	single	64	fp32	7.3	ok	
+solublempnn	full	9KNA	1	assembly	253	fp32	8.5	ok	
+solublempnn	full	9KNA	1	single	129	fp32	9.0	ok	
+solublempnn	full	5H7R	1	assembly	248	fp32	10.2	ok	
+solublempnn	full	5H7R	1	single	124	fp32	8.7	ok	
+solublempnn	full	4B1A	1	assembly	258	fp32	9.5	ok	
+solublempnn	full	4B1A	1	single	129	fp32	8.4	ok	
+solublempnn	full	5OLM	1	assembly	257	fp32	8.6	ok	
+solublempnn	full	5OLM	1	single	125	fp32	7.8	ok	
+solublempnn	full	9XUA	1	assembly	256	fp32	8.8	ok	
+solublempnn	full	9XUA	1	single	128	fp32	7.6	ok	
+solublempnn	full	9KN9	1	assembly	256	fp32	9.6	ok	
+solublempnn	full	9KN9	1	single	130	fp32	9.2	ok	
+solublempnn	full	3P66	2	assembly	258	fp32	8.6	ok	
+solublempnn	full	3P66	2	single	129	fp32	7.7	ok	
+solublempnn	full	2HU1	2	assembly	258	fp32	8.6	ok	
+solublempnn	full	2HU1	2	single	129	fp32	8.1	ok	
+solublempnn	full	2HU3	2	assembly	258	fp32	8.3	ok	
+solublempnn	full	2HU3	2	single	129	fp32	7.6	ok	
+solublempnn	full	3TMU	2	assembly	258	fp32	9.1	ok	
+solublempnn	full	3TMU	2	single	129	fp32	7.6	ok	
+solublempnn	full	3TMV	2	assembly	258	fp32	8.5	ok	
+solublempnn	full	3TMV	2	single	129	fp32	7.7	ok	
+solublempnn	full	3TMW	2	assembly	258	fp32	8.5	ok	
+solublempnn	full	3TMW	2	single	129	fp32	7.7	ok	
+solublempnn	full	3TMX	2	assembly	258	fp32	9.1	ok	
+solublempnn	full	3TMX	2	single	129	fp32	8.5	ok	
+solublempnn	full	3WU7	2	assembly	258	fp32	10.0	ok	
+solublempnn	full	3WU7	2	single	129	fp32	8.4	ok	
+solublempnn	full	3WU8	2	assembly	258	fp32	9.3	ok	
+solublempnn	full	3WU8	2	single	129	fp32	7.5	ok	
+solublempnn	full	3WU9	2	assembly	258	fp32	8.7	ok	
+solublempnn	full	3WU9	2	single	129	fp32	8.9	ok	
+solublempnn	full	3WUA	2	assembly	258	fp32	8.8	ok	
+solublempnn	full	3WUA	2	single	129	fp32	8.4	ok	
+solublempnn	full	4LYB	2	assembly	258	fp32	9.9	ok	
+solublempnn	full	4LYB	2	single	129	fp32	7.6	ok	
+solublempnn	full	4LYC	2	assembly	258	fp32	9.4	ok	
+solublempnn	full	4LYC	2	single	129	fp32	7.5	ok	
+solublempnn	full	5KKI	2	assembly	258	fp32	8.6	ok	
+solublempnn	full	5KKI	2	single	129	fp32	8.1	ok	
+solublempnn	full	5YKY	1	assembly	258	fp32	8.6	ok	
+solublempnn	full	5YKY	1	single	129	fp32	7.7	ok	
+solublempnn	full	8PTE	1	assembly	258	fp32	8.8	ok	
+solublempnn	full	8PTE	1	single	129	fp32	7.7	ok	
+solublempnn	full	9EX0	1	assembly	258	fp32	9.1	ok	
+solublempnn	full	9EX0	1	single	129	fp32	7.6	ok	
+solublempnn	full	9EX1	1	assembly	258	fp32	10.1	ok	
+solublempnn	full	9EX1	1	single	129	fp32	9.2	ok	
+solublempnn	full	9EX2	1	assembly	258	fp32	8.7	ok	
+solublempnn	full	9EX2	1	single	129	fp32	7.7	ok	
+solublempnn	full	9I8L	1	assembly	258	fp32	11.4	ok	
+solublempnn	full	9I8L	1	single	129	fp32	9.1	ok	
+solublempnn	full	3LN2	1	assembly	260	fp32	8.6	ok	
+solublempnn	full	3LN2	1	single	130	fp32	8.0	ok	
+solublempnn	full	1CKG	1	assembly	260	fp32	8.8	ok	
+solublempnn	full	1CKG	1	single	130	fp32	8.0	ok	
+solublempnn	full	5LVK	1	assembly	260	fp32	10.7	ok	
+solublempnn	full	5LVK	1	single	130	fp32	7.8	ok	
+solublempnn	full	5SZG	1	assembly	262	fp32	10.0	ok	
+solublempnn	full	5SZG	1	single	133	fp32	8.0	ok	
+solublempnn	full	1RV1	1	assembly	255	fp32	8.5	ok	
+solublempnn	full	1RV1	1	single	85	fp32	7.6	ok	
+solublempnn	full	4QF4	1	assembly	264	fp32	11.5	ok	
+solublempnn	full	4QF4	1	single	132	fp32	8.9	ok	
+solublempnn	full	3HEJ	1	assembly	270	fp32	9.0	ok	
+solublempnn	full	3HEJ	1	single	135	fp32	8.4	ok	
+solublempnn	full	3OWF	1	assembly	270	fp32	8.6	ok	
+solublempnn	full	3OWF	1	single	135	fp32	8.8	ok	
+solublempnn	full	5CF1	1	assembly	278	fp32	8.8	ok	
+solublempnn	full	5CF1	1	single	139	fp32	7.8	ok	
+solublempnn	full	9C11	1	assembly	271	fp32	9.0	ok	
+solublempnn	full	9C11	1	single	132	fp32	7.6	ok	
+solublempnn	full	7XEE	1	assembly	284	fp32	9.5	ok	
+solublempnn	full	7XEE	1	single	140	fp32	8.9	ok	
+solublempnn	full	7VWM	1	assembly	289	fp32	8.9	ok	
+solublempnn	full	7VWM	1	single	145	fp32	7.8	ok	
+solublempnn	full	8AMR	1	assembly	310	fp32	10.2	ok	
+solublempnn	full	8AMR	1	single	155	fp32	8.1	ok	
+solublempnn	full	5GKW	3	assembly	290	fp32	8.6	ok	
+solublempnn	full	5GKW	3	single	145	fp32	8.2	ok	
+solublempnn	full	4XBY	1	assembly	289	fp32	8.9	ok	
+solublempnn	full	4XBY	1	single	144	fp32	8.1	ok	
+solublempnn	full	4XDV	1	assembly	289	fp32	9.1	ok	
+solublempnn	full	4XDV	1	single	144	fp32	7.8	ok	
+solublempnn	full	5YQT	1	assembly	289	fp32	8.9	ok	
+solublempnn	full	5YQT	1	single	144	fp32	8.0	ok	
+solublempnn	full	4XDW	1	assembly	290	fp32	9.4	ok	
+solublempnn	full	4XDW	1	single	145	fp32	7.7	ok	
+solublempnn	full	1NWW	1	assembly	291	fp32	10.3	ok	
+solublempnn	full	1NWW	1	single	145	fp32	7.5	ok	
+solublempnn	full	7VWD	1	assembly	291	fp32	9.9	ok	
+solublempnn	full	7VWD	1	single	145	fp32	8.3	ok	
+solublempnn	full	1NU3	1	assembly	292	fp32	9.1	ok	
+solublempnn	full	1NU3	1	single	145	fp32	8.7	ok	
+solublempnn	full	5CF2	1	assembly	292	fp32	9.0	ok	
+solublempnn	full	5CF2	1	single	145	fp32	7.8	ok	
+solublempnn	full	9INR	1	assembly	290	fp32	8.8	ok	
+solublempnn	full	9INR	1	single	145	fp32	7.8	ok	
+solublempnn	full	4XBT	1	assembly	293	fp32	8.8	ok	
+solublempnn	full	4XBT	1	single	149	fp32	8.1	ok	
+solublempnn	full	4XBX	1	assembly	294	fp32	9.0	ok	
+solublempnn	full	4XBX	1	single	149	fp32	8.6	ok	
+solublempnn	full	7VX2	1	assembly	295	fp32	8.8	ok	
+solublempnn	full	7VX2	1	single	144	fp32	7.8	ok	
+solublempnn	full	7YUJ	1	assembly	299	fp32	11.7	ok	
+solublempnn	full	7YUJ	1	single	149	fp32	7.8	ok	
+solublempnn	full	4R9K	1	assembly	299	fp32	9.8	ok	
+solublempnn	full	4R9K	1	single	144	fp32	8.2	ok	
+solublempnn	full	4R9L	1	assembly	300	fp32	8.7	ok	
+solublempnn	full	4R9L	1	single	147	fp32	7.9	ok	
+solublempnn	full	7XEF	1	assembly	302	fp32	11.3	ok	
+solublempnn	full	7XEF	1	single	148	fp32	8.8	ok	
+solublempnn	full	5CK6	1	assembly	300	fp32	11.8	ok	
+solublempnn	full	5CK6	1	single	154	fp32	7.8	ok	
+solublempnn	full	5YNG	1	assembly	300	fp32	9.3	ok	
+solublempnn	full	5YNG	1	single	154	fp32	7.9	ok	
+solublempnn	full	5CLK	1	assembly	301	fp32	11.9	ok	
+solublempnn	full	5CLK	1	single	154	fp32	7.7	ok	
+solublempnn	full	4TSE	3	assembly	313	fp32	11.0	ok	
+solublempnn	full	4TSE	3	single	157	fp32	7.9	ok	
+solublempnn	full	1B4F	1	assembly	300	fp32	9.4	ok	
+solublempnn	full	1B4F	1	single	74	fp32	7.8	ok	
+solublempnn	full	6PFL	1	assembly	308	fp32	9.1	ok	
+solublempnn	full	6PFL	1	single	76	fp32	7.3	ok	
+solublempnn	full	1PIN	1	assembly	306	fp32	9.5	ok	
+solublempnn	full	1PIN	1	single	153	fp32	8.2	ok	
+solublempnn	full	8R7O	1	assembly	299	fp32	8.9	ok	
+solublempnn	full	8R7O	1	single	75	fp32	7.5	ok	
+solublempnn	full	7VSE	1	assembly	310	fp32	10.4	ok	
+solublempnn	full	7VSE	1	single	155	fp32	8.0	ok	
+solublempnn	full	8RD0	1	assembly	299	fp32	11.6	ok	
+solublempnn	full	8RD0	1	single	74	fp32	7.2	ok	
+solublempnn	full	8VZ4	1	assembly	311	fp32	11.2	ok	
+solublempnn	full	8VZ4	1	single	156	fp32	8.8	ok	
+solublempnn	full	8RD1	1	assembly	300	fp32	9.3	ok	
+solublempnn	full	8RD1	1	single	75	fp32	7.1	ok	
+solublempnn	full	8RD7	1	assembly	300	fp32	8.9	ok	
+solublempnn	full	8RD7	1	single	75	fp32	7.5	ok	
+solublempnn	full	1DHJ	1	assembly	318	fp32	9.2	ok	
+solublempnn	full	1DHJ	1	single	159	fp32	7.8	ok	
+solublempnn	full	1DYJ	1	assembly	318	fp32	9.6	ok	
+solublempnn	full	1DYJ	1	single	159	fp32	7.9	ok	
+solublempnn	full	1DHI	1	assembly	318	fp32	9.1	ok	
+solublempnn	full	1DHI	1	single	159	fp32	8.1	ok	
+solublempnn	full	1DYI	1	assembly	318	fp32	9.4	ok	
+solublempnn	full	1DYI	1	single	159	fp32	8.6	ok	
+solublempnn	full	2DRC	1	assembly	318	fp32	10.5	ok	
+solublempnn	full	2DRC	1	single	159	fp32	7.8	ok	
+solublempnn	full	1DDR	1	assembly	318	fp32	9.6	ok	
+solublempnn	full	1DDR	1	single	159	fp32	8.2	ok	
+solublempnn	full	1DDS	1	assembly	318	fp32	10.0	ok	
+solublempnn	full	1DDS	1	single	159	fp32	7.7	ok	
+solublempnn	full	1DRB	1	assembly	318	fp32	9.2	ok	
+solublempnn	full	1DRB	1	single	159	fp32	8.0	ok	
+solublempnn	full	1DYH	1	assembly	318	fp32	13.0	ok	
+solublempnn	full	1DYH	1	single	159	fp32	8.0	ok	
+solublempnn	full	1JOL	1	assembly	318	fp32	9.4	ok	
+solublempnn	full	1JOL	1	single	159	fp32	8.0	ok	
+solublempnn	full	3DRC	1	assembly	318	fp32	9.2	ok	
+solublempnn	full	3DRC	1	single	159	fp32	8.6	ok	
+solublempnn	full	4DFR	1	assembly	318	fp32	9.4	ok	
+solublempnn	full	4DFR	1	single	159	fp32	9.0	ok	
+solublempnn	full	1DRA	1	assembly	318	fp32	9.1	ok	
+solublempnn	full	1DRA	1	single	159	fp32	8.1	ok	
+solublempnn	full	1TDR	1	assembly	318	fp32	9.4	ok	
+solublempnn	full	1TDR	1	single	159	fp32	8.9	ok	
+solublempnn	full	7NAE	1	assembly	318	fp32	11.4	ok	
+solublempnn	full	7NAE	1	single	159	fp32	8.1	ok	
+solublempnn	full	3OCH	3	assembly	318	fp32	9.5	ok	
+solublempnn	full	3OCH	3	single	159	fp32	8.3	ok	
+solublempnn	full	1RB2	1	assembly	318	fp32	10.4	ok	
+solublempnn	full	1RB2	1	single	159	fp32	7.7	ok	
+solublempnn	full	1RB3	1	assembly	318	fp32	11.9	ok	
+solublempnn	full	1RB3	1	single	159	fp32	9.1	ok	
+solublempnn	full	1RD7	1	assembly	318	fp32	10.0	ok	
+solublempnn	full	1RD7	1	single	159	fp32	8.1	ok	
+solublempnn	full	1RE7	1	assembly	318	fp32	11.1	ok	
+solublempnn	full	1RE7	1	single	159	fp32	7.9	ok	
+solublempnn	full	3SB6	1	assembly	328	fp32	9.5	ok	
+solublempnn	full	3SB6	1	single	164	fp32	8.4	ok	
+solublempnn	full	9T3M	1	assembly	305	fp32	11.5	ok	
+solublempnn	full	9T3M	1	single	150	fp32	7.7	ok	
+solublempnn	full	3HWL	1	assembly	322	fp32	8.9	ok	
+solublempnn	full	3HWL	1	single	161	fp32	9.1	ok	
+solublempnn	full	3C8X	1	assembly	320	fp32	9.5	ok	
+solublempnn	full	3C8X	1	single	160	fp32	8.1	ok	
+solublempnn	full	7REB	1	assembly	322	fp32	9.3	ok	
+solublempnn	full	7REB	1	single	161	fp32	9.2	ok	
+solublempnn	full	9T1V	1	assembly	308	fp32	8.9	ok	
+solublempnn	full	9T1V	1	single	158	fp32	9.2	ok	
+solublempnn	full	7MQP	1	assembly	322	fp32	8.9	ok	
+solublempnn	full	7MQP	1	single	161	fp32	8.3	ok	
+solublempnn	full	9R11	1	assembly	330	fp32	10.1	ok	
+solublempnn	full	9R11	1	single	165	fp32	8.2	ok	
+solublempnn	full	3SB9	1	assembly	326	fp32	9.1	ok	
+solublempnn	full	3SB9	1	single	163	fp32	9.9	ok	
+solublempnn	full	7I93	1	assembly	310	fp32	9.8	ok	
+solublempnn	full	7I93	1	single	156	fp32	7.9	ok	
+solublempnn	full	139L	2	assembly	324	fp32	8.8	ok	
+solublempnn	full	139L	2	single	162	fp32	7.9	ok	
+solublempnn	full	4S0W	1	assembly	324	fp32	9.4	ok	
+solublempnn	full	4S0W	1	single	162	fp32	7.9	ok	
+solublempnn	full	1LWG	2	assembly	324	fp32	9.6	ok	
+solublempnn	full	1LWG	2	single	162	fp32	8.2	ok	
+solublempnn	full	1YVS	1	assembly	324	fp32	10.0	ok	
+solublempnn	full	1YVS	1	single	108	fp32	7.6	ok	
+solublempnn	full	3FAD	2	assembly	328	fp32	9.1	ok	
+solublempnn	full	3FAD	2	single	164	fp32	8.0	ok	
+solublempnn	full	3SB8	1	assembly	329	fp32	9.6	ok	
+solublempnn	full	3SB8	1	single	165	fp32	8.6	ok	
+solublempnn	full	7I94	1	assembly	315	fp32	9.7	ok	
+solublempnn	full	7I94	1	single	162	fp32	8.0	ok	
+solublempnn	full	9RN5	1	assembly	315	fp32	9.2	ok	
+solublempnn	full	9RN5	1	single	162	fp32	8.5	ok	
+solublempnn	full	2HUM	1	assembly	328	fp32	9.4	ok	
+solublempnn	full	2HUM	1	single	164	fp32	8.9	ok	
+solublempnn	full	2HUK	1	assembly	328	fp32	8.9	ok	
+solublempnn	full	2HUK	1	single	164	fp32	8.9	ok	
+solublempnn	full	2HUL	1	assembly	328	fp32	10.7	ok	
+solublempnn	full	2HUL	1	single	164	fp32	7.9	ok	
+solublempnn	full	2Z0P	5	assembly	319	fp32	10.4	ok	
+solublempnn	full	2Z0P	5	single	158	fp32	8.0	ok	
+solublempnn	full	7I97	1	assembly	320	fp32	9.4	ok	
+solublempnn	full	7I97	1	single	163	fp32	8.4	ok	
+solublempnn	full	7I9D	1	assembly	321	fp32	12.0	ok	
+solublempnn	full	7I9D	1	single	159	fp32	7.9	ok	
+solublempnn	full	1BTK	1	assembly	329	fp32	8.8	ok	
+solublempnn	full	1BTK	1	single	160	fp32	8.3	ok	
+solublempnn	full	9RMO	1	assembly	322	fp32	11.1	ok	
+solublempnn	full	9RMO	1	single	164	fp32	9.1	ok	
+solublempnn	full	7I9B	1	assembly	322	fp32	9.3	ok	
+solublempnn	full	7I9B	1	single	164	fp32	8.5	ok	
+solublempnn	full	7I9H	1	assembly	322	fp32	10.9	ok	
+solublempnn	full	7I9H	1	single	164	fp32	8.3	ok	
+solublempnn	full	8R5B	1	assembly	338	fp32	9.3	ok	
+solublempnn	full	8R5B	1	single	169	fp32	9.1	ok	
+solublempnn	full	9T0T	1	assembly	323	fp32	11.2	ok	
+solublempnn	full	9T0T	1	single	167	fp32	8.1	ok	
+solublempnn	full	7I90	1	assembly	324	fp32	9.5	ok	
+solublempnn	full	7I90	1	single	167	fp32	8.3	ok	
+solublempnn	full	7I92	1	assembly	324	fp32	8.7	ok	
+solublempnn	full	7I92	1	single	167	fp32	9.1	ok	
+solublempnn	full	7I96	1	assembly	324	fp32	9.4	ok	
+solublempnn	full	7I96	1	single	167	fp32	8.4	ok	
+solublempnn	full	7I9F	1	assembly	324	fp32	9.1	ok	
+solublempnn	full	7I9F	1	single	167	fp32	9.6	ok	
+solublempnn	full	8R5D	1	assembly	344	fp32	9.9	ok	
+solublempnn	full	8R5D	1	single	172	fp32	8.6	ok	
+solublempnn	full	7I9C	1	assembly	325	fp32	9.7	ok	
+solublempnn	full	7I9C	1	single	167	fp32	8.6	ok	
+solublempnn	full	7I9E	1	assembly	325	fp32	10.9	ok	
+solublempnn	full	7I9E	1	single	167	fp32	7.9	ok	
+solublempnn	full	1B55	1	assembly	325	fp32	9.5	ok	
+solublempnn	full	1B55	1	single	163	fp32	8.5	ok	
+solublempnn	full	7I91	1	assembly	326	fp32	10.1	ok	
+solublempnn	full	7I91	1	single	167	fp32	7.9	ok	
+solublempnn	full	7I9I	1	assembly	326	fp32	10.7	ok	
+solublempnn	full	7I9I	1	single	167	fp32	8.9	ok	
+solublempnn	full	1BWN	1	assembly	327	fp32	9.0	ok	
+solublempnn	full	1BWN	1	single	166	fp32	9.2	ok	
+solublempnn	full	7I98	1	assembly	327	fp32	9.3	ok	
+solublempnn	full	7I98	1	single	167	fp32	8.4	ok	
+solublempnn	full	7I99	1	assembly	328	fp32	10.2	ok	
+solublempnn	full	7I99	1	single	167	fp32	9.0	ok	
+solublempnn	full	9T21	1	assembly	327	fp32	10.9	ok	
+solublempnn	full	9T21	1	single	159	fp32	7.7	ok	
+solublempnn	full	1KWA	3	assembly	348	fp32	11.0	ok	
+solublempnn	full	1KWA	3	single	88	fp32	7.4	ok	
+solublempnn	full	4EKR	3	assembly	349	fp32	11.0	ok	
+solublempnn	full	4EKR	3	single	175	fp32	7.9	ok	
+solublempnn	full	4EKP	3	assembly	349	fp32	9.3	ok	
+solublempnn	full	4EKP	3	single	175	fp32	8.4	ok	
+solublempnn	full	4EKS	3	assembly	349	fp32	9.0	ok	
+solublempnn	full	4EKS	3	single	175	fp32	8.8	ok	
+solublempnn	full	7I95	1	assembly	334	fp32	10.2	ok	
+solublempnn	full	7I95	1	single	167	fp32	8.0	ok	
+solublempnn	full	7I9A	1	assembly	334	fp32	9.3	ok	
+solublempnn	full	7I9A	1	single	167	fp32	8.8	ok	
+solublempnn	full	7I9G	1	assembly	334	fp32	11.5	ok	
+solublempnn	full	7I9G	1	single	167	fp32	8.2	ok	
+solublempnn	full	9RL9	1	assembly	334	fp32	9.5	ok	
+solublempnn	full	9RL9	1	single	167	fp32	8.2	ok	
+solublempnn	full	9T23	1	assembly	334	fp32	11.3	ok	
+solublempnn	full	9T23	1	single	167	fp32	8.3	ok	
+solublempnn	full	1BU1	1	assembly	339	fp32	10.8	ok	
+solublempnn	full	1BU1	1	single	57	fp32	7.5	ok	
+solublempnn	full	3HPN	7	assembly	348	fp32	11.0	ok	
+solublempnn	full	3HPN	7	single	174	fp32	9.4	ok	
+solublempnn	full	5GLJ	1	assembly	379	fp32	28.5	ok	
+solublempnn	full	5GLJ	1	single	96	fp32	8.0	ok	
+solublempnn	full	3DAL	1	assembly	345	fp32	9.6	ok	
+solublempnn	full	3DAL	1	single	179	fp32	8.9	ok	
+solublempnn	full	7Y3A	1	assembly	359	fp32	12.0	ok	
+solublempnn	full	7Y3A	1	single	181	fp32	8.2	ok	
+solublempnn	full	2HDA	2	assembly	354	fp32	9.7	ok	
+solublempnn	full	2HDA	2	single	59	fp32	7.5	ok	
+solublempnn	full	1WPN	1	assembly	374	fp32	10.9	ok	
+solublempnn	full	1WPN	1	single	187	fp32	8.2	ok	
+solublempnn	full	4PW5	1	assembly	377	fp32	9.8	ok	
+solublempnn	full	4PW5	1	single	189	fp32	7.8	ok	
+solublempnn	full	4PW6	1	assembly	376	fp32	10.5	ok	
+solublempnn	full	4PW6	1	single	188	fp32	8.9	ok	
+solublempnn	full	6V3W	1	assembly	366	fp32	9.7	ok	
+solublempnn	full	6V3W	1	single	183	fp32	7.7	ok	
+solublempnn	full	2PQF	7	assembly	368	fp32	12.3	ok	
+solublempnn	full	2PQF	7	single	185	fp32	8.1	ok	
+solublempnn	full	9TJY	1	assembly	402	fp32	11.0	ok	
+solublempnn	full	9TJY	1	single	201	fp32	8.5	ok	
+solublempnn	full	5VYK	1	assembly	405	fp32	18.4	ok	
+solublempnn	full	5VYK	1	single	202	fp32	10.1	ok	
+solublempnn	full	4PW7	1	assembly	386	fp32	11.7	ok	
+solublempnn	full	4PW7	1	single	197	fp32	8.2	ok	
+solublempnn	full	3KB5	2	assembly	386	fp32	10.8	ok	
+solublempnn	full	3KB5	2	single	193	fp32	10.2	ok	
+solublempnn	full	6HCI	1	assembly	389	fp32	10.6	ok	
+solublempnn	full	6HCI	1	single	97	fp32	7.4	ok	
+solublempnn	full	1BVI	1	assembly	416	fp32	12.3	ok	
+solublempnn	full	1BVI	1	single	104	fp32	7.7	ok	
+solublempnn	full	8PD4	1	assembly	398	fp32	10.7	ok	
+solublempnn	full	8PD4	1	single	199	fp32	8.5	ok	
+solublempnn	full	1YLA	1	assembly	402	fp32	10.0	ok	
+solublempnn	full	1YLA	1	single	201	fp32	7.9	ok	
+solublempnn	full	2ING	2	assembly	416	fp32	10.3	ok	
+solublempnn	full	2ING	2	single	208	fp32	8.6	ok	
+solublempnn	full	8V0D	1	assembly	424	fp32	18.0	ok	
+solublempnn	full	8V0D	1	single	213	fp32	10.2	ok	
+solublempnn	full	7VRB	1	assembly	435	fp32	11.1	ok	
+solublempnn	full	7VRB	1	single	112	fp32	7.8	ok	
+solublempnn	full	9UKZ	1	assembly	693	fp32	16.0	ok	
+solublempnn	full	9UKZ	1	single	233	fp32	8.6	ok	
+solublempnn	full	6KQP	1	assembly	440	fp32	10.2	ok	
+solublempnn	full	6KQP	1	single	220	fp32	8.9	ok	
+solublempnn	full	6UUO	1	assembly	506	fp32	13.6	ok	
+solublempnn	full	6UUO	1	single	254	fp32	10.7	ok	
+solublempnn	full	3V8W	3	assembly	485	fp32	12.9	ok	
+solublempnn	full	3V8W	3	single	243	fp32	8.7	ok	
+solublempnn	full	4PPC	3	assembly	464	fp32	11.1	ok	
+solublempnn	full	4PPC	3	single	233	fp32	9.8	ok	
+solublempnn	full	8U7E	1	assembly	506	fp32	14.1	ok	
+solublempnn	full	8U7E	1	single	253	fp32	8.5	ok	
+solublempnn	full	3V8T	3	assembly	482	fp32	11.3	ok	
+solublempnn	full	3V8T	3	single	238	fp32	8.7	ok	
+solublempnn	full	3SB5	1	assembly	489	fp32	11.5	ok	
+solublempnn	full	3SB5	1	single	163	fp32	8.4	ok	
+solublempnn	full	5XYZ	1	assembly	464	fp32	11.1	ok	
+solublempnn	full	5XYZ	1	single	230	fp32	10.0	ok	
+solublempnn	full	3V5L	5	assembly	486	fp32	14.0	ok	
+solublempnn	full	3V5L	5	single	240	fp32	8.5	ok	
+solublempnn	full	1V7Y	3	assembly	497	fp32	12.4	ok	
+solublempnn	full	1V7Y	3	single	248	fp32	8.7	ok	
+solublempnn	full	8JF3	1	assembly	480	fp32	11.8	ok	
+solublempnn	full	8JF3	1	single	242	fp32	8.8	ok	
+solublempnn	full	8U5M	1	assembly	513	fp32	11.5	ok	
+solublempnn	full	8U5M	1	single	257	fp32	9.6	ok	
+solublempnn	full	4MF0	1	assembly	477	fp32	13.3	ok	
+solublempnn	full	4MF0	1	single	240	fp32	9.0	ok	
+solublempnn	full	4PPA	3	assembly	478	fp32	11.3	ok	
+solublempnn	full	4PPA	3	single	239	fp32	9.3	ok	
+solublempnn	full	4PPB	3	assembly	478	fp32	13.3	ok	
+solublempnn	full	4PPB	3	single	239	fp32	8.8	ok	
+solublempnn	full	3SB7	1	assembly	486	fp32	11.2	ok	
+solublempnn	full	3SB7	1	single	162	fp32	8.6	ok	
+solublempnn	full	5JRQ	1	assembly	504	fp32	12.1	ok	
+solublempnn	full	5JRQ	1	single	258	fp32	9.3	ok	
+solublempnn	full	5ZXB	1	assembly	481	fp32	12.9	ok	
+solublempnn	full	5ZXB	1	single	240	fp32	7.9	ok	
+solublempnn	full	6OSO	1	assembly	516	fp32	11.9	ok	
+solublempnn	full	6OSO	1	single	258	fp32	8.9	ok	
+solublempnn	full	4XV3	1	assembly	482	fp32	12.8	ok	
+solublempnn	full	4XV3	1	single	244	fp32	8.8	ok	
+solublempnn	full	4PHI	2	assembly	508	fp32	11.7	ok	
+solublempnn	full	4PHI	2	single	127	fp32	7.2	ok	
+solublempnn	full	4MF1	1	assembly	489	fp32	11.5	ok	
+solublempnn	full	4MF1	1	single	243	fp32	9.0	ok	
+solublempnn	full	2OFV	1	assembly	488	fp32	10.5	ok	
+solublempnn	full	2OFV	1	single	244	fp32	9.7	ok	
+solublempnn	full	5JT2	1	assembly	508	fp32	12.1	ok	
+solublempnn	full	5JT2	1	single	257	fp32	8.4	ok	
+solublempnn	full	5JRS	1	assembly	498	fp32	11.2	ok	
+solublempnn	full	5JRS	1	single	258	fp32	8.9	ok	
+solublempnn	full	4XV1	1	assembly	488	fp32	11.0	ok	
+solublempnn	full	4XV1	1	single	239	fp32	9.9	ok	
+solublempnn	full	4L7S	3	assembly	500	fp32	11.7	ok	
+solublempnn	full	4L7S	3	single	250	fp32	8.5	ok	
+solublempnn	full	4LP6	3	assembly	514	fp32	12.0	ok	
+solublempnn	full	4LP6	3	single	257	fp32	9.0	ok	
+solublempnn	full	4PP9	3	assembly	493	fp32	13.2	ok	
+solublempnn	full	4PP9	3	single	246	fp32	10.2	ok	
+solublempnn	full	5W5G	1	assembly	517	fp32	13.0	ok	
+solublempnn	full	5W5G	1	single	262	fp32	9.7	ok	
+solublempnn	full	5C9C	3	assembly	505	fp32	13.1	ok	
+solublempnn	full	5C9C	3	single	254	fp32	8.7	ok	
+solublempnn	full	4XV2	1	assembly	496	fp32	11.9	ok	
+solublempnn	full	4XV2	1	single	247	fp32	8.8	ok	
+solublempnn	full	6NSQ	1	assembly	527	fp32	11.7	ok	
+solublempnn	full	6NSQ	1	single	253	fp32	8.4	ok	
+solublempnn	full	5FD2	1	assembly	498	fp32	11.5	ok	
+solublempnn	full	5FD2	1	single	264	fp32	9.0	ok	
+solublempnn	full	5W5J	1	assembly	508	fp32	12.6	ok	
+solublempnn	full	5W5J	1	single	251	fp32	9.0	ok	
+solublempnn	full	8YP1	1	assembly	505	fp32	10.7	ok	
+solublempnn	full	8YP1	1	single	250	fp32	9.4	ok	
+solublempnn	full	5ITA	3	assembly	502	fp32	13.2	ok	
+solublempnn	full	5ITA	3	single	250	fp32	8.8	ok	
+solublempnn	full	4RZW	1	assembly	503	fp32	12.8	ok	
+solublempnn	full	4RZW	1	single	251	fp32	9.1	ok	
+solublempnn	full	4IBR	2	assembly	526	fp32	12.7	ok	
+solublempnn	full	4IBR	2	single	263	fp32	8.8	ok	
+solublempnn	full	4FK3	1	assembly	508	fp32	12.3	ok	
+solublempnn	full	4FK3	1	single	251	fp32	10.2	ok	
+solublempnn	full	8S3X	1	assembly	541	fp32	12.1	ok	
+solublempnn	full	8S3X	1	single	268	fp32	9.3	ok	
+solublempnn	full	6XLO	1	assembly	508	fp32	11.6	ok	
+solublempnn	full	6XLO	1	single	258	fp32	9.2	ok	
+solublempnn	full	3Q96	1	assembly	515	fp32	11.9	ok	
+solublempnn	full	3Q96	1	single	253	fp32	8.7	ok	
+solublempnn	full	1Y7H	1	assembly	516	fp32	10.9	ok	
+solublempnn	full	1Y7H	1	single	257	fp32	10.9	ok	
+solublempnn	full	4KSQ	1	assembly	513	fp32	13.2	ok	
+solublempnn	full	4KSQ	1	single	258	fp32	10.6	ok	
+solublempnn	full	3L14	1	assembly	514	fp32	11.8	ok	
+solublempnn	full	3L14	1	single	257	fp32	9.5	ok	
+solublempnn	full	4KSP	1	assembly	513	fp32	13.4	ok	
+solublempnn	full	4KSP	1	single	257	fp32	9.5	ok	
+solublempnn	full	6VQM	1	assembly	534	fp32	11.4	ok	
+solublempnn	full	6VQM	1	single	267	fp32	9.2	ok	
+solublempnn	full	4MNF	1	assembly	514	fp32	14.5	ok	
+solublempnn	full	4MNF	1	single	257	fp32	9.4	ok	
+solublempnn	full	1Y7I	1	assembly	520	fp32	14.4	ok	
+solublempnn	full	1Y7I	1	single	258	fp32	9.1	ok	
+solublempnn	full	1SND	1	assembly	516	fp32	11.3	ok	
+solublempnn	full	1SND	1	single	129	fp32	7.9	ok	
+solublempnn	full	4FC0	1	assembly	517	fp32	13.9	ok	
+solublempnn	full	4FC0	1	single	254	fp32	9.2	ok	
+solublempnn	full	3QRJ	3	assembly	523	fp32	12.6	ok	
+solublempnn	full	3QRJ	3	single	258	fp32	8.8	ok	
+solublempnn	full	3II5	3	assembly	519	fp32	11.8	ok	
+solublempnn	full	3II5	3	single	262	fp32	10.7	ok	
+solublempnn	full	3LNX	1	assembly	564	fp32	11.7	ok	
+solublempnn	full	3LNX	1	single	94	fp32	7.7	ok	
+solublempnn	full	4IAP	3	assembly	512	fp32	22.1	ok	
+solublempnn	full	4IAP	3	single	256	fp32	11.4	ok	
+solublempnn	full	5VR6	1	assembly	530	fp32	13.2	ok	
+solublempnn	full	5VR6	1	single	264	fp32	9.7	ok	
+solublempnn	full	4DBN	1	assembly	520	fp32	12.9	ok	
+solublempnn	full	4DBN	1	single	257	fp32	9.5	ok	
+solublempnn	full	8F7P	1	assembly	520	fp32	13.0	ok	
+solublempnn	full	8F7P	1	single	255	fp32	8.8	ok	
+solublempnn	full	4XV9	1	assembly	522	fp32	13.2	ok	
+solublempnn	full	4XV9	1	single	261	fp32	9.1	ok	
+solublempnn	full	8YVV	1	assembly	509	fp32	11.7	ok	
+solublempnn	full	8YVV	1	single	262	fp32	8.3	ok	
+solublempnn	full	7SHV	1	assembly	523	fp32	11.9	ok	
+solublempnn	full	7SHV	1	single	261	fp32	10.0	ok	
+solublempnn	full	4EHG	1	assembly	522	fp32	13.5	ok	
+solublempnn	full	4EHG	1	single	262	fp32	8.7	ok	
+solublempnn	full	1K2P	1	assembly	516	fp32	11.4	ok	
+solublempnn	full	1K2P	1	single	258	fp32	9.4	ok	
+solublempnn	full	4PDO	1	assembly	522	fp32	13.0	ok	
+solublempnn	full	4PDO	1	single	261	fp32	8.8	ok	
+solublempnn	full	5JSM	1	assembly	528	fp32	11.7	ok	
+solublempnn	full	5JSM	1	single	265	fp32	8.9	ok	
+solublempnn	full	7P3V	1	assembly	530	fp32	11.8	ok	
+solublempnn	full	7P3V	1	single	258	fp32	8.3	ok	
+solublempnn	full	1UWH	1	assembly	528	fp32	14.5	ok	
+solublempnn	full	1UWH	1	single	264	fp32	8.9	ok	
+solublempnn	full	3P08	3	assembly	510	fp32	12.0	ok	
+solublempnn	full	3P08	3	single	252	fp32	8.6	ok	
+solublempnn	full	8F7O	1	assembly	526	fp32	11.9	ok	
+solublempnn	full	8F7O	1	single	263	fp32	8.3	ok	
+solublempnn	full	6NPE	1	assembly	520	fp32	11.7	ok	
+solublempnn	full	6NPE	1	single	264	fp32	8.9	ok	
+solublempnn	full	5HID	1	assembly	526	fp32	11.3	ok	
+solublempnn	full	5HID	1	single	257	fp32	10.0	ok	
+solublempnn	full	7W7X	1	assembly	529	fp32	12.1	ok	
+solublempnn	full	7W7X	1	single	266	fp32	8.6	ok	
+solublempnn	full	1UWJ	1	assembly	527	fp32	12.5	ok	
+solublempnn	full	1UWJ	1	single	264	fp32	9.1	ok	
+solublempnn	full	6P3D	1	assembly	528	fp32	11.0	ok	
+solublempnn	full	6P3D	1	single	264	fp32	9.1	ok	
+solublempnn	full	6NPU	1	assembly	521	fp32	12.2	ok	
+solublempnn	full	6NPU	1	single	264	fp32	10.1	ok	
+solublempnn	full	6P7G	1	assembly	529	fp32	12.2	ok	
+solublempnn	full	6P7G	1	single	256	fp32	9.8	ok	
+solublempnn	full	3OMV	1	assembly	528	fp32	14.4	ok	
+solublempnn	full	3OMV	1	single	264	fp32	8.7	ok	
+solublempnn	full	8C7Y	1	assembly	534	fp32	13.1	ok	
+solublempnn	full	8C7Y	1	single	275	fp32	9.7	ok	
+solublempnn	full	7W7Y	1	assembly	534	fp32	12.2	ok	
+solublempnn	full	7W7Y	1	single	268	fp32	8.9	ok	
+solublempnn	full	4E26	1	assembly	534	fp32	12.3	ok	
+solublempnn	full	4E26	1	single	270	fp32	9.4	ok	
+solublempnn	full	5AR8	1	assembly	529	fp32	12.1	ok	
+solublempnn	full	5AR8	1	single	255	fp32	9.1	ok	
+solublempnn	full	8C7X	1	assembly	536	fp32	14.1	ok	
+solublempnn	full	8C7X	1	single	274	fp32	9.5	ok	
+solublempnn	full	4ID7	1	assembly	536	fp32	11.8	ok	
+solublempnn	full	4ID7	1	single	268	fp32	8.6	ok	
+solublempnn	full	4C8B	1	assembly	560	fp32	13.0	ok	
+solublempnn	full	4C8B	1	single	279	fp32	10.3	ok	
+solublempnn	full	9FKR	1	assembly	521	fp32	12.5	ok	
+solublempnn	full	9FKR	1	single	264	fp32	8.8	ok	
+solublempnn	full	3EQP	1	assembly	538	fp32	11.8	ok	
+solublempnn	full	3EQP	1	single	270	fp32	8.6	ok	
+solublempnn	full	3GVU	2	assembly	542	fp32	14.7	ok	
+solublempnn	full	3GVU	2	single	271	fp32	9.4	ok	
+solublempnn	full	3QRI	3	assembly	537	fp32	12.1	ok	
+solublempnn	full	3QRI	3	single	275	fp32	10.5	ok	
+solublempnn	full	3EQR	1	assembly	541	fp32	12.3	ok	
+solublempnn	full	3EQR	1	single	270	fp32	9.0	ok	
+solublempnn	full	4EHE	1	assembly	542	fp32	13.4	ok	
+solublempnn	full	4EHE	1	single	266	fp32	8.8	ok	
+solublempnn	full	5W5O	1	assembly	550	fp32	11.8	ok	
+solublempnn	full	5W5O	1	single	275	fp32	11.3	ok	
+solublempnn	full	5ZJ6	1	assembly	541	fp32	11.9	ok	
+solublempnn	full	5ZJ6	1	single	271	fp32	9.4	ok	
+solublempnn	full	6XFP	1	assembly	544	fp32	12.7	ok	
+solublempnn	full	6XFP	1	single	272	fp32	10.0	ok	
+solublempnn	full	8X2O	1	assembly	565	fp32	14.0	ok	
+solublempnn	full	8X2O	1	single	278	fp32	10.1	ok	
+solublempnn	full	4MBJ	1	assembly	545	fp32	13.2	ok	
+solublempnn	full	4MBJ	1	single	269	fp32	9.1	ok	
+solublempnn	full	4EWH	1	assembly	547	fp32	11.5	ok	
+solublempnn	full	4EWH	1	single	273	fp32	10.2	ok	
+solublempnn	full	4TPT	1	assembly	556	fp32	13.7	ok	
+solublempnn	full	4TPT	1	single	279	fp32	8.5	ok	
+solublempnn	full	1JL2	1	assembly	562	fp32	13.6	ok	
+solublempnn	full	1JL2	1	single	150	fp32	9.6	ok	
+solublempnn	full	6SZE	1	assembly	550	fp32	12.4	ok	
+solublempnn	full	6SZE	1	single	274	fp32	9.7	ok	
+solublempnn	full	5J7B	1	assembly	558	fp32	12.6	ok	
+solublempnn	full	5J7B	1	single	277	fp32	9.1	ok	
+solublempnn	full	5AR3	1	assembly	555	fp32	12.9	ok	
+solublempnn	full	5AR3	1	single	279	fp32	8.2	ok	
+solublempnn	full	5NG0	1	assembly	556	fp32	13.9	ok	
+solublempnn	full	5NG0	1	single	274	fp32	9.0	ok	
+solublempnn	full	5AR4	1	assembly	553	fp32	12.0	ok	
+solublempnn	full	5AR4	1	single	274	fp32	9.4	ok	
+solublempnn	full	6SZJ	1	assembly	562	fp32	13.1	ok	
+solublempnn	full	6SZJ	1	single	279	fp32	9.6	ok	
+solublempnn	full	8OIY	1	assembly	606	fp32	12.7	ok	
+solublempnn	full	8OIY	1	single	101	fp32	7.5	ok	
+solublempnn	full	9F3V	1	assembly	549	fp32	13.3	ok	
+solublempnn	full	9F3V	1	single	271	fp32	8.8	ok	
+solublempnn	full	5NG2	1	assembly	552	fp32	14.0	ok	
+solublempnn	full	5NG2	1	single	274	fp32	8.3	ok	
+solublempnn	full	5AR7	1	assembly	557	fp32	12.4	ok	
+solublempnn	full	5AR7	1	single	278	fp32	10.9	ok	
+solublempnn	full	5J79	1	assembly	560	fp32	13.4	ok	
+solublempnn	full	5J79	1	single	283	fp32	10.1	ok	
+solublempnn	full	6RNA	1	assembly	561	fp32	12.0	ok	
+solublempnn	full	6RNA	1	single	277	fp32	10.2	ok	
+solublempnn	full	4Z31	1	assembly	588	fp32	12.9	ok	
+solublempnn	full	4Z31	1	single	293	fp32	8.4	ok	
+solublempnn	full	6HMX	1	assembly	562	fp32	13.1	ok	
+solublempnn	full	6HMX	1	single	280	fp32	9.6	ok	
+solublempnn	full	5AR2	1	assembly	562	fp32	14.4	ok	
+solublempnn	full	5AR2	1	single	277	fp32	8.8	ok	
+solublempnn	full	6FU5	1	assembly	568	fp32	15.5	ok	
+solublempnn	full	6FU5	1	single	282	fp32	8.6	ok	
+solublempnn	full	5AR5	1	assembly	563	fp32	13.8	ok	
+solublempnn	full	5AR5	1	single	284	fp32	9.1	ok	
+solublempnn	full	5EK7	1	assembly	572	fp32	14.9	ok	
+solublempnn	full	5EK7	1	single	286	fp32	9.5	ok	
+solublempnn	full	6DQE	2	assembly	588	fp32	16.0	ok	
+solublempnn	full	6DQE	2	single	294	fp32	10.7	ok	
+solublempnn	full	6DQ5	2	assembly	596	fp32	16.2	ok	
+solublempnn	full	6DQ5	2	single	298	fp32	9.6	ok	
+solublempnn	full	6RN8	1	assembly	565	fp32	15.4	ok	
+solublempnn	full	6RN8	1	single	281	fp32	8.9	ok	
+solublempnn	full	6S1F	1	assembly	577	fp32	12.0	ok	
+solublempnn	full	6S1F	1	single	291	fp32	8.8	ok	
+solublempnn	full	6DQ6	2	assembly	596	fp32	16.9	ok	
+solublempnn	full	6DQ6	2	single	298	fp32	8.9	ok	
+solublempnn	full	1K23	1	assembly	614	fp32	13.7	ok	
+solublempnn	full	1K23	1	single	307	fp32	9.1	ok	
+solublempnn	full	1WPM	1	assembly	615	fp32	12.6	ok	
+solublempnn	full	1WPM	1	single	307	fp32	9.5	ok	
+solublempnn	full	2HAW	1	assembly	615	fp32	12.4	ok	
+solublempnn	full	2HAW	1	single	307	fp32	11.3	ok	
+solublempnn	full	2IW4	1	assembly	617	fp32	12.9	ok	
+solublempnn	full	2IW4	1	single	308	fp32	10.5	ok	
+solublempnn	full	6DQD	2	assembly	612	fp32	18.1	ok	
+solublempnn	full	6DQD	2	single	306	fp32	10.3	ok	
+solublempnn	full	4EXM	1	assembly	622	fp32	14.7	ok	
+solublempnn	full	4EXM	1	single	291	fp32	9.3	ok	
+solublempnn	full	7Y4S	1	assembly	686	fp32	13.4	ok	
+solublempnn	full	7Y4S	1	single	343	fp32	9.2	ok	
+solublempnn	full	6DQ4	2	assembly	624	fp32	17.3	ok	
+solublempnn	full	6DQ4	2	single	312	fp32	10.6	ok	
+solublempnn	full	1C4T	1	assembly	667	fp32	15.9	ok	
+solublempnn	full	1C4T	1	single	226	fp32	7.9	ok	
+solublempnn	full	8UOL	1	assembly	614	fp32	15.0	ok	
+solublempnn	full	8UOL	1	single	308	fp32	9.1	ok	
+solublempnn	full	2QNJ	1	assembly	640	fp32	14.2	ok	
+solublempnn	full	2QNJ	1	single	318	fp32	11.0	ok	
+solublempnn	full	2HAK	9	assembly	636	fp32	13.8	ok	
+solublempnn	full	2HAK	9	single	318	fp32	11.5	ok	
+solublempnn	full	3SBB	1	assembly	652	fp32	14.2	ok	
+solublempnn	full	3SBB	1	single	163	fp32	8.9	ok	
+solublempnn	full	3FE3	1	assembly	634	fp32	14.0	ok	
+solublempnn	full	3FE3	1	single	317	fp32	10.5	ok	
+solublempnn	full	1WAL	1	assembly	690	fp32	15.1	ok	
+solublempnn	full	1WAL	1	single	345	fp32	10.8	ok	
+solublempnn	full	8UOK	1	assembly	638	fp32	13.5	ok	
+solublempnn	full	8UOK	1	single	319	fp32	12.4	ok	
+solublempnn	full	4EPI	1	assembly	658	fp32	14.3	ok	
+solublempnn	full	4EPI	1	single	329	fp32	10.8	ok	
+solublempnn	full	5ZKQ	1	assembly	678	fp32	19.7	ok	
+solublempnn	full	5ZKQ	1	single	279	fp32	9.0	ok	
+solublempnn	full	8UOH	1	assembly	655	fp32	13.4	ok	
+solublempnn	full	8UOH	1	single	327	fp32	9.5	ok	
+solublempnn	full	9T1T	1	assembly	640	fp32	14.1	ok	
+solublempnn	full	9T1T	1	single	161	fp32	8.1	ok	
+solublempnn	full	4XI6	2	assembly	726	fp32	16.2	ok	
+solublempnn	full	4XI6	2	single	363	fp32	9.4	ok	
+solublempnn	full	9B84	1	assembly	739	fp32	16.7	ok	
+solublempnn	full	9B84	1	single	384	fp32	13.7	ok	
+solublempnn	full	9B83	1	assembly	735	fp32	15.0	ok	
+solublempnn	full	9B83	1	single	385	fp32	9.8	ok	
+solublempnn	full	7XB5	1	assembly	716	fp32	15.0	ok	
+solublempnn	full	7XB5	1	single	358	fp32	9.8	ok	
+solublempnn	full	4DO0	1	assembly	726	fp32	16.3	ok	
+solublempnn	full	4DO0	1	single	363	fp32	10.7	ok	
+solublempnn	full	9Q1F	1	assembly	734	fp32	16.7	ok	
+solublempnn	full	9Q1F	1	single	372	fp32	9.1	ok	
+solublempnn	full	4TN3	1	assembly	721	fp32	15.2	ok	
+solublempnn	full	4TN3	1	single	359	fp32	9.7	ok	
+solublempnn	full	2WWU	1	assembly	726	fp32	15.2	ok	
+solublempnn	full	2WWU	1	single	363	fp32	11.3	ok	
+solublempnn	full	7KFN	1	assembly	739	fp32	16.7	ok	
+solublempnn	full	7KFN	1	single	384	fp32	11.8	ok	
+solublempnn	full	2Q7W	1	assembly	756	fp32	17.3	ok	
+solublempnn	full	2Q7W	1	single	378	fp32	9.9	ok	
+solublempnn	full	2QB3	1	assembly	764	fp32	15.5	ok	
+solublempnn	full	2QB3	1	single	382	fp32	10.5	ok	
+solublempnn	full	2QA3	1	assembly	768	fp32	16.1	ok	
+solublempnn	full	2QA3	1	single	384	fp32	9.9	ok	
+solublempnn	full	2QB2	1	assembly	766	fp32	16.2	ok	
+solublempnn	full	2QB2	1	single	383	fp32	10.2	ok	
+solublempnn	full	3ZQS	1	assembly	744	fp32	16.3	ok	
+solublempnn	full	3ZQS	1	single	186	fp32	8.9	ok	
+solublempnn	full	8E9C	1	assembly	777	fp32	17.4	ok	
+solublempnn	full	8E9C	1	single	378	fp32	10.1	ok	
+solublempnn	full	1X2A	1	assembly	792	fp32	17.5	ok	
+solublempnn	full	1X2A	1	single	396	fp32	10.0	ok	
+solublempnn	full	1X28	1	assembly	792	fp32	16.3	ok	
+solublempnn	full	1X28	1	single	396	fp32	11.6	ok	
+solublempnn	full	1X29	1	assembly	792	fp32	17.6	ok	
+solublempnn	full	1X29	1	single	396	fp32	10.1	ok	
+solublempnn	full	8E9L	1	assembly	796	fp32	15.9	ok	
+solublempnn	full	8E9L	1	single	398	fp32	10.3	ok	
+solublempnn	full	3QN6	1	assembly	788	fp32	15.7	ok	
+solublempnn	full	3QN6	1	single	394	fp32	9.8	ok	
+solublempnn	full	8E9T	1	assembly	794	fp32	16.4	ok	
+solublempnn	full	8E9T	1	single	397	fp32	11.2	ok	
+solublempnn	full	8E9V	1	assembly	794	fp32	17.2	ok	
+solublempnn	full	8E9V	1	single	397	fp32	9.3	ok	
+solublempnn	full	8E9U	1	assembly	796	fp32	16.3	ok	
+solublempnn	full	8E9U	1	single	398	fp32	10.0	ok	
+solublempnn	full	2QBT	1	assembly	790	fp32	15.6	ok	
+solublempnn	full	2QBT	1	single	395	fp32	10.3	ok	
+solublempnn	full	8E9M	1	assembly	794	fp32	15.8	ok	
+solublempnn	full	8E9M	1	single	397	fp32	10.6	ok	
+solublempnn	full	2J8H	1	assembly	780	fp32	15.7	ok	
+solublempnn	full	2J8H	1	single	195	fp32	8.4	ok	
+solublempnn	full	8E9K	1	assembly	798	fp32	16.5	ok	
+solublempnn	full	8E9K	1	single	399	fp32	10.8	ok	
+solublempnn	full	8E9R	1	assembly	798	fp32	17.5	ok	
+solublempnn	full	8E9R	1	single	399	fp32	9.8	ok	
+solublempnn	full	8E9J	1	assembly	798	fp32	17.0	ok	
+solublempnn	full	8E9J	1	single	399	fp32	9.9	ok	
+solublempnn	full	8E9P	1	assembly	798	fp32	16.6	ok	
+solublempnn	full	8E9P	1	single	399	fp32	12.8	ok	
+solublempnn	full	1BQD	1	assembly	790	fp32	16.0	ok	
+solublempnn	full	1BQD	1	single	395	fp32	13.1	ok	
+solublempnn	full	3QPG	1	assembly	792	fp32	17.7	ok	
+solublempnn	full	3QPG	1	single	396	fp32	11.1	ok	
+solublempnn	full	5VWR	1	assembly	792	fp32	15.6	ok	
+solublempnn	full	5VWR	1	single	396	fp32	13.0	ok	
+solublempnn	full	1AAM	1	assembly	790	fp32	17.3	ok	
+solublempnn	full	1AAM	1	single	395	fp32	9.9	ok	
+solublempnn	full	4F5G	1	assembly	796	fp32	17.6	ok	
+solublempnn	full	4F5G	1	single	398	fp32	11.4	ok	
+solublempnn	full	1BQA	1	assembly	790	fp32	17.0	ok	
+solublempnn	full	1BQA	1	single	395	fp32	9.9	ok	
+solublempnn	full	1TOJ	1	assembly	790	fp32	16.9	ok	
+solublempnn	full	1TOJ	1	single	395	fp32	10.2	ok	
+solublempnn	full	1TOK	1	assembly	790	fp32	17.8	ok	
+solublempnn	full	1TOK	1	single	395	fp32	10.4	ok	
+solublempnn	full	8E9O	1	assembly	798	fp32	17.4	ok	
+solublempnn	full	8E9O	1	single	399	fp32	10.2	ok	
+solublempnn	full	1G7X	1	assembly	792	fp32	17.3	ok	
+solublempnn	full	1G7X	1	single	396	fp32	10.8	ok	
+solublempnn	full	4F5J	1	assembly	796	fp32	17.0	ok	
+solublempnn	full	4F5J	1	single	398	fp32	13.1	ok	
+solublempnn	full	4F5L	1	assembly	796	fp32	17.3	ok	
+solublempnn	full	4F5L	1	single	398	fp32	10.9	ok	
+solublempnn	full	8E9N	1	assembly	798	fp32	17.5	ok	
+solublempnn	full	8E9N	1	single	399	fp32	10.5	ok	
+solublempnn	full	1TOG	1	assembly	790	fp32	16.8	ok	
+solublempnn	full	1TOG	1	single	395	fp32	10.7	ok	
+solublempnn	full	8E9S	1	assembly	798	fp32	16.4	ok	
+solublempnn	full	8E9S	1	single	399	fp32	11.2	ok	
+solublempnn	full	1ARH	1	assembly	792	fp32	17.3	ok	
+solublempnn	full	1ARH	1	single	396	fp32	11.5	ok	
+solublempnn	full	4F5K	1	assembly	796	fp32	16.5	ok	
+solublempnn	full	4F5K	1	single	398	fp32	9.9	ok	
+solublempnn	full	1G4X	1	assembly	792	fp32	16.8	ok	
+solublempnn	full	1G4X	1	single	396	fp32	11.3	ok	
+solublempnn	full	1G7W	1	assembly	792	fp32	18.1	ok	
+solublempnn	full	1G7W	1	single	396	fp32	10.0	ok	
+solublempnn	full	2D66	1	assembly	792	fp32	15.8	ok	
+solublempnn	full	2D66	1	single	396	fp32	9.8	ok	
+solublempnn	full	2D7Z	1	assembly	792	fp32	16.0	ok	
+solublempnn	full	2D7Z	1	single	396	fp32	10.0	ok	
+solublempnn	full	5T4L	1	assembly	792	fp32	16.2	ok	
+solublempnn	full	5T4L	1	single	396	fp32	10.3	ok	
+solublempnn	full	5VWQ	1	assembly	792	fp32	17.5	ok	
+solublempnn	full	5VWQ	1	single	396	fp32	9.6	ok	
+solublempnn	full	4F5H	1	assembly	795	fp32	17.9	ok	
+solublempnn	full	4F5H	1	single	396	fp32	9.9	ok	
+solublempnn	full	1ARI	1	assembly	792	fp32	16.2	ok	
+solublempnn	full	1ARI	1	single	396	fp32	9.8	ok	
+solublempnn	full	1G4V	1	assembly	792	fp32	16.6	ok	
+solublempnn	full	1G4V	1	single	396	fp32	13.4	ok	
+solublempnn	full	1TOE	1	assembly	790	fp32	17.0	ok	
+solublempnn	full	1TOE	1	single	395	fp32	9.8	ok	
+solublempnn	full	1TOI	1	assembly	790	fp32	17.6	ok	
+solublempnn	full	1TOI	1	single	395	fp32	11.9	ok	
+solublempnn	full	2AAT	1	assembly	792	fp32	17.9	ok	
+solublempnn	full	2AAT	1	single	396	fp32	10.3	ok	
+solublempnn	full	4DBC	1	assembly	792	fp32	18.0	ok	
+solublempnn	full	4DBC	1	single	396	fp32	9.8	ok	
+solublempnn	full	4F5M	1	assembly	794	fp32	15.8	ok	
+solublempnn	full	4F5M	1	single	399	fp32	11.6	ok	
+solublempnn	full	1ASB	1	assembly	792	fp32	15.8	ok	
+solublempnn	full	1ASB	1	single	396	fp32	13.3	ok	
+solublempnn	full	1ASC	1	assembly	792	fp32	16.2	ok	
+solublempnn	full	1ASC	1	single	396	fp32	10.9	ok	
+solublempnn	full	1SPA	1	assembly	792	fp32	17.2	ok	
+solublempnn	full	1SPA	1	single	396	fp32	13.2	ok	
+solublempnn	full	2D61	1	assembly	792	fp32	17.0	ok	
+solublempnn	full	2D61	1	single	396	fp32	10.0	ok	
+solublempnn	full	2D63	1	assembly	792	fp32	16.7	ok	
+solublempnn	full	2D63	1	single	396	fp32	9.9	ok	
+solublempnn	full	2D64	1	assembly	792	fp32	16.4	ok	
+solublempnn	full	2D64	1	single	396	fp32	10.3	ok	
+solublempnn	full	2D65	1	assembly	792	fp32	16.5	ok	
+solublempnn	full	2D65	1	single	396	fp32	11.4	ok	
+solublempnn	full	2D7Y	1	assembly	792	fp32	16.5	ok	
+solublempnn	full	2D7Y	1	single	396	fp32	10.2	ok	
+solublempnn	full	4A00	1	assembly	792	fp32	16.2	ok	
+solublempnn	full	4A00	1	single	396	fp32	12.2	ok	
+solublempnn	full	1ASF	1	assembly	792	fp32	16.2	ok	
+solublempnn	full	1ASF	1	single	396	fp32	12.2	ok	
+solublempnn	full	1ASG	1	assembly	792	fp32	17.5	ok	
+solublempnn	full	1ASG	1	single	396	fp32	11.4	ok	
+solublempnn	full	3AAT	1	assembly	792	fp32	16.3	ok	
+solublempnn	full	3AAT	1	single	396	fp32	11.3	ok	
+solublempnn	full	3ZZJ	1	assembly	792	fp32	17.4	ok	
+solublempnn	full	3ZZJ	1	single	396	fp32	9.9	ok	
+solublempnn	full	3ZZK	1	assembly	792	fp32	17.3	ok	
+solublempnn	full	3ZZK	1	single	396	fp32	10.7	ok	
+solublempnn	full	1AAW	1	assembly	792	fp32	16.7	ok	
+solublempnn	full	1AAW	1	single	396	fp32	12.5	ok	
+solublempnn	full	1AMQ	1	assembly	792	fp32	17.4	ok	
+solublempnn	full	1AMQ	1	single	396	fp32	10.7	ok	
+solublempnn	full	1AMR	1	assembly	792	fp32	16.4	ok	
+solublempnn	full	1AMR	1	single	396	fp32	9.2	ok	
+solublempnn	full	1AMS	1	assembly	792	fp32	16.5	ok	
+solublempnn	full	1AMS	1	single	396	fp32	11.3	ok	
+solublempnn	full	1ARG	1	assembly	792	fp32	17.0	ok	
+solublempnn	full	1ARG	1	single	396	fp32	10.6	ok	
+solublempnn	full	1ARS	1	assembly	792	fp32	16.1	ok	
+solublempnn	full	1ARS	1	single	396	fp32	12.3	ok	
+solublempnn	full	1ART	1	assembly	792	fp32	15.7	ok	
+solublempnn	full	1ART	1	single	396	fp32	13.7	ok	
+solublempnn	full	1ASA	1	assembly	792	fp32	16.4	ok	
+solublempnn	full	1ASA	1	single	396	fp32	8.6	ok	
+solublempnn	full	1ASD	1	assembly	792	fp32	16.9	ok	
+solublempnn	full	1ASD	1	single	396	fp32	11.9	ok	
+solublempnn	full	1ASE	1	assembly	792	fp32	16.8	ok	
+solublempnn	full	1ASE	1	single	396	fp32	10.6	ok	
+solublempnn	full	1ASL	1	assembly	792	fp32	16.7	ok	
+solublempnn	full	1ASL	1	single	396	fp32	10.4	ok	
+solublempnn	full	1ASM	1	assembly	792	fp32	17.2	ok	
+solublempnn	full	1ASM	1	single	396	fp32	10.3	ok	
+solublempnn	full	1ASN	1	assembly	792	fp32	17.3	ok	
+solublempnn	full	1ASN	1	single	396	fp32	10.4	ok	
+solublempnn	full	1B4X	1	assembly	792	fp32	17.9	ok	
+solublempnn	full	1B4X	1	single	396	fp32	12.1	ok	
+solublempnn	full	1C9C	1	assembly	792	fp32	17.8	ok	
+solublempnn	full	1C9C	1	single	396	fp32	10.0	ok	
+solublempnn	full	1CQ6	1	assembly	792	fp32	16.9	ok	
+solublempnn	full	1CQ6	1	single	396	fp32	12.5	ok	
+solublempnn	full	1CQ7	1	assembly	792	fp32	18.2	ok	
+solublempnn	full	1CQ7	1	single	396	fp32	9.5	ok	
+solublempnn	full	1CQ8	1	assembly	792	fp32	17.3	ok	
+solublempnn	full	1CQ8	1	single	396	fp32	12.0	ok	
+solublempnn	full	1YOO	1	assembly	792	fp32	16.3	ok	
+solublempnn	full	1YOO	1	single	396	fp32	11.0	ok	
+solublempnn	full	5EAA	1	assembly	792	fp32	16.1	ok	
+solublempnn	full	5EAA	1	single	396	fp32	9.9	ok	
+solublempnn	full	7XT2	1	assembly	776	fp32	15.7	ok	
+solublempnn	full	7XT2	1	single	388	fp32	13.3	ok	
+solublempnn	full	1AIA	1	assembly	792	fp32	15.8	ok	
+solublempnn	full	1AIA	1	single	396	fp32	9.9	ok	
+solublempnn	full	1AIB	1	assembly	792	fp32	17.6	ok	
+solublempnn	full	1AIB	1	single	396	fp32	10.6	ok	
+solublempnn	full	1AIC	1	assembly	792	fp32	17.1	ok	
+solublempnn	full	1AIC	1	single	396	fp32	13.0	ok	
+solublempnn	full	1IX8	1	assembly	792	fp32	17.0	ok	
+solublempnn	full	1IX8	1	single	396	fp32	10.0	ok	
+solublempnn	full	1AHE	1	assembly	792	fp32	18.1	ok	
+solublempnn	full	1AHE	1	single	396	fp32	10.0	ok	
+solublempnn	full	1AHF	1	assembly	792	fp32	16.6	ok	
+solublempnn	full	1AHF	1	single	396	fp32	11.8	ok	
+solublempnn	full	1AHG	1	assembly	792	fp32	16.9	ok	
+solublempnn	full	1AHG	1	single	396	fp32	11.9	ok	
+solublempnn	full	1AHX	1	assembly	792	fp32	15.9	ok	
+solublempnn	full	1AHX	1	single	396	fp32	13.8	ok	
+solublempnn	full	1AHY	1	assembly	792	fp32	16.0	ok	
+solublempnn	full	1AHY	1	single	396	fp32	13.9	ok	
+solublempnn	full	1CZC	1	assembly	792	fp32	16.8	ok	
+solublempnn	full	1CZC	1	single	396	fp32	13.5	ok	
+solublempnn	full	1CZE	1	assembly	792	fp32	15.7	ok	
+solublempnn	full	1CZE	1	single	396	fp32	10.0	ok	
+solublempnn	full	1IX6	1	assembly	792	fp32	18.0	ok	
+solublempnn	full	1IX6	1	single	396	fp32	10.0	ok	
+solublempnn	full	1IX7	1	assembly	792	fp32	16.5	ok	
+solublempnn	full	1IX7	1	single	396	fp32	10.4	ok	
+solublempnn	full	1QIS	1	assembly	792	fp32	16.7	ok	
+solublempnn	full	1QIS	1	single	396	fp32	9.0	ok	
+solublempnn	full	2D5Y	1	assembly	792	fp32	16.5	ok	
+solublempnn	full	2D5Y	1	single	396	fp32	11.1	ok	
+solublempnn	full	8E9D	1	assembly	798	fp32	16.9	ok	
+solublempnn	full	8E9D	1	single	399	fp32	9.8	ok	
+solublempnn	full	1QIR	1	assembly	792	fp32	16.0	ok	
+solublempnn	full	1QIR	1	single	396	fp32	12.0	ok	
+solublempnn	full	4F5I	1	assembly	798	fp32	17.8	ok	
+solublempnn	full	4F5I	1	single	399	fp32	12.3	ok	
+solublempnn	full	1QIT	1	assembly	792	fp32	17.1	ok	
+solublempnn	full	1QIT	1	single	396	fp32	11.0	ok	
+solublempnn	full	4F5F	1	assembly	797	fp32	16.8	ok	
+solublempnn	full	4F5F	1	single	398	fp32	9.9	ok	
+solublempnn	full	5HP3	1	assembly	791	fp32	18.2	ok	
+solublempnn	full	5HP3	1	single	394	fp32	9.3	ok	
+solublempnn	full	8E9Q	1	assembly	798	fp32	16.9	ok	
+solublempnn	full	8E9Q	1	single	399	fp32	12.2	ok	
+solublempnn	full	5HP2	1	assembly	793	fp32	15.9	ok	
+solublempnn	full	5HP2	1	single	396	fp32	12.0	ok	
+solublempnn	full	5DSG	3	assembly	791	fp32	30.4	ok	
+solublempnn	full	5DSG	3	single	392	fp32	12.6	ok	
+solublempnn	full	5ED1	1	assembly	793	fp32	17.4	ok	
+solublempnn	full	5ED1	1	single	396	fp32	9.3	ok	
+solublempnn	full	2ONI	1	assembly	754	fp32	16.1	ok	
+solublempnn	full	2ONI	1	single	377	fp32	13.7	ok	
+solublempnn	full	4X5O	1	assembly	784	fp32	17.0	ok	
+solublempnn	full	4X5O	1	single	434	fp32	11.2	ok	
+solublempnn	full	5W6M	1	assembly	784	fp32	18.0	ok	
+solublempnn	full	5W6M	1	single	434	fp32	11.7	ok	
+solublempnn	full	9B89	1	assembly	817	fp32	16.1	ok	
+solublempnn	full	9B89	1	single	467	fp32	14.3	ok	
+solublempnn	full	6VFF	1	assembly	818	fp32	16.7	ok	
+solublempnn	full	6VFF	1	single	382	fp32	9.9	ok	
+solublempnn	full	4G85	1	assembly	853	fp32	18.1	ok	
+solublempnn	full	4G85	1	single	427	fp32	11.3	ok	
+solublempnn	full	9D5K	1	assembly	826	fp32	17.5	ok	
+solublempnn	full	9D5K	1	single	384	fp32	11.7	ok	
+solublempnn	full	8E0F	1	assembly	838	fp32	19.2	ok	
+solublempnn	full	8E0F	1	single	384	fp32	10.1	ok	
+solublempnn	full	8E4X	1	assembly	838	fp32	18.8	ok	
+solublempnn	full	8E4X	1	single	384	fp32	9.5	ok	
+solublempnn	full	9D5J	1	assembly	838	fp32	18.5	ok	
+solublempnn	full	9D5J	1	single	384	fp32	12.3	ok	
+solublempnn	full	9OP3	1	assembly	839	fp32	18.7	ok	
+solublempnn	full	9OP3	1	single	384	fp32	10.2	ok	
+solublempnn	full	5FVV	1	assembly	821	fp32	17.3	ok	
+solublempnn	full	5FVV	1	single	413	fp32	11.9	ok	
+solublempnn	full	5VUX	1	assembly	821	fp32	17.3	ok	
+solublempnn	full	5VUX	1	single	413	fp32	11.4	ok	
+solublempnn	full	5VUY	1	assembly	821	fp32	16.6	ok	
+solublempnn	full	5VUY	1	single	413	fp32	13.2	ok	
+solublempnn	full	5VUZ	1	assembly	821	fp32	16.4	ok	
+solublempnn	full	5VUZ	1	single	413	fp32	10.1	ok	
+solublempnn	full	5VV0	1	assembly	821	fp32	17.6	ok	
+solublempnn	full	5VV0	1	single	413	fp32	10.2	ok	
+solublempnn	full	5VV1	1	assembly	821	fp32	16.4	ok	
+solublempnn	full	5VV1	1	single	413	fp32	12.3	ok	
+solublempnn	full	5VV2	1	assembly	821	fp32	17.5	ok	
+solublempnn	full	5VV2	1	single	413	fp32	13.8	ok	
+solublempnn	full	5VV3	1	assembly	821	fp32	17.1	ok	
+solublempnn	full	5VV3	1	single	413	fp32	13.8	ok	
+solublempnn	full	5VV4	1	assembly	821	fp32	17.9	ok	
+solublempnn	full	5VV4	1	single	413	fp32	10.9	ok	
+solublempnn	full	6AUZ	1	assembly	821	fp32	17.4	ok	
+solublempnn	full	6AUZ	1	single	413	fp32	11.7	ok	
+solublempnn	full	6AV1	1	assembly	821	fp32	17.7	ok	
+solublempnn	full	6AV1	1	single	413	fp32	11.9	ok	
+solublempnn	full	6AV3	1	assembly	821	fp32	18.3	ok	
+solublempnn	full	6AV3	1	single	413	fp32	12.3	ok	
+solublempnn	full	6NG6	1	assembly	821	fp32	18.4	ok	
+solublempnn	full	6NG6	1	single	413	fp32	9.3	ok	
+solublempnn	full	6NG7	1	assembly	821	fp32	17.3	ok	
+solublempnn	full	6NG7	1	single	413	fp32	13.2	ok	
+solublempnn	full	6NG8	1	assembly	821	fp32	18.6	ok	
+solublempnn	full	6NG8	1	single	413	fp32	10.1	ok	
+solublempnn	full	6NGA	1	assembly	821	fp32	16.3	ok	
+solublempnn	full	6NGA	1	single	413	fp32	10.8	ok	
+solublempnn	full	6NGB	1	assembly	821	fp32	18.1	ok	
+solublempnn	full	6NGB	1	single	413	fp32	10.2	ok	
+solublempnn	full	6NGC	1	assembly	821	fp32	16.3	ok	
+solublempnn	full	6NGC	1	single	413	fp32	13.9	ok	
+solublempnn	full	6POA	1	assembly	821	fp32	17.3	ok	
+solublempnn	full	6POA	1	single	413	fp32	11.8	ok	
+solublempnn	full	4UCH	1	assembly	823	fp32	17.5	ok	
+solublempnn	full	4UCH	1	single	414	fp32	13.0	ok	
+solublempnn	full	4UH6	1	assembly	822	fp32	17.0	ok	
+solublempnn	full	4UH6	1	single	413	fp32	10.5	ok	
+solublempnn	full	5ADF	1	assembly	822	fp32	18.1	ok	
+solublempnn	full	5ADF	1	single	413	fp32	9.0	ok	
+solublempnn	full	5ADG	1	assembly	822	fp32	17.5	ok	
+solublempnn	full	5ADG	1	single	413	fp32	10.5	ok	
+solublempnn	full	5ADI	1	assembly	822	fp32	18.8	ok	
+solublempnn	full	5ADI	1	single	413	fp32	10.7	ok	
+solublempnn	full	5FVU	1	assembly	822	fp32	16.9	ok	
+solublempnn	full	5FVU	1	single	413	fp32	11.3	ok	
+solublempnn	full	6PNG	1	assembly	821	fp32	17.8	ok	
+solublempnn	full	6PNG	1	single	412	fp32	11.3	ok	
+solublempnn	full	6PNH	1	assembly	821	fp32	17.4	ok	
+solublempnn	full	6PNH	1	single	412	fp32	10.3	ok	
+solublempnn	full	5UO1	1	assembly	822	fp32	17.5	ok	
+solublempnn	full	5UO1	1	single	413	fp32	11.3	ok	
+solublempnn	full	5UO3	1	assembly	822	fp32	17.9	ok	
+solublempnn	full	5UO3	1	single	413	fp32	10.2	ok	
+solublempnn	full	5VUW	1	assembly	822	fp32	18.0	ok	
+solublempnn	full	5VUW	1	single	413	fp32	12.5	ok	
+solublempnn	full	6AV0	1	assembly	822	fp32	17.1	ok	
+solublempnn	full	6AV0	1	single	413	fp32	10.7	ok	
+solublempnn	full	6AV2	1	assembly	822	fp32	16.7	ok	
+solublempnn	full	6AV2	1	single	413	fp32	12.3	ok	
+solublempnn	full	6AV5	1	assembly	822	fp32	16.3	ok	
+solublempnn	full	6AV5	1	single	413	fp32	12.3	ok	
+solublempnn	full	6NGF	1	assembly	822	fp32	16.7	ok	
+solublempnn	full	6NGF	1	single	413	fp32	10.3	ok	
+solublempnn	full	6PNF	1	assembly	822	fp32	17.4	ok	
+solublempnn	full	6PNF	1	single	414	fp32	10.0	ok	
+solublempnn	full	5FVW	1	assembly	823	fp32	18.9	ok	
+solublempnn	full	5FVW	1	single	413	fp32	11.3	ok	
+solublempnn	full	5FVX	1	assembly	823	fp32	17.2	ok	
+solublempnn	full	5FVX	1	single	413	fp32	9.6	ok	
+solublempnn	full	5VUV	1	assembly	822	fp32	17.8	ok	
+solublempnn	full	5VUV	1	single	413	fp32	11.1	ok	
+solublempnn	full	8FGJ	1	assembly	822	fp32	17.4	ok	
+solublempnn	full	8FGJ	1	single	409	fp32	9.9	ok	
+solublempnn	full	5UO6	1	assembly	823	fp32	18.1	ok	
+solublempnn	full	5UO6	1	single	413	fp32	11.2	ok	
+solublempnn	full	5UO4	1	assembly	823	fp32	17.7	ok	
+solublempnn	full	5UO4	1	single	415	fp32	12.6	ok	
+solublempnn	full	6NG1	1	assembly	823	fp32	17.3	ok	
+solublempnn	full	6NG1	1	single	413	fp32	11.1	ok	
+solublempnn	full	6PNE	1	assembly	823	fp32	17.1	ok	
+solublempnn	full	6PNE	1	single	413	fp32	14.4	ok	
+solublempnn	full	6PO8	1	assembly	823	fp32	17.1	ok	
+solublempnn	full	6PO8	1	single	414	fp32	10.6	ok	
+solublempnn	full	9Q4N	1	assembly	823	fp32	17.7	ok	
+solublempnn	full	9Q4N	1	single	409	fp32	10.3	ok	
+solublempnn	full	6PNB	1	assembly	823	fp32	17.9	ok	
+solublempnn	full	6PNB	1	single	414	fp32	11.2	ok	
+solublempnn	full	6PND	1	assembly	823	fp32	17.4	ok	
+solublempnn	full	6PND	1	single	414	fp32	12.2	ok	
+solublempnn	full	3OE6	1	assembly	836	fp32	32.7	ok	
+solublempnn	full	3OE6	1	single	418	fp32	14.3	ok	
+solublempnn	full	6AUY	1	assembly	824	fp32	17.3	ok	
+solublempnn	full	6AUY	1	single	415	fp32	13.9	ok	
+solublempnn	full	6AV4	1	assembly	824	fp32	17.0	ok	
+solublempnn	full	6AV4	1	single	415	fp32	10.7	ok	
+solublempnn	full	6NGE	1	assembly	824	fp32	17.2	ok	
+solublempnn	full	6NGE	1	single	414	fp32	10.6	ok	
+solublempnn	full	6NG4	1	assembly	824	fp32	16.3	ok	
+solublempnn	full	6NG4	1	single	414	fp32	14.1	ok	
+solublempnn	full	6NG5	1	assembly	824	fp32	16.9	ok	
+solublempnn	full	6NG5	1	single	414	fp32	10.2	ok	
+solublempnn	full	4UH5	1	assembly	825	fp32	17.0	ok	
+solublempnn	full	4UH5	1	single	416	fp32	10.6	ok	
+solublempnn	full	5UO2	1	assembly	825	fp32	17.5	ok	
+solublempnn	full	5UO2	1	single	416	fp32	9.8	ok	
+solublempnn	full	5VV5	1	assembly	825	fp32	18.5	ok	
+solublempnn	full	5VV5	1	single	416	fp32	11.7	ok	
+solublempnn	full	5UO7	1	assembly	825	fp32	17.5	ok	
+solublempnn	full	5UO7	1	single	414	fp32	9.5	ok	
+solublempnn	full	7TS8	1	assembly	825	fp32	17.9	ok	
+solublempnn	full	7TS8	1	single	414	fp32	12.6	ok	
+solublempnn	full	5UO5	1	assembly	825	fp32	17.9	ok	
+solublempnn	full	5UO5	1	single	415	fp32	13.1	ok	
+solublempnn	full	6NG2	1	assembly	825	fp32	18.0	ok	
+solublempnn	full	6NG2	1	single	415	fp32	13.3	ok	
+solublempnn	full	6PNA	1	assembly	825	fp32	17.9	ok	
+solublempnn	full	6PNA	1	single	415	fp32	9.5	ok	
+solublempnn	full	8FGL	1	assembly	825	fp32	18.5	ok	
+solublempnn	full	8FGL	1	single	411	fp32	9.4	ok	
+solublempnn	full	6NGD	1	assembly	825	fp32	18.5	ok	
+solublempnn	full	6NGD	1	single	416	fp32	11.8	ok	
+solublempnn	full	3OE9	1	assembly	835	fp32	32.2	ok	
+solublempnn	full	3OE9	1	single	420	fp32	13.1	ok	
+solublempnn	full	6NGH	1	assembly	826	fp32	17.5	ok	
+solublempnn	full	6NGH	1	single	416	fp32	11.7	ok	
+solublempnn	full	4DAJ	5	assembly	859	fp32	33.1	ok	
+solublempnn	full	4DAJ	5	single	429	fp32	13.8	ok	
+solublempnn	full	6PO7	1	assembly	826	fp32	18.1	ok	
+solublempnn	full	6PO7	1	single	416	fp32	10.4	ok	
+solublempnn	full	8FGH	1	assembly	827	fp32	16.9	ok	
+solublempnn	full	8FGH	1	single	413	fp32	10.0	ok	
+solublempnn	full	8UFP	1	assembly	827	fp32	17.2	ok	
+solublempnn	full	8UFP	1	single	416	fp32	10.3	ok	
+solublempnn	full	6PO9	1	assembly	827	fp32	16.8	ok	
+solublempnn	full	6PO9	1	single	416	fp32	14.7	ok	
+solublempnn	full	6POB	1	assembly	827	fp32	16.4	ok	
+solublempnn	full	6POB	1	single	416	fp32	14.0	ok	
+solublempnn	full	8FGG	1	assembly	827	fp32	17.7	ok	
+solublempnn	full	8FGG	1	single	416	fp32	9.6	ok	
+solublempnn	full	8FGI	1	assembly	827	fp32	18.5	ok	
+solublempnn	full	8FGI	1	single	416	fp32	10.4	ok	
+solublempnn	full	6PO5	1	assembly	828	fp32	17.4	ok	
+solublempnn	full	6PO5	1	single	417	fp32	11.3	ok	
+solublempnn	full	8FGF	1	assembly	828	fp32	18.1	ok	
+solublempnn	full	8FGF	1	single	417	fp32	11.6	ok	
+solublempnn	full	6POT	1	assembly	828	fp32	18.2	ok	
+solublempnn	full	6POT	1	single	416	fp32	10.3	ok	
+solublempnn	full	6POC	1	assembly	829	fp32	17.3	ok	
+solublempnn	full	6POC	1	single	416	fp32	13.2	ok	
+solublempnn	full	6NHC	1	assembly	830	fp32	17.0	ok	
+solublempnn	full	6NHC	1	single	416	fp32	11.1	ok	
+solublempnn	full	6NGI	1	assembly	830	fp32	17.8	ok	
+solublempnn	full	6NGI	1	single	416	fp32	10.2	ok	
+solublempnn	full	6NHB	1	assembly	830	fp32	16.9	ok	
+solublempnn	full	6NHB	1	single	416	fp32	10.5	ok	
+solublempnn	full	9MYV	1	assembly	830	fp32	17.1	ok	
+solublempnn	full	9MYV	1	single	411	fp32	13.8	ok	
+solublempnn	full	9CW0	1	assembly	830	fp32	17.0	ok	
+solublempnn	full	9CW0	1	single	411	fp32	10.2	ok	
+solublempnn	full	9CW3	1	assembly	831	fp32	17.3	ok	
+solublempnn	full	9CW3	1	single	413	fp32	9.3	ok	
+solublempnn	full	9Q4O	1	assembly	831	fp32	18.3	ok	
+solublempnn	full	9Q4O	1	single	419	fp32	10.3	ok	
+solublempnn	full	7TS6	1	assembly	832	fp32	16.4	ok	
+solublempnn	full	7TS6	1	single	418	fp32	12.0	ok	
+solublempnn	full	7UAM	1	assembly	832	fp32	17.6	ok	
+solublempnn	full	7UAM	1	single	418	fp32	11.4	ok	
+solublempnn	full	7US7	1	assembly	832	fp32	17.6	ok	
+solublempnn	full	7US7	1	single	418	fp32	11.8	ok	
+solublempnn	full	7US8	1	assembly	832	fp32	16.8	ok	
+solublempnn	full	7US8	1	single	418	fp32	12.4	ok	
+solublempnn	full	9CVS	1	assembly	832	fp32	18.6	ok	
+solublempnn	full	9CVS	1	single	418	fp32	10.7	ok	
+solublempnn	full	9CVV	1	assembly	832	fp32	18.1	ok	
+solublempnn	full	9CVV	1	single	418	fp32	9.3	ok	
+solublempnn	full	9CVW	1	assembly	832	fp32	17.4	ok	
+solublempnn	full	9CVW	1	single	418	fp32	11.5	ok	
+solublempnn	full	9CVX	1	assembly	832	fp32	18.0	ok	
+solublempnn	full	9CVX	1	single	418	fp32	10.1	ok	
+solublempnn	full	9CW1	1	assembly	832	fp32	18.2	ok	
+solublempnn	full	9CW1	1	single	418	fp32	12.8	ok	
+solublempnn	full	9MWA	1	assembly	832	fp32	17.4	ok	
+solublempnn	full	9MWA	1	single	418	fp32	11.7	ok	
+solublempnn	full	9MYW	1	assembly	832	fp32	17.0	ok	
+solublempnn	full	9MYW	1	single	418	fp32	11.2	ok	
+solublempnn	full	9Q4G	1	assembly	832	fp32	16.9	ok	
+solublempnn	full	9Q4G	1	single	418	fp32	10.7	ok	
+solublempnn	full	9Q4J	1	assembly	832	fp32	17.1	ok	
+solublempnn	full	9Q4J	1	single	418	fp32	10.6	ok	
+solublempnn	full	9MYU	1	assembly	832	fp32	16.9	ok	
+solublempnn	full	9MYU	1	single	419	fp32	11.1	ok	
+solublempnn	full	9Q4I	1	assembly	832	fp32	17.6	ok	
+solublempnn	full	9Q4I	1	single	419	fp32	10.3	ok	
+solublempnn	full	9MWC	1	assembly	832	fp32	17.0	ok	
+solublempnn	full	9MWC	1	single	419	fp32	10.2	ok	
+solublempnn	full	7TS3	1	assembly	833	fp32	17.1	ok	
+solublempnn	full	7TS3	1	single	420	fp32	10.2	ok	
+solublempnn	full	9C1Y	1	assembly	833	fp32	18.0	ok	
+solublempnn	full	9C1Y	1	single	420	fp32	10.5	ok	
+solublempnn	full	9CVY	1	assembly	833	fp32	18.3	ok	
+solublempnn	full	9CVY	1	single	420	fp32	12.5	ok	
+solublempnn	full	9Q4M	1	assembly	833	fp32	17.8	ok	
+solublempnn	full	9Q4M	1	single	420	fp32	10.6	ok	
+solublempnn	full	7TS4	1	assembly	833	fp32	18.0	ok	
+solublempnn	full	7TS4	1	single	419	fp32	11.5	ok	
+solublempnn	full	7TS1	1	assembly	834	fp32	17.5	ok	
+solublempnn	full	7TS1	1	single	421	fp32	12.0	ok	
+solublempnn	full	7TS5	1	assembly	834	fp32	15.9	ok	
+solublempnn	full	7TS5	1	single	421	fp32	13.9	ok	
+solublempnn	full	9CVZ	1	assembly	833	fp32	16.4	ok	
+solublempnn	full	9CVZ	1	single	414	fp32	12.0	ok	
+solublempnn	full	9Q4H	1	assembly	833	fp32	16.6	ok	
+solublempnn	full	9Q4H	1	single	414	fp32	13.0	ok	
+solublempnn	full	9Q4K	1	assembly	833	fp32	17.6	ok	
+solublempnn	full	9Q4K	1	single	414	fp32	11.8	ok	
+solublempnn	full	7TS2	1	assembly	834	fp32	18.8	ok	
+solublempnn	full	7TS2	1	single	420	fp32	9.4	ok	
+solublempnn	full	7TS7	1	assembly	834	fp32	17.5	ok	
+solublempnn	full	7TS7	1	single	420	fp32	12.4	ok	
+solublempnn	full	8FGK	1	assembly	834	fp32	17.6	ok	
+solublempnn	full	8FGK	1	single	420	fp32	9.5	ok	
+solublempnn	full	4N9N	1	assembly	856	fp32	20.5	ok	
+solublempnn	full	4N9N	1	single	428	fp32	12.8	ok	
+solublempnn	full	9CVU	1	assembly	834	fp32	17.6	ok	
+solublempnn	full	9CVU	1	single	415	fp32	12.4	ok	
+solublempnn	full	9MWB	1	assembly	834	fp32	17.7	ok	
+solublempnn	full	9MWB	1	single	415	fp32	10.2	ok	
+solublempnn	full	8FGM	1	assembly	834	fp32	18.2	ok	
+solublempnn	full	8FGM	1	single	415	fp32	12.1	ok	
+solublempnn	full	8UFQ	1	assembly	837	fp32	17.5	ok	
+solublempnn	full	8UFQ	1	single	417	fp32	12.7	ok	
+solublempnn	full	4U14	2	assembly	872	fp32	33.1	ok	
+solublempnn	full	4U14	2	single	436	fp32	12.8	ok	
+solublempnn	full	3OE8	1	assembly	854	fp32	34.5	ok	
+solublempnn	full	3OE8	1	single	426	fp32	14.6	ok	
+solublempnn	full	6PNC	1	assembly	840	fp32	17.4	ok	
+solublempnn	full	6PNC	1	single	421	fp32	11.2	ok	
+solublempnn	full	6CIC	1	assembly	840	fp32	17.7	ok	
+solublempnn	full	6CIC	1	single	421	fp32	13.3	ok	
+solublempnn	full	6CID	1	assembly	840	fp32	16.6	ok	
+solublempnn	full	6CID	1	single	421	fp32	11.7	ok	
+solublempnn	full	6GGS	1	assembly	860	fp32	18.7	ok	
+solublempnn	full	6GGS	1	single	86	fp32	7.7	ok	
+solublempnn	full	4G84	1	assembly	871	fp32	18.4	ok	
+solublempnn	full	4G84	1	single	433	fp32	14.5	ok	
+solublempnn	full	4DJH	1	assembly	895	fp32	34.6	ok	
+solublempnn	full	4DJH	1	single	447	fp32	13.2	ok	
+solublempnn	full	2HCK	1	assembly	874	fp32	18.6	ok	
+solublempnn	full	2HCK	1	single	437	fp32	13.0	ok	
+solublempnn	full	6O76	1	assembly	889	fp32	19.4	ok	
+solublempnn	full	6O76	1	single	438	fp32	10.8	ok	
+solublempnn	full	4DKL	1	assembly	884	fp32	33.7	ok	
+solublempnn	full	4DKL	1	single	442	fp32	14.2	ok	
+solublempnn	full	6QAJ	1	assembly	880	fp32	19.7	ok	
+solublempnn	full	6QAJ	1	single	439	fp32	13.9	ok	
+solublempnn	full	4PHC	1	assembly	885	fp32	18.0	ok	
+solublempnn	full	4PHC	1	single	444	fp32	11.5	ok	
+solublempnn	full	5LP8	1	assembly	848	fp32	18.4	ok	
+solublempnn	full	5LP8	1	single	416	fp32	10.2	ok	
+solublempnn	full	9L63	1	assembly	882	fp32	18.9	ok	
+solublempnn	full	9L63	1	single	438	fp32	12.4	ok	
+solublempnn	full	9L64	1	assembly	885	fp32	19.3	ok	
+solublempnn	full	9L64	1	single	441	fp32	12.3	ok	
+solublempnn	full	9L65	1	assembly	885	fp32	19.9	ok	
+solublempnn	full	9L65	1	single	438	fp32	13.1	ok	
+solublempnn	full	9L6E	1	assembly	889	fp32	20.3	ok	
+solublempnn	full	9L6E	1	single	447	fp32	11.1	ok	
+solublempnn	full	1OPL	3	assembly	902	fp32	19.4	ok	
+solublempnn	full	1OPL	3	single	451	fp32	12.1	ok	
+solublempnn	full	6IIH	1	assembly	883	fp32	19.3	ok	
+solublempnn	full	6IIH	1	single	446	fp32	11.2	ok	
+solublempnn	full	1XCF	1	assembly	952	fp32	21.3	ok	
+solublempnn	full	1XCF	1	single	238	fp32	8.1	ok	
+solublempnn	full	1XC4	1	assembly	960	fp32	21.8	ok	
+solublempnn	full	1XC4	1	single	240	fp32	8.8	ok	
+solublempnn	full	3FL7	1	assembly	964	fp32	20.0	ok	
+solublempnn	full	3FL7	1	single	482	fp32	13.5	ok	
+solublempnn	full	9L62	1	assembly	903	fp32	19.1	ok	
+solublempnn	full	9L62	1	single	443	fp32	13.4	ok	
+solublempnn	full	3V5J	4	assembly	964	fp32	22.0	ok	
+solublempnn	full	3V5J	4	single	241	fp32	10.3	ok	
+solublempnn	full	3ODU	1	assembly	922	fp32	36.2	ok	
+solublempnn	full	3ODU	1	single	466	fp32	15.1	ok	
+solublempnn	full	1B47	1	assembly	912	fp32	18.9	ok	
+solublempnn	full	1B47	1	single	304	fp32	10.2	ok	
+solublempnn	full	6X5H	1	assembly	917	fp32	20.0	ok	
+solublempnn	full	6X5H	1	single	467	fp32	11.0	ok	
+solublempnn	full	7MDN	1	assembly	1011	fp32	21.7	ok	
+solublempnn	full	7MDN	1	single	128	fp32	7.9	ok	
+solublempnn	full	7LMT	1	assembly	1012	fp32	21.4	ok	
+solublempnn	full	7LMT	1	single	128	fp32	8.0	ok	
+solublempnn	full	6VLD	1	assembly	920	fp32	18.7	ok	
+solublempnn	full	6VLD	1	single	467	fp32	12.1	ok	
+solublempnn	full	6VLE	1	assembly	918	fp32	20.2	ok	
+solublempnn	full	6VLE	1	single	460	fp32	11.0	ok	
+solublempnn	full	2DE0	1	assembly	920	fp32	19.4	ok	
+solublempnn	full	2DE0	1	single	460	fp32	12.3	ok	
+solublempnn	full	6X5T	1	assembly	934	fp32	18.9	ok	
+solublempnn	full	6X5T	1	single	467	fp32	12.9	ok	
+solublempnn	full	6X5U	1	assembly	934	fp32	19.2	ok	
+solublempnn	full	6X5U	1	single	467	fp32	13.5	ok	
+solublempnn	full	3SBA	1	assembly	976	fp32	20.7	ok	
+solublempnn	full	3SBA	1	single	162	fp32	8.4	ok	
+solublempnn	full	1WQ5	3	assembly	1038	fp32	22.2	ok	
+solublempnn	full	1WQ5	3	single	258	fp32	8.8	ok	
+solublempnn	full	5CG0	1	assembly	976	fp32	21.0	ok	
+solublempnn	full	5CG0	1	single	488	fp32	14.9	ok	
+solublempnn	full	1XKL	1	assembly	1028	fp32	22.7	ok	
+solublempnn	full	1XKL	1	single	258	fp32	9.1	ok	
+solublempnn	full	5YRN	1	assembly	1044	fp32	21.8	ok	
+solublempnn	full	5YRN	1	single	87	fp32	7.5	ok	
+solublempnn	full	6SJV	1	assembly	1058	fp32	99.9	ok	
+solublempnn	full	6SJV	1	single	529	fp32	24.3	ok	
+solublempnn	full	1ZBH	1	assembly	1028	fp32	21.7	ok	
+solublempnn	full	1ZBH	1	single	289	fp32	9.8	ok	
+solublempnn	full	5ZF6	1	assembly	1108	fp32	25.8	ok	
+solublempnn	full	5ZF6	1	single	560	fp32	14.8	ok	
+solublempnn	full	7K0V	1	assembly	1064	fp32	23.6	ok	
+solublempnn	full	7K0V	1	single	262	fp32	9.0	ok	
+solublempnn	full	1D5F	1	assembly	1050	fp32	23.2	ok	
+solublempnn	full	1D5F	1	single	350	fp32	9.7	ok	
+solublempnn	full	4BHW	1	assembly	1126	fp32	26.6	ok	
+solublempnn	full	4BHW	1	single	563	fp32	12.6	ok	
+solublempnn	full	5K4L	1	assembly	1154	fp32	32.6	ok	
+solublempnn	full	5K4L	1	single	577	fp32	14.8	ok	
+solublempnn	full	8R4A	1	assembly	1170	fp32	26.5	ok	
+solublempnn	full	8R4A	1	single	130	fp32	7.9	ok	
+solublempnn	full	6GYR	1	assembly	1163	fp32	27.0	ok	
+solublempnn	full	6GYR	1	single	588	fp32	15.0	ok	
+solublempnn	full	4UY9	1	assembly	1256	fp32	29.9	ok	
+solublempnn	full	4UY9	1	single	313	fp32	8.5	ok	
+solublempnn	full	7A20	1	assembly	1289	fp32	30.1	ok	
+solublempnn	full	7A20	1	single	256	fp32	8.9	ok	
+solublempnn	full	1T8G	2	assembly	1264	fp32	29.7	ok	
+solublempnn	full	1T8G	2	single	158	fp32	8.5	ok	
+solublempnn	full	9Q1G	1	assembly	1253	fp32	30.4	ok	
+solublempnn	full	9Q1G	1	single	155	fp32	8.1	ok	
+solublempnn	full	9U4C	1	assembly	1340	fp32	34.6	ok	
+solublempnn	full	9U4C	1	single	670	fp32	16.7	ok	
+solublempnn	full	4FWJ	3	assembly	1492	fp32	38.9	ok	
+solublempnn	full	4FWJ	3	single	750	fp32	14.9	ok	
+solublempnn	full	4FWE	2	assembly	1500	fp32	38.5	ok	
+solublempnn	full	4FWE	2	single	750	fp32	16.7	ok	
+solublempnn	full	4GU1	3	assembly	1492	fp32	38.9	ok	
+solublempnn	full	4GU1	3	single	746	fp32	15.5	ok	
+solublempnn	full	1J7N	1	assembly	1461	fp32	36.2	ok	
+solublempnn	full	1J7N	1	single	725	fp32	15.9	ok	
+solublempnn	full	5DGY	1	assembly	1622	fp32	78.1	ok	
+solublempnn	full	5DGY	1	single	833	fp32	25.2	ok	
+solublempnn	full	8VKU	1	assembly	1644	fp32	48.5	ok	
+solublempnn	full	8VKU	1	single	274	fp32	10.1	ok	
+solublempnn	full	8IJQ	1	assembly	1584	fp32	41.5	ok	
+solublempnn	full	8IJQ	1	single	264	fp32	9.7	ok	
+solublempnn	full	8IJR	1	assembly	1584	fp32	41.1	ok	
+solublempnn	full	8IJR	1	single	264	fp32	9.3	ok	
+solublempnn	full	8W9W	1	assembly	1584	fp32	39.9	ok	
+solublempnn	full	8W9W	1	single	264	fp32	10.4	ok	
+solublempnn	full	8W9Y	1	assembly	1584	fp32	42.1	ok	
+solublempnn	full	8W9Y	1	single	264	fp32	9.0	ok	
+solublempnn	full	4D1N	1	assembly	1662	fp32	45.9	ok	
+solublempnn	full	4D1N	1	single	420	fp32	9.9	ok	
+solublempnn	full	4V3U	1	assembly	1662	fp32	45.6	ok	
+solublempnn	full	4V3U	1	single	420	fp32	11.0	ok	
+solublempnn	full	8VOV	1	assembly	1734	fp32	50.3	ok	
+solublempnn	full	8VOV	1	single	289	fp32	12.1	ok	
+solublempnn	full	6GFJ	1	assembly	1822	fp32	52.5	ok	
+solublempnn	full	6GFJ	1	single	457	fp32	9.9	ok	
+solublempnn	full	3U1K	1	assembly	1857	fp32	53.5	ok	
+solublempnn	full	3U1K	1	single	619	fp32	13.2	ok	
+solublempnn	full	9NJE	1	assembly	1855	fp32	53.7	ok	
+solublempnn	full	9NJE	1	single	624	fp32	14.5	ok	
+solublempnn	full	9NJB	1	assembly	1861	fp32	55.2	ok	
+solublempnn	full	9NJB	1	single	620	fp32	14.0	ok	
+solublempnn	full	9NJD	1	assembly	1869	fp32	54.5	ok	
+solublempnn	full	9NJD	1	single	622	fp32	15.2	ok	
+solublempnn	full	9NJC	1	assembly	1871	fp32	54.4	ok	
+solublempnn	full	9NJC	1	single	624	fp32	13.4	ok	
+solublempnn	full	9NO0	1	assembly	1871	fp32	54.9	ok	
+solublempnn	full	9NO0	1	single	624	fp32	13.8	ok	
+solublempnn	full	9XYI	1	assembly	1871	fp32	55.2	ok	
+solublempnn	full	9XYI	1	single	624	fp32	14.2	ok	
+solublempnn	full	9XZF	1	assembly	1871	fp32	55.3	ok	
+solublempnn	full	9XZF	1	single	624	fp32	12.1	ok	
+solublempnn	full	9KJR	1	assembly	2130	fp32	69.6	ok	
+solublempnn	full	9KJR	1	single	710	fp32	14.0	ok	
+solublempnn	full	9KJT	1	assembly	2130	fp32	69.3	ok	
+solublempnn	full	9KJT	1	single	710	fp32	16.3	ok	
+solublempnn	full	20ZP	1	assembly	2622	fp32	103.4	ok	
+solublempnn	full	20ZP	1	single	437	fp32	12.9	ok	
+solublempnn	full	9J0M	1	assembly	2250	fp32	76.8	ok	
+solublempnn	full	9J0M	1	single	125	fp32	8.9	ok	
+solublempnn	full	20ZO	1	assembly	2622	fp32	105.0	ok	
+solublempnn	full	20ZO	1	single	437	fp32	10.4	ok	
+solublempnn	full	4KOD	1	assembly	2631	fp32	104.9	ok	
+solublempnn	full	4KOD	1	single	438	fp32	10.6	ok	
+solublempnn	full	5DYI	1	assembly	2631	fp32	105.8	ok	
+solublempnn	full	5DYI	1	single	440	fp32	10.6	ok	
+solublempnn	full	7PUX	1	assembly	2664	fp32	107.0	ok	
+solublempnn	full	7PUX	1	single	444	fp32	10.5	ok	
+solublempnn	full	5DYG	1	assembly	2676	fp32	107.8	ok	
+solublempnn	full	5DYG	1	single	446	fp32	13.0	ok	
+solublempnn	full	3HU3	1	assembly	2697	fp32	110.4	ok	
+solublempnn	full	3HU3	1	single	453	fp32	11.3	ok	
+solublempnn	full	3HU1	1	assembly	2706	fp32	111.6	ok	
+solublempnn	full	3HU1	1	single	451	fp32	14.1	ok	
+solublempnn	full	4KO8	1	assembly	2700	fp32	109.7	ok	
+solublempnn	full	4KO8	1	single	456	fp32	11.7	ok	
+solublempnn	full	3HU2	1	assembly	2712	fp32	110.3	ok	
+solublempnn	full	3HU2	1	single	452	fp32	12.2	ok	
+solublempnn	full	4KLN	1	assembly	2706	fp32	110.5	ok	
+solublempnn	full	4KLN	1	single	451	fp32	12.4	ok	
+solublempnn	full	9U4A	1	assembly	2642	fp32	124.7	ok	
+solublempnn	full	9U4A	1	single	666	fp32	14.9	ok	
+solublempnn	full	9U4B	1	assembly	2692	fp32	127.0	ok	
+solublempnn	full	9U4B	1	single	670	fp32	14.9	ok	
+solublempnn	full	7MDO	1	assembly	3186	fp32	175.9	ok	
+solublempnn	full	7MDO	1	single	531	fp32	13.3	ok	
+solublempnn	full	7R7U	1	assembly	3240	fp32	179.9	ok	
+solublempnn	full	7R7U	1	single	538	fp32	11.8	ok	
+solublempnn	full	9Y03	1	assembly	3264	fp32	178.6	ok	
+solublempnn	full	9Y03	1	single	544	fp32	12.4	ok	
+solublempnn	full	9Y06	1	assembly	3264	fp32	177.7	ok	
+solublempnn	full	9Y06	1	single	544	fp32	10.9	ok	
+solublempnn	full	9Y08	1	assembly	3264	fp32	178.1	ok	
+solublempnn	full	9Y08	1	single	544	fp32	13.9	ok	
+solublempnn	full	9Y0B	1	assembly	3264	fp32	179.4	ok	
+solublempnn	full	9Y0B	1	single	544	fp32	13.9	ok	
+solublempnn	full	9Y04	1	assembly	3294	fp32	193.0	ok	
+solublempnn	full	9Y04	1	single	549	fp32	12.8	ok	
+solublempnn	full	9Y07	1	assembly	3294	fp32	187.1	ok	
+solublempnn	full	9Y07	1	single	549	fp32	13.5	ok	
+solublempnn	full	9Y09	1	assembly	3294	fp32	185.8	ok	
+solublempnn	full	9Y09	1	single	549	fp32	12.2	ok	
+solublempnn	full	9Y0C	1	assembly	3294	fp32	195.9	ok	
+solublempnn	full	9Y0C	1	single	549	fp32	13.4	ok	
+solublempnn	full	8UVO	1	assembly	3294	fp32	193.5	ok	
+solublempnn	full	8UVO	1	single	549	fp32	15.0	ok	
+solublempnn	full	8UVP	1	assembly	3330	fp32	190.2	ok	
+solublempnn	full	8UVP	1	single	555	fp32	12.3	ok	
+solublempnn	full	8VLS	1	assembly	3372	fp32	224.5	ok	
+solublempnn	full	8VLS	1	single	281	fp32	9.5	ok	
+solublempnn	full	9J0L	1	assembly	3250	fp32	174.3	ok	
+solublempnn	full	9J0L	1	single	125	fp32	10.1	ok	
+solublempnn	backbone	4R0P	1	assembly	60	fp32	7.7	ok	
+proteinmpnn	backbone	2K1K	1	assembly	76	fp32	8.5	ok	
+proteinmpnn	backbone	2K1K	1	single	38	fp32	7.0	ok	
+proteinmpnn	backbone	5TGL	1	assembly	530	fp32	7.7	ok	
+proteinmpnn	backbone	5TGL	1	single	265	fp32	8.3	ok	
+proteinmpnn	backbone	2OO9	1	assembly	90	fp32	8.5	ok	
+proteinmpnn	backbone	2OO9	1	single	46	fp32	8.0	ok	
+proteinmpnn	backbone	3DDT	1	assembly	95	fp32	9.0	ok	
+proteinmpnn	backbone	3DDT	1	single	48	fp32	8.8	ok	
+proteinmpnn	backbone	5ZI6	1	assembly	110	fp32	8.5	ok	
+proteinmpnn	backbone	5ZI6	1	single	55	fp32	7.7	ok	
+proteinmpnn	backbone	6DS6	1	assembly	106	fp32	8.1	ok	
+proteinmpnn	backbone	6DS6	1	single	53	fp32	8.4	ok	
+proteinmpnn	backbone	3SOX	3	assembly	130	fp32	9.0	ok	
+proteinmpnn	backbone	3SOX	3	single	65	fp32	8.9	ok	
+proteinmpnn	backbone	8S1C	1	assembly	122	fp32	9.4	ok	
+proteinmpnn	backbone	8S1C	1	single	61	fp32	6.6	ok	
+proteinmpnn	backbone	2IIM	1	assembly	124	fp32	9.1	ok	
+proteinmpnn	backbone	2IIM	1	single	62	fp32	8.4	ok	
+proteinmpnn	backbone	7MNK	1	assembly	120	fp32	8.1	ok	
+proteinmpnn	backbone	7MNK	1	single	30	fp32	7.5	ok	
+proteinmpnn	backbone	1QBJ	1	assembly	128	fp32	8.3	ok	
+proteinmpnn	backbone	1QBJ	1	single	65	fp32	7.3	ok	
+proteinmpnn	backbone	6C4S	1	assembly	148	fp32	9.0	ok	
+proteinmpnn	backbone	6C4S	1	single	74	fp32	9.0	ok	
+proteinmpnn	backbone	5K26	1	assembly	152	fp32	7.6	ok	
+proteinmpnn	backbone	5K26	1	single	77	fp32	8.4	ok	
+proteinmpnn	backbone	5VZV	1	assembly	154	fp32	8.9	ok	
+proteinmpnn	backbone	5VZV	1	single	77	fp32	8.2	ok	
+proteinmpnn	backbone	8H7A	1	assembly	154	fp32	8.1	ok	
+proteinmpnn	backbone	8H7A	1	single	77	fp32	8.9	ok	
+proteinmpnn	backbone	3NY5	1	assembly	164	fp32	9.6	ok	
+proteinmpnn	backbone	3NY5	1	single	80	fp32	8.4	ok	
+proteinmpnn	backbone	3LRQ	1	assembly	166	fp32	8.2	ok	
+proteinmpnn	backbone	3LRQ	1	single	82	fp32	9.7	ok	
+proteinmpnn	backbone	5IT3	1	assembly	170	fp32	9.6	ok	
+proteinmpnn	backbone	5IT3	1	single	85	fp32	7.8	ok	
+proteinmpnn	backbone	2Y43	1	assembly	178	fp32	8.8	ok	
+proteinmpnn	backbone	2Y43	1	single	89	fp32	9.8	ok	
+proteinmpnn	backbone	2VPH	1	assembly	190	fp32	11.6	ok	
+proteinmpnn	backbone	2VPH	1	single	98	fp32	7.6	ok	
+proteinmpnn	backbone	1GMP	1	assembly	192	fp32	9.4	ok	
+proteinmpnn	backbone	1GMP	1	single	96	fp32	11.7	ok	
+proteinmpnn	backbone	3B76	1	assembly	203	fp32	12.9	ok	
+proteinmpnn	backbone	3B76	1	single	101	fp32	11.7	ok	
+proteinmpnn	backbone	3US4	2	assembly	194	fp32	11.0	ok	
+proteinmpnn	backbone	3US4	2	single	97	fp32	8.3	ok	
+proteinmpnn	backbone	3OSE	2	assembly	200	fp32	10.0	ok	
+proteinmpnn	backbone	3OSE	2	single	100	fp32	8.5	ok	
+proteinmpnn	backbone	1A7X	1	assembly	214	fp32	8.0	ok	
+proteinmpnn	backbone	1A7X	1	single	107	fp32	8.8	ok	
+proteinmpnn	backbone	2G45	3	assembly	234	fp32	10.7	ok	
+proteinmpnn	backbone	2G45	3	single	117	fp32	8.2	ok	
+proteinmpnn	backbone	2YYN	1	assembly	227	fp32	9.3	ok	
+proteinmpnn	backbone	2YYN	1	single	113	fp32	8.1	ok	
+proteinmpnn	backbone	1SHF	1	assembly	236	fp32	8.6	ok	
+proteinmpnn	backbone	1SHF	1	single	59	fp32	7.8	ok	
+proteinmpnn	backbone	5VC8	1	assembly	252	fp32	11.7	ok	
+proteinmpnn	backbone	5VC8	1	single	126	fp32	7.2	ok	
+proteinmpnn	backbone	5OLM	1	assembly	257	fp32	9.5	ok	
+proteinmpnn	backbone	5OLM	1	single	125	fp32	7.9	ok	
+proteinmpnn	backbone	2HU1	2	assembly	258	fp32	8.4	ok	
+proteinmpnn	backbone	2HU1	2	single	129	fp32	8.7	ok	
+proteinmpnn	backbone	1CKG	1	assembly	260	fp32	10.5	ok	
+proteinmpnn	backbone	1CKG	1	single	130	fp32	9.6	ok	
+proteinmpnn	backbone	5SZG	1	assembly	262	fp32	9.2	ok	
+proteinmpnn	backbone	5SZG	1	single	133	fp32	10.4	ok	
+proteinmpnn	backbone	1RV1	1	assembly	255	fp32	9.8	ok	
+proteinmpnn	backbone	1RV1	1	single	85	fp32	7.2	ok	
+proteinmpnn	backbone	8AMR	1	assembly	310	fp32	10.1	ok	
+proteinmpnn	backbone	8AMR	1	single	155	fp32	10.2	ok	
+proteinmpnn	backbone	1NU3	1	assembly	292	fp32	11.1	ok	
+proteinmpnn	backbone	1NU3	1	single	145	fp32	9.0	ok	
+proteinmpnn	backbone	7YUJ	1	assembly	299	fp32	11.5	ok	
+proteinmpnn	backbone	7YUJ	1	single	149	fp32	8.7	ok	
+proteinmpnn	backbone	4TSE	3	assembly	313	fp32	12.2	ok	
+proteinmpnn	backbone	4TSE	3	single	157	fp32	8.2	ok	
+proteinmpnn	backbone	1B4F	1	assembly	300	fp32	9.4	ok	
+proteinmpnn	backbone	1B4F	1	single	74	fp32	7.9	ok	
+proteinmpnn	backbone	6PFL	1	assembly	308	fp32	9.7	ok	
+proteinmpnn	backbone	6PFL	1	single	76	fp32	7.5	ok	
+proteinmpnn	backbone	1PIN	1	assembly	306	fp32	10.1	ok	
+proteinmpnn	backbone	1PIN	1	single	153	fp32	8.6	ok	
+proteinmpnn	backbone	7VSE	1	assembly	310	fp32	9.3	ok	
+proteinmpnn	backbone	7VSE	1	single	155	fp32	8.3	ok	
+proteinmpnn	backbone	1DDR	1	assembly	318	fp32	8.8	ok	
+proteinmpnn	backbone	1DDR	1	single	159	fp32	9.9	ok	
+proteinmpnn	backbone	3C8X	1	assembly	320	fp32	10.0	ok	
+proteinmpnn	backbone	3C8X	1	single	160	fp32	7.2	ok	
+proteinmpnn	backbone	9R11	1	assembly	330	fp32	9.4	ok	
+proteinmpnn	backbone	9R11	1	single	165	fp32	8.8	ok	
+proteinmpnn	backbone	139L	2	assembly	324	fp32	9.9	ok	
+proteinmpnn	backbone	139L	2	single	162	fp32	8.5	ok	
+proteinmpnn	backbone	1YVS	1	assembly	324	fp32	10.9	ok	
+proteinmpnn	backbone	1YVS	1	single	108	fp32	7.8	ok	
+proteinmpnn	backbone	1B55	1	assembly	325	fp32	11.5	ok	
+proteinmpnn	backbone	1B55	1	single	163	fp32	7.6	ok	
+proteinmpnn	backbone	1KWA	3	assembly	348	fp32	10.1	ok	
+proteinmpnn	backbone	1KWA	3	single	88	fp32	8.5	ok	
+proteinmpnn	backbone	5GLJ	1	assembly	379	fp32	29.0	ok	
+proteinmpnn	backbone	5GLJ	1	single	96	fp32	9.2	ok	
+proteinmpnn	backbone	3DAL	1	assembly	345	fp32	9.5	ok	
+proteinmpnn	backbone	3DAL	1	single	179	fp32	9.3	ok	
+proteinmpnn	backbone	7Y3A	1	assembly	359	fp32	11.8	ok	
+proteinmpnn	backbone	7Y3A	1	single	181	fp32	8.9	ok	
+proteinmpnn	backbone	2HDA	2	assembly	354	fp32	13.0	ok	
+proteinmpnn	backbone	2HDA	2	single	59	fp32	8.3	ok	
+proteinmpnn	backbone	4PW5	1	assembly	377	fp32	11.5	ok	
+proteinmpnn	backbone	4PW5	1	single	189	fp32	11.3	ok	
+proteinmpnn	backbone	2PQF	7	assembly	368	fp32	10.8	ok	
+proteinmpnn	backbone	2PQF	7	single	185	fp32	11.0	ok	
+proteinmpnn	backbone	9TJY	1	assembly	402	fp32	14.2	ok	
+proteinmpnn	backbone	9TJY	1	single	201	fp32	9.7	ok	
+proteinmpnn	backbone	3KB5	2	assembly	386	fp32	11.6	ok	
+proteinmpnn	backbone	3KB5	2	single	193	fp32	9.1	ok	
+proteinmpnn	backbone	1BVI	1	assembly	416	fp32	12.2	ok	
+proteinmpnn	backbone	1BVI	1	single	104	fp32	6.8	ok	
+proteinmpnn	backbone	8PD4	1	assembly	398	fp32	10.5	ok	
+proteinmpnn	backbone	8PD4	1	single	199	fp32	9.0	ok	
+proteinmpnn	backbone	1YLA	1	assembly	402	fp32	12.7	ok	
+proteinmpnn	backbone	1YLA	1	single	201	fp32	9.1	ok	
+proteinmpnn	backbone	2ING	2	assembly	416	fp32	11.5	ok	
+proteinmpnn	backbone	2ING	2	single	208	fp32	7.9	ok	
+proteinmpnn	backbone	7VRB	1	assembly	435	fp32	12.8	ok	
+proteinmpnn	backbone	7VRB	1	single	112	fp32	7.9	ok	
+proteinmpnn	backbone	6KQP	1	assembly	440	fp32	9.6	ok	
+proteinmpnn	backbone	6KQP	1	single	220	fp32	10.8	ok	
+proteinmpnn	backbone	3V5L	5	assembly	486	fp32	13.0	ok	
+proteinmpnn	backbone	3V5L	5	single	240	fp32	8.7	ok	
+proteinmpnn	backbone	1V7Y	3	assembly	497	fp32	13.9	ok	
+proteinmpnn	backbone	1V7Y	3	single	248	fp32	11.4	ok	
+proteinmpnn	backbone	6OSO	1	assembly	516	fp32	12.0	ok	
+proteinmpnn	backbone	6OSO	1	single	258	fp32	10.4	ok	
+proteinmpnn	backbone	4IBR	2	assembly	526	fp32	12.2	ok	
+proteinmpnn	backbone	4IBR	2	single	263	fp32	9.1	ok	
+proteinmpnn	backbone	3L14	1	assembly	514	fp32	14.3	ok	
+proteinmpnn	backbone	3L14	1	single	257	fp32	9.6	ok	
+proteinmpnn	backbone	1SND	1	assembly	516	fp32	13.1	ok	
+proteinmpnn	backbone	1SND	1	single	129	fp32	8.4	ok	
+proteinmpnn	backbone	5VR6	1	assembly	530	fp32	11.0	ok	
+proteinmpnn	backbone	5VR6	1	single	264	fp32	8.1	ok	
+proteinmpnn	backbone	3OMV	1	assembly	528	fp32	12.1	ok	
+proteinmpnn	backbone	3OMV	1	single	264	fp32	9.7	ok	
+proteinmpnn	backbone	3EQP	1	assembly	538	fp32	15.8	ok	
+proteinmpnn	backbone	3EQP	1	single	270	fp32	9.1	ok	
+proteinmpnn	backbone	3GVU	2	assembly	542	fp32	12.2	ok	
+proteinmpnn	backbone	3GVU	2	single	271	fp32	9.0	ok	
+proteinmpnn	backbone	3QRI	3	assembly	537	fp32	14.4	ok	
+proteinmpnn	backbone	3QRI	3	single	275	fp32	9.3	ok	
+proteinmpnn	backbone	5ZJ6	1	assembly	541	fp32	13.2	ok	
+proteinmpnn	backbone	5ZJ6	1	single	271	fp32	8.6	ok	
+proteinmpnn	backbone	4TPT	1	assembly	556	fp32	15.7	ok	
+proteinmpnn	backbone	4TPT	1	single	279	fp32	9.4	ok	
+proteinmpnn	backbone	4Z31	1	assembly	588	fp32	13.6	ok	
+proteinmpnn	backbone	4Z31	1	single	293	fp32	8.3	ok	
+proteinmpnn	backbone	5AR2	1	assembly	562	fp32	13.6	ok	
+proteinmpnn	backbone	5AR2	1	single	277	fp32	10.0	ok	
+proteinmpnn	backbone	1WPM	1	assembly	615	fp32	15.0	ok	
+proteinmpnn	backbone	1WPM	1	single	307	fp32	9.6	ok	
+proteinmpnn	backbone	6DQ4	2	assembly	624	fp32	17.8	ok	
+proteinmpnn	backbone	6DQ4	2	single	312	fp32	11.9	ok	
+proteinmpnn	backbone	3FE3	1	assembly	634	fp32	13.1	ok	
+proteinmpnn	backbone	3FE3	1	single	317	fp32	10.0	ok	
+proteinmpnn	backbone	1WAL	1	assembly	690	fp32	15.7	ok	
+proteinmpnn	backbone	1WAL	1	single	345	fp32	8.9	ok	
+proteinmpnn	backbone	2WWU	1	assembly	726	fp32	17.0	ok	
+proteinmpnn	backbone	2WWU	1	single	363	fp32	9.7	ok	
+proteinmpnn	backbone	7KFN	1	assembly	739	fp32	16.3	ok	
+proteinmpnn	backbone	7KFN	1	single	384	fp32	12.8	ok	
+proteinmpnn	backbone	3ZQS	1	assembly	744	fp32	15.8	ok	
+proteinmpnn	backbone	3ZQS	1	single	186	fp32	7.8	ok	
+proteinmpnn	backbone	2J8H	1	assembly	780	fp32	17.1	ok	
+proteinmpnn	backbone	2J8H	1	single	195	fp32	9.1	ok	
+proteinmpnn	backbone	1AAW	1	assembly	792	fp32	15.5	ok	
+proteinmpnn	backbone	1AAW	1	single	396	fp32	12.2	ok	
+proteinmpnn	backbone	2ONI	1	assembly	754	fp32	16.5	ok	
+proteinmpnn	backbone	2ONI	1	single	377	fp32	13.0	ok	
+proteinmpnn	backbone	4G84	1	assembly	871	fp32	18.7	ok	
+proteinmpnn	backbone	4G84	1	single	433	fp32	11.1	ok	
+proteinmpnn	backbone	6VLD	1	assembly	920	fp32	21.1	ok	
+proteinmpnn	backbone	6VLD	1	single	467	fp32	11.6	ok	
+proteinmpnn	backbone	5CG0	1	assembly	976	fp32	21.1	ok	
+proteinmpnn	backbone	5CG0	1	single	488	fp32	12.0	ok	
+proteinmpnn	backbone	1XKL	1	assembly	1028	fp32	21.8	ok	
+proteinmpnn	backbone	1XKL	1	single	258	fp32	10.5	ok	
+proteinmpnn	backbone	6SJV	1	assembly	1058	fp32	101.9	ok	
+proteinmpnn	backbone	6SJV	1	single	529	fp32	25.1	ok	
+proteinmpnn	backbone	1ZBH	1	assembly	1028	fp32	24.0	ok	
+proteinmpnn	backbone	1ZBH	1	single	289	fp32	11.8	ok	
+proteinmpnn	backbone	4UY9	1	assembly	1256	fp32	28.4	ok	
+proteinmpnn	backbone	4UY9	1	single	313	fp32	12.1	ok	
+proteinmpnn	backbone	4FWE	2	assembly	1500	fp32	40.5	ok	
+proteinmpnn	backbone	4FWE	2	single	750	fp32	16.9	ok	
+proteinmpnn	backbone	1J7N	1	assembly	1461	fp32	38.0	ok	
+proteinmpnn	backbone	1J7N	1	single	725	fp32	15.7	ok	
+proteinmpnn	backbone	8IJR	1	assembly	1584	fp32	42.8	ok	
+proteinmpnn	backbone	8IJR	1	single	264	fp32	8.1	ok	
+proteinmpnn	backbone	4D1N	1	assembly	1662	fp32	47.0	ok	
+proteinmpnn	backbone	4D1N	1	single	420	fp32	10.9	ok	
+proteinmpnn	backbone	3U1K	1	assembly	1857	fp32	60.4	ok	
+proteinmpnn	backbone	3U1K	1	single	619	fp32	15.7	ok	
+solublempnn	backbone	2K1K	1	assembly	76	fp32	8.0	ok	
+solublempnn	backbone	2K1K	1	single	38	fp32	8.9	ok	
+solublempnn	backbone	5TGL	1	assembly	530	fp32	7.4	ok	
+solublempnn	backbone	5TGL	1	single	265	fp32	7.9	ok	
+solublempnn	backbone	2OO9	1	assembly	90	fp32	6.3	ok	
+solublempnn	backbone	2OO9	1	single	46	fp32	8.4	ok	
+solublempnn	backbone	3DDT	1	assembly	95	fp32	7.8	ok	
+solublempnn	backbone	3DDT	1	single	48	fp32	7.9	ok	
+solublempnn	backbone	5ZI6	1	assembly	110	fp32	7.4	ok	
+solublempnn	backbone	5ZI6	1	single	55	fp32	7.6	ok	
+solublempnn	backbone	6DS6	1	assembly	106	fp32	8.8	ok	
+solublempnn	backbone	6DS6	1	single	53	fp32	6.7	ok	
+solublempnn	backbone	3SOX	3	assembly	130	fp32	9.2	ok	
+solublempnn	backbone	3SOX	3	single	65	fp32	8.4	ok	
+solublempnn	backbone	8S1C	1	assembly	122	fp32	8.9	ok	
+solublempnn	backbone	8S1C	1	single	61	fp32	6.6	ok	
+solublempnn	backbone	2IIM	1	assembly	124	fp32	9.6	ok	
+solublempnn	backbone	2IIM	1	single	62	fp32	9.1	ok	
+solublempnn	backbone	7MNK	1	assembly	120	fp32	8.6	ok	
+solublempnn	backbone	7MNK	1	single	30	fp32	7.1	ok	
+solublempnn	backbone	1QBJ	1	assembly	128	fp32	8.4	ok	
+solublempnn	backbone	1QBJ	1	single	65	fp32	8.0	ok	
+solublempnn	backbone	6C4S	1	assembly	148	fp32	9.0	ok	
+solublempnn	backbone	6C4S	1	single	74	fp32	6.8	ok	
+solublempnn	backbone	5K26	1	assembly	152	fp32	8.6	ok	
+solublempnn	backbone	5K26	1	single	77	fp32	8.2	ok	
+solublempnn	backbone	5VZV	1	assembly	154	fp32	8.2	ok	
+solublempnn	backbone	5VZV	1	single	77	fp32	6.7	ok	
+solublempnn	backbone	8H7A	1	assembly	154	fp32	9.5	ok	
+solublempnn	backbone	8H7A	1	single	77	fp32	7.9	ok	
+solublempnn	backbone	3NY5	1	assembly	164	fp32	7.6	ok	
+solublempnn	backbone	3NY5	1	single	80	fp32	7.8	ok	
+solublempnn	backbone	3LRQ	1	assembly	166	fp32	9.0	ok	
+solublempnn	backbone	3LRQ	1	single	82	fp32	8.0	ok	
+solublempnn	backbone	5IT3	1	assembly	170	fp32	8.1	ok	
+solublempnn	backbone	5IT3	1	single	85	fp32	8.2	ok	
+solublempnn	backbone	2Y43	1	assembly	178	fp32	8.3	ok	
+solublempnn	backbone	2Y43	1	single	89	fp32	8.8	ok	
+solublempnn	backbone	2VPH	1	assembly	190	fp32	8.1	ok	
+solublempnn	backbone	2VPH	1	single	98	fp32	8.3	ok	
+solublempnn	backbone	1GMP	1	assembly	192	fp32	8.5	ok	
+solublempnn	backbone	1GMP	1	single	96	fp32	8.3	ok	
+solublempnn	backbone	3B76	1	assembly	203	fp32	9.5	ok	
+solublempnn	backbone	3B76	1	single	101	fp32	7.7	ok	
+solublempnn	backbone	3US4	2	assembly	194	fp32	8.8	ok	
+solublempnn	backbone	3US4	2	single	97	fp32	9.1	ok	
+solublempnn	backbone	3OSE	2	assembly	200	fp32	8.9	ok	
+solublempnn	backbone	3OSE	2	single	100	fp32	8.1	ok	
+solublempnn	backbone	1A7X	1	assembly	214	fp32	9.1	ok	
+solublempnn	backbone	1A7X	1	single	107	fp32	8.3	ok	
+solublempnn	backbone	2G45	3	assembly	234	fp32	9.2	ok	
+solublempnn	backbone	2G45	3	single	117	fp32	7.1	ok	
+solublempnn	backbone	2YYN	1	assembly	227	fp32	5.6	ok	
+solublempnn	backbone	2YYN	1	single	113	fp32	8.2	ok	
+solublempnn	backbone	1SHF	1	assembly	236	fp32	8.8	ok	
+solublempnn	backbone	1SHF	1	single	59	fp32	7.2	ok	
+solublempnn	backbone	5VC8	1	assembly	252	fp32	9.2	ok	
+solublempnn	backbone	5VC8	1	single	126	fp32	9.5	ok	
+solublempnn	backbone	5OLM	1	assembly	257	fp32	8.9	ok	
+solublempnn	backbone	5OLM	1	single	125	fp32	8.5	ok	
+solublempnn	backbone	2HU1	2	assembly	258	fp32	9.5	ok	
+solublempnn	backbone	2HU1	2	single	129	fp32	8.0	ok	
+solublempnn	backbone	1CKG	1	assembly	260	fp32	10.6	ok	
+solublempnn	backbone	1CKG	1	single	130	fp32	8.7	ok	
+solublempnn	backbone	5SZG	1	assembly	262	fp32	10.6	ok	
+solublempnn	backbone	5SZG	1	single	133	fp32	7.0	ok	
+solublempnn	backbone	1RV1	1	assembly	255	fp32	10.3	ok	
+solublempnn	backbone	1RV1	1	single	85	fp32	9.5	ok	
+solublempnn	backbone	8AMR	1	assembly	310	fp32	10.6	ok	
+solublempnn	backbone	8AMR	1	single	155	fp32	8.7	ok	
+solublempnn	backbone	1NU3	1	assembly	292	fp32	9.2	ok	
+solublempnn	backbone	1NU3	1	single	145	fp32	8.4	ok	
+solublempnn	backbone	7YUJ	1	assembly	299	fp32	8.7	ok	
+solublempnn	backbone	7YUJ	1	single	149	fp32	8.5	ok	
+solublempnn	backbone	4TSE	3	assembly	313	fp32	12.1	ok	
+solublempnn	backbone	4TSE	3	single	157	fp32	8.2	ok	
+solublempnn	backbone	1B4F	1	assembly	300	fp32	11.9	ok	
+solublempnn	backbone	1B4F	1	single	74	fp32	8.6	ok	
+solublempnn	backbone	6PFL	1	assembly	308	fp32	9.7	ok	
+solublempnn	backbone	6PFL	1	single	76	fp32	8.7	ok	
+solublempnn	backbone	1PIN	1	assembly	306	fp32	10.7	ok	
+solublempnn	backbone	1PIN	1	single	153	fp32	7.7	ok	
+solublempnn	backbone	7VSE	1	assembly	310	fp32	9.9	ok	
+solublempnn	backbone	7VSE	1	single	155	fp32	8.3	ok	
+solublempnn	backbone	1DDR	1	assembly	318	fp32	9.8	ok	
+solublempnn	backbone	1DDR	1	single	159	fp32	7.9	ok	
+solublempnn	backbone	3C8X	1	assembly	320	fp32	11.4	ok	
+solublempnn	backbone	3C8X	1	single	160	fp32	10.1	ok	
+solublempnn	backbone	9R11	1	assembly	330	fp32	12.6	ok	
+solublempnn	backbone	9R11	1	single	165	fp32	7.5	ok	
+solublempnn	backbone	139L	2	assembly	324	fp32	10.9	ok	
+solublempnn	backbone	139L	2	single	162	fp32	9.7	ok	
+solublempnn	backbone	1YVS	1	assembly	324	fp32	10.2	ok	
+solublempnn	backbone	1YVS	1	single	108	fp32	8.5	ok	
+solublempnn	backbone	1B55	1	assembly	325	fp32	10.0	ok	
+solublempnn	backbone	1B55	1	single	163	fp32	9.3	ok	
+solublempnn	backbone	1KWA	3	assembly	348	fp32	12.5	ok	
+solublempnn	backbone	1KWA	3	single	88	fp32	8.0	ok	
+solublempnn	backbone	5GLJ	1	assembly	379	fp32	31.0	ok	
+solublempnn	backbone	5GLJ	1	single	96	fp32	9.3	ok	
+solublempnn	backbone	3DAL	1	assembly	345	fp32	9.2	ok	
+solublempnn	backbone	3DAL	1	single	179	fp32	8.6	ok	
+solublempnn	backbone	7Y3A	1	assembly	359	fp32	10.9	ok	
+solublempnn	backbone	7Y3A	1	single	181	fp32	7.7	ok	
+solublempnn	backbone	2HDA	2	assembly	354	fp32	11.8	ok	
+solublempnn	backbone	2HDA	2	single	59	fp32	8.2	ok	
+solublempnn	backbone	4PW5	1	assembly	377	fp32	9.3	ok	
+solublempnn	backbone	4PW5	1	single	189	fp32	9.2	ok	
+solublempnn	backbone	2PQF	7	assembly	368	fp32	12.7	ok	
+solublempnn	backbone	2PQF	7	single	185	fp32	8.8	ok	
+solublempnn	backbone	9TJY	1	assembly	402	fp32	12.1	ok	
+solublempnn	backbone	9TJY	1	single	201	fp32	9.2	ok	
+solublempnn	backbone	3KB5	2	assembly	386	fp32	14.3	ok	
+solublempnn	backbone	3KB5	2	single	193	fp32	8.5	ok	
+solublempnn	backbone	1BVI	1	assembly	416	fp32	11.5	ok	
+solublempnn	backbone	1BVI	1	single	104	fp32	8.5	ok	
+solublempnn	backbone	8PD4	1	assembly	398	fp32	11.4	ok	
+solublempnn	backbone	8PD4	1	single	199	fp32	7.9	ok	
+solublempnn	backbone	1YLA	1	assembly	402	fp32	12.9	ok	
+solublempnn	backbone	1YLA	1	single	201	fp32	11.7	ok	
+solublempnn	backbone	2ING	2	assembly	416	fp32	9.9	ok	
+solublempnn	backbone	2ING	2	single	208	fp32	9.4	ok	
+solublempnn	backbone	7VRB	1	assembly	435	fp32	12.5	ok	
+solublempnn	backbone	7VRB	1	single	112	fp32	9.5	ok	
+solublempnn	backbone	6KQP	1	assembly	440	fp32	13.7	ok	
+solublempnn	backbone	6KQP	1	single	220	fp32	8.5	ok	
+solublempnn	backbone	3V5L	5	assembly	486	fp32	15.2	ok	
+solublempnn	backbone	3V5L	5	single	240	fp32	10.9	ok	
+solublempnn	backbone	1V7Y	3	assembly	497	fp32	11.1	ok	
+solublempnn	backbone	1V7Y	3	single	248	fp32	10.6	ok	
+solublempnn	backbone	6OSO	1	assembly	516	fp32	12.5	ok	
+solublempnn	backbone	6OSO	1	single	258	fp32	11.3	ok	
+solublempnn	backbone	4IBR	2	assembly	526	fp32	10.3	ok	
+solublempnn	backbone	4IBR	2	single	263	fp32	10.0	ok	
+solublempnn	backbone	3L14	1	assembly	514	fp32	12.2	ok	
+solublempnn	backbone	3L14	1	single	257	fp32	8.2	ok	
+solublempnn	backbone	1SND	1	assembly	516	fp32	14.9	ok	
+solublempnn	backbone	1SND	1	single	129	fp32	9.4	ok	
+solublempnn	backbone	5VR6	1	assembly	530	fp32	12.7	ok	
+solublempnn	backbone	5VR6	1	single	264	fp32	9.9	ok	
+solublempnn	backbone	3OMV	1	assembly	528	fp32	12.9	ok	
+solublempnn	backbone	3OMV	1	single	264	fp32	11.1	ok	
+solublempnn	backbone	3EQP	1	assembly	538	fp32	12.7	ok	
+solublempnn	backbone	3EQP	1	single	270	fp32	10.3	ok	
+solublempnn	backbone	3GVU	2	assembly	542	fp32	13.1	ok	
+solublempnn	backbone	3GVU	2	single	271	fp32	9.2	ok	
+solublempnn	backbone	3QRI	3	assembly	537	fp32	11.2	ok	
+solublempnn	backbone	3QRI	3	single	275	fp32	10.7	ok	
+solublempnn	backbone	5ZJ6	1	assembly	541	fp32	12.6	ok	
+solublempnn	backbone	5ZJ6	1	single	271	fp32	8.0	ok	
+solublempnn	backbone	4TPT	1	assembly	556	fp32	13.7	ok	
+solublempnn	backbone	4TPT	1	single	279	fp32	9.5	ok	
+solublempnn	backbone	4Z31	1	assembly	588	fp32	15.2	ok	
+solublempnn	backbone	4Z31	1	single	293	fp32	10.6	ok	
+solublempnn	backbone	5AR2	1	assembly	562	fp32	15.9	ok	
+solublempnn	backbone	5AR2	1	single	277	fp32	7.5	ok	
+solublempnn	backbone	1WPM	1	assembly	615	fp32	15.8	ok	
+solublempnn	backbone	1WPM	1	single	307	fp32	10.9	ok	
+solublempnn	backbone	6DQ4	2	assembly	624	fp32	18.7	ok	
+solublempnn	backbone	6DQ4	2	single	312	fp32	12.0	ok	
+solublempnn	backbone	3FE3	1	assembly	634	fp32	16.3	ok	
+solublempnn	backbone	3FE3	1	single	317	fp32	10.0	ok	
+solublempnn	backbone	1WAL	1	assembly	690	fp32	14.6	ok	
+solublempnn	backbone	1WAL	1	single	345	fp32	11.7	ok	
+solublempnn	backbone	2WWU	1	assembly	726	fp32	16.0	ok	
+solublempnn	backbone	2WWU	1	single	363	fp32	10.7	ok	
+solublempnn	backbone	7KFN	1	assembly	739	fp32	16.6	ok	
+solublempnn	backbone	7KFN	1	single	384	fp32	11.1	ok	
+solublempnn	backbone	3ZQS	1	assembly	744	fp32	16.4	ok	
+solublempnn	backbone	3ZQS	1	single	186	fp32	7.6	ok	
+solublempnn	backbone	2J8H	1	assembly	780	fp32	18.0	ok	
+solublempnn	backbone	2J8H	1	single	195	fp32	7.6	ok	
+solublempnn	backbone	1AAW	1	assembly	792	fp32	19.7	ok	
+solublempnn	backbone	1AAW	1	single	396	fp32	12.4	ok	
+solublempnn	backbone	2ONI	1	assembly	754	fp32	18.2	ok	
+solublempnn	backbone	2ONI	1	single	377	fp32	11.6	ok	
+solublempnn	backbone	4G84	1	assembly	871	fp32	20.4	ok	
+solublempnn	backbone	4G84	1	single	433	fp32	9.9	ok	
+solublempnn	backbone	6VLD	1	assembly	920	fp32	21.6	ok	
+solublempnn	backbone	6VLD	1	single	467	fp32	12.0	ok	
+solublempnn	backbone	5CG0	1	assembly	976	fp32	23.8	ok	
+solublempnn	backbone	5CG0	1	single	488	fp32	14.5	ok	
+solublempnn	backbone	1XKL	1	assembly	1028	fp32	23.3	ok	
+solublempnn	backbone	1XKL	1	single	258	fp32	10.4	ok	
+solublempnn	backbone	6SJV	1	assembly	1058	fp32	109.3	ok	
+solublempnn	backbone	6SJV	1	single	529	fp32	27.0	ok	
+solublempnn	backbone	1ZBH	1	assembly	1028	fp32	23.7	ok	
+solublempnn	backbone	1ZBH	1	single	289	fp32	13.0	ok	
+solublempnn	backbone	4UY9	1	assembly	1256	fp32	30.4	ok	
+solublempnn	backbone	4UY9	1	single	313	fp32	8.7	ok	
+solublempnn	backbone	4FWE	2	assembly	1500	fp32	43.0	ok	
+solublempnn	backbone	4FWE	2	single	750	fp32	17.1	ok	
+solublempnn	backbone	1J7N	1	assembly	1461	fp32	42.1	ok	
+solublempnn	backbone	1J7N	1	single	725	fp32	15.4	ok	
+solublempnn	backbone	8IJR	1	assembly	1584	fp32	45.6	ok	
+solublempnn	backbone	8IJR	1	single	264	fp32	9.4	ok	
+solublempnn	backbone	4D1N	1	assembly	1662	fp32	49.4	ok	
+solublempnn	backbone	4D1N	1	single	420	fp32	11.0	ok	
+solublempnn	backbone	3U1K	1	assembly	1857	fp32	58.7	ok	
+solublempnn	backbone	3U1K	1	single	619	fp32	14.0	ok	

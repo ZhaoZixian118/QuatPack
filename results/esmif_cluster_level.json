@@ -1,0 +1,50 @@
+{
+ "n_residues": 20037,
+ "n_structures": 100,
+ "by_compartment": {
+  "interface_core": {
+   "n_positions": 1163,
+   "n_structures": 97,
+   "n_enzymes": 97,
+   "n_clusters": 78,
+   "median_structure": -0.9064,
+   "median_enzyme": -0.9064,
+   "median_cluster": -0.8256,
+   "q1_cluster": -1.6007,
+   "q3_cluster": -0.3025
+  },
+  "interface_rim": {
+   "n_positions": 852,
+   "n_structures": 97,
+   "n_enzymes": 97,
+   "n_clusters": 78,
+   "median_structure": -0.0509,
+   "median_enzyme": -0.0509,
+   "median_cluster": -0.065,
+   "q1_cluster": -0.293,
+   "q3_cluster": 0.1198
+  },
+  "interior": {
+   "n_positions": 10395,
+   "n_structures": 100,
+   "n_enzymes": 100,
+   "n_clusters": 80,
+   "median_structure": 0.1104,
+   "median_enzyme": 0.1104,
+   "median_cluster": 0.1244,
+   "q1_cluster": 0.0242,
+   "q3_cluster": 0.231
+  },
+  "surface": {
+   "n_positions": 7627,
+   "n_structures": 100,
+   "n_enzymes": 100,
+   "n_clusters": 80,
+   "median_structure": 0.048,
+   "median_enzyme": 0.048,
+   "median_cluster": 0.0557,
+   "q1_cluster": -0.0027,
+   "q3_cluster": 0.1365
+  }
+ }
+}

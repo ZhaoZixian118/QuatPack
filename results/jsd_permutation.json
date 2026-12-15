@@ -1,0 +1,46 @@
+{
+ "jsd_by_compartment": {
+  "interface_core": {
+   "n_positions": 13791,
+   "median_jsd": 0.23077,
+   "mean_jsd": 0.30808
+  },
+  "interior": {
+   "n_positions": 113744,
+   "median_jsd": 5e-05,
+   "mean_jsd": 0.01699
+  },
+  "surface": {
+   "n_positions": 73685,
+   "median_jsd": 0.00014,
+   "mean_jsd": 0.01456
+  },
+  "interface_rim": {
+   "n_positions": 7920,
+   "median_jsd": 0.08032,
+   "mean_jsd": 0.18347
+  }
+ },
+ "n_structures_jsd": 765,
+ "topk_null_model": {
+  "10": {
+   "n_structures": 1472,
+   "observed_median": 1.0,
+   "null_median_of_medians": 1.0,
+   "expected_from_core_fraction": 0.586
+  },
+  "20": {
+   "n_structures": 1472,
+   "observed_median": 2.0,
+   "null_median_of_medians": 1.0,
+   "expected_from_core_fraction": 1.133
+  },
+  "50": {
+   "n_structures": 1472,
+   "observed_median": 6.0,
+   "null_median_of_medians": 3.0,
+   "expected_from_core_fraction": 3.194
+  }
+ },
+ "n_permutations": 2000
+}

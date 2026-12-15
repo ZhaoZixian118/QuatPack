@@ -1,0 +1,914 @@
+{
+ "n_assays": 12,
+ "models": {
+  "proteinmpnn": {
+   "all": {
+    "n": 12,
+    "median_assembly": 0.307,
+    "median_single": 0.298,
+    "median_diff": -0.008,
+    "mean_diff": 0.013,
+    "wilcoxon_p": 0.791015625,
+    "pairs": {
+     "AMIE_PSEAE_Wrenbeck_2017": [
+      0.292,
+      0.393
+     ],
+     "CBS_HUMAN_Sun_2020": [
+      0.195,
+      0.23
+     ],
+     "I6TAH8_I68A0_Doud_2015": [
+      0.184,
+      0.195
+     ],
+     "CCDB_ECOLI_Tripathi_2016": [
+      0.441,
+      0.276
+     ],
+     "MTHR_HUMAN_Weile_2021": [
+      0.172,
+      0.2
+     ],
+     "CCDB_ECOLI_Adkar_2012": [
+      0.509,
+      0.321
+     ],
+     "MET_HUMAN_Estevam_2023": [
+      0.323,
+      0.324
+     ],
+     "CASP3_HUMAN_Roychowdhury_2020": [
+      0.511,
+      0.45
+     ],
+     "CASP7_HUMAN_Roychowdhury_2020": [
+      0.377,
+      0.399
+     ],
+     "DYR_ECOLI_Nguyen_2023": [
+      0.224,
+      0.217
+     ],
+     "DYR_ECOLI_Thompson_2019": [
+      0.203,
+      0.209
+     ],
+     "GFP_AEQVI_Sarkisyan_2016": [
+      0.414,
+      0.472
+     ]
+    },
+    "n_proteins": 10,
+    "protein_median_diff": -0.017,
+    "protein_wilcoxon_p": 0.431640625
+   },
+   "core": {
+    "n": 12,
+    "median_assembly": 0.182,
+    "median_single": 0.161,
+    "median_diff": 0.002,
+    "mean_diff": 0.011,
+    "wilcoxon_p": 0.90966796875,
+    "pairs": {
+     "AMIE_PSEAE_Wrenbeck_2017": [
+      0.213,
+      0.15
+     ],
+     "CBS_HUMAN_Sun_2020": [
+      0.113,
+      0.244
+     ],
+     "I6TAH8_I68A0_Doud_2015": [
+      0.079,
+      0.144
+     ],
+     "CCDB_ECOLI_Tripathi_2016": [
+      0.444,
+      0.157
+     ],
+     "MTHR_HUMAN_Weile_2021": [
+      -0.105,
+      -0.086
+     ],
+     "CCDB_ECOLI_Adkar_2012": [
+      0.376,
+      0.198
+     ],
+     "MET_HUMAN_Estevam_2023": [
+      -0.222,
+      0.047
+     ],
+     "CASP3_HUMAN_Roychowdhury_2020": [
+      0.289,
+      0.165
+     ],
+     "CASP7_HUMAN_Roychowdhury_2020": [
+      0.152,
+      0.189
+     ],
+     "DYR_ECOLI_Nguyen_2023": [
+      0.329,
+      0.293
+     ],
+     "DYR_ECOLI_Thompson_2019": [
+      0.522,
+      0.499
+     ],
+     "GFP_AEQVI_Sarkisyan_2016": [
+      -0.026,
+      0.032
+     ]
+    },
+    "n_proteins": 10,
+    "protein_median_diff": -0.028,
+    "protein_wilcoxon_p": 0.6953125
+   },
+   "rim": {
+    "n": 11,
+    "median_assembly": 0.126,
+    "median_single": -0.016,
+    "median_diff": 0.037,
+    "mean_diff": 0.068,
+    "wilcoxon_p": 0.123046875,
+    "pairs": {
+     "AMIE_PSEAE_Wrenbeck_2017": [
+      0.389,
+      0.329
+     ],
+     "CBS_HUMAN_Sun_2020": [
+      0.126,
+      0.119
+     ],
+     "I6TAH8_I68A0_Doud_2015": [
+      0.482,
+      -0.016
+     ],
+     "CCDB_ECOLI_Tripathi_2016": [
+      -0.197,
+      -0.232
+     ],
+     "MTHR_HUMAN_Weile_2021": [
+      0.027,
+      -0.155
+     ],
+     "CCDB_ECOLI_Adkar_2012": [
+      -0.66,
+      -0.662
+     ],
+     "MET_HUMAN_Estevam_2023": [
+      0.23,
+      0.117
+     ],
+     "CASP3_HUMAN_Roychowdhury_2020": [
+      0.435,
+      0.398
+     ],
+     "CASP7_HUMAN_Roychowdhury_2020": [
+      0.156,
+      0.347
+     ],
+     "DYR_ECOLI_Nguyen_2023": [
+      -0.115,
+      -0.171
+     ],
+     "DYR_ECOLI_Thompson_2019": [
+      -0.191,
+      -0.144
+     ]
+    },
+    "n_proteins": 9,
+    "protein_median_diff": 0.037,
+    "protein_wilcoxon_p": 0.09765625
+   },
+   "surface": {
+    "n": 12,
+    "median_assembly": 0.124,
+    "median_single": 0.155,
+    "median_diff": -0.007,
+    "mean_diff": -0.012,
+    "wilcoxon_p": 0.05224609375,
+    "pairs": {
+     "AMIE_PSEAE_Wrenbeck_2017": [
+      0.335,
+      0.331
+     ],
+     "CBS_HUMAN_Sun_2020": [
+      0.133,
+      0.167
+     ],
+     "I6TAH8_I68A0_Doud_2015": [
+      0.097,
+      0.143
+     ],
+     "CCDB_ECOLI_Tripathi_2016": [
+      0.029,
+      0.036
+     ],
+     "MTHR_HUMAN_Weile_2021": [
+      0.24,
+      0.247
+     ],
+     "CCDB_ECOLI_Adkar_2012": [
+      0.05,
+      0.053
+     ],
+     "MET_HUMAN_Estevam_2023": [
+      0.115,
+      0.117
+     ],
+     "CASP3_HUMAN_Roychowdhury_2020": [
+      0.402,
+      0.388
+     ],
+     "CASP7_HUMAN_Roychowdhury_2020": [
+      0.257,
+      0.251
+     ],
+     "DYR_ECOLI_Nguyen_2023": [
+      0.096,
+      0.129
+     ],
+     "DYR_ECOLI_Thompson_2019": [
+      0.074,
+      0.095
+     ],
+     "GFP_AEQVI_Sarkisyan_2016": [
+      0.385,
+      0.404
+     ]
+    },
+    "n_proteins": 10,
+    "protein_median_diff": -0.006,
+    "protein_wilcoxon_p": 0.130859375
+   },
+   "interior": {
+    "n": 12,
+    "median_assembly": 0.232,
+    "median_single": 0.253,
+    "median_diff": -0.004,
+    "mean_diff": -0.0,
+    "wilcoxon_p": 0.791015625,
+    "pairs": {
+     "AMIE_PSEAE_Wrenbeck_2017": [
+      0.253,
+      0.291
+     ],
+     "CBS_HUMAN_Sun_2020": [
+      0.169,
+      0.182
+     ],
+     "I6TAH8_I68A0_Doud_2015": [
+      0.164,
+      0.162
+     ],
+     "CCDB_ECOLI_Tripathi_2016": [
+      0.437,
+      0.396
+     ],
+     "MTHR_HUMAN_Weile_2021": [
+      0.123,
+      0.154
+     ],
+     "CCDB_ECOLI_Adkar_2012": [
+      0.563,
+      0.476
+     ],
+     "MET_HUMAN_Estevam_2023": [
+      0.212,
+      0.215
+     ],
+     "CASP3_HUMAN_Roychowdhury_2020": [
+      0.434,
+      0.418
+     ],
+     "CASP7_HUMAN_Roychowdhury_2020": [
+      0.309,
+      0.333
+     ],
+     "DYR_ECOLI_Nguyen_2023": [
+      0.18,
+      0.152
+     ],
+     "DYR_ECOLI_Thompson_2019": [
+      0.138,
+      0.144
+     ],
+     "GFP_AEQVI_Sarkisyan_2016": [
+      0.344,
+      0.404
+     ]
+    },
+    "n_proteins": 10,
+    "protein_median_diff": -0.008,
+    "protein_wilcoxon_p": 0.431640625
+   }
+  },
+  "solublempnn": {
+   "all": {
+    "n": 12,
+    "median_assembly": 0.298,
+    "median_single": 0.29,
+    "median_diff": -0.012,
+    "mean_diff": 0.014,
+    "wilcoxon_p": 0.69140625,
+    "pairs": {
+     "AMIE_PSEAE_Wrenbeck_2017": [
+      0.281,
+      0.387
+     ],
+     "CBS_HUMAN_Sun_2020": [
+      0.202,
+      0.234
+     ],
+     "I6TAH8_I68A0_Doud_2015": [
+      0.175,
+      0.192
+     ],
+     "CCDB_ECOLI_Tripathi_2016": [
+      0.441,
+      0.273
+     ],
+     "MTHR_HUMAN_Weile_2021": [
+      0.183,
+      0.208
+     ],
+     "CCDB_ECOLI_Adkar_2012": [
+      0.518,
+      0.313
+     ],
+     "MET_HUMAN_Estevam_2023": [
+      0.315,
+      0.308
+     ],
+     "CASP3_HUMAN_Roychowdhury_2020": [
+      0.498,
+      0.439
+     ],
+     "CASP7_HUMAN_Roychowdhury_2020": [
+      0.384,
+      0.404
+     ],
+     "DYR_ECOLI_Nguyen_2023": [
+      0.21,
+      0.215
+     ],
+     "DYR_ECOLI_Thompson_2019": [
+      0.193,
+      0.2
+     ],
+     "GFP_AEQVI_Sarkisyan_2016": [
+      0.411,
+      0.472
+     ]
+    },
+    "n_proteins": 10,
+    "protein_median_diff": -0.019,
+    "protein_wilcoxon_p": 0.431640625
+   },
+   "core": {
+    "n": 12,
+    "median_assembly": 0.161,
+    "median_single": 0.149,
+    "median_diff": -0.017,
+    "mean_diff": -0.003,
+    "wilcoxon_p": 0.90966796875,
+    "pairs": {
+     "AMIE_PSEAE_Wrenbeck_2017": [
+      0.252,
+      0.159
+     ],
+     "CBS_HUMAN_Sun_2020": [
+      0.131,
+      0.252
+     ],
+     "I6TAH8_I68A0_Doud_2015": [
+      0.021,
+      0.082
+     ],
+     "CCDB_ECOLI_Tripathi_2016": [
+      0.431,
+      0.052
+     ],
+     "MTHR_HUMAN_Weile_2021": [
+      -0.127,
+      -0.093
+     ],
+     "CCDB_ECOLI_Adkar_2012": [
+      0.378,
+      0.113
+     ],
+     "MET_HUMAN_Estevam_2023": [
+      -0.148,
+      0.047
+     ],
+     "CASP3_HUMAN_Roychowdhury_2020": [
+      0.289,
+      0.171
+     ],
+     "CASP7_HUMAN_Roychowdhury_2020": [
+      0.183,
+      0.162
+     ],
+     "DYR_ECOLI_Nguyen_2023": [
+      0.114,
+      0.375
+     ],
+     "DYR_ECOLI_Thompson_2019": [
+      0.313,
+      0.558
+     ],
+     "GFP_AEQVI_Sarkisyan_2016": [
+      0.139,
+      0.138
+     ]
+    },
+    "n_proteins": 10,
+    "protein_median_diff": -0.017,
+    "protein_wilcoxon_p": 0.76953125
+   },
+   "rim": {
+    "n": 11,
+    "median_assembly": 0.122,
+    "median_single": -0.002,
+    "median_diff": 0.047,
+    "mean_diff": 0.068,
+    "wilcoxon_p": 0.1474609375,
+    "pairs": {
+     "AMIE_PSEAE_Wrenbeck_2017": [
+      0.333,
+      0.307
+     ],
+     "CBS_HUMAN_Sun_2020": [
+      0.122,
+      0.125
+     ],
+     "I6TAH8_I68A0_Doud_2015": [
+      0.44,
+      0.052
+     ],
+     "CCDB_ECOLI_Tripathi_2016": [
+      -0.147,
+      -0.218
+     ],
+     "MTHR_HUMAN_Weile_2021": [
+      0.018,
+      -0.123
+     ],
+     "CCDB_ECOLI_Adkar_2012": [
+      -0.633,
+      -0.625
+     ],
+     "MET_HUMAN_Estevam_2023": [
+      0.221,
+      -0.002
+     ],
+     "CASP3_HUMAN_Roychowdhury_2020": [
+      0.41,
+      0.363
+     ],
+     "CASP7_HUMAN_Roychowdhury_2020": [
+      0.198,
+      0.354
+     ],
+     "DYR_ECOLI_Nguyen_2023": [
+      -0.068,
+      -0.129
+     ],
+     "DYR_ECOLI_Thompson_2019": [
+      -0.159,
+      -0.12
+     ]
+    },
+    "n_proteins": 9,
+    "protein_median_diff": 0.031,
+    "protein_wilcoxon_p": 0.09765625
+   },
+   "surface": {
+    "n": 12,
+    "median_assembly": 0.131,
+    "median_single": 0.173,
+    "median_diff": -0.012,
+    "mean_diff": -0.015,
+    "wilcoxon_p": 0.0341796875,
+    "pairs": {
+     "AMIE_PSEAE_Wrenbeck_2017": [
+      0.349,
+      0.364
+     ],
+     "CBS_HUMAN_Sun_2020": [
+      0.129,
+      0.165
+     ],
+     "I6TAH8_I68A0_Doud_2015": [
+      0.097,
+      0.142
+     ],
+     "CCDB_ECOLI_Tripathi_2016": [
+      0.019,
+      0.016
+     ],
+     "MTHR_HUMAN_Weile_2021": [
+      0.238,
+      0.246
+     ],
+     "CCDB_ECOLI_Adkar_2012": [
+      0.069,
+      0.074
+     ],
+     "MET_HUMAN_Estevam_2023": [
+      0.098,
+      0.1
+     ],
+     "CASP3_HUMAN_Roychowdhury_2020": [
+      0.345,
+      0.332
+     ],
+     "CASP7_HUMAN_Roychowdhury_2020": [
+      0.244,
+      0.237
+     ],
+     "DYR_ECOLI_Nguyen_2023": [
+      0.132,
+      0.181
+     ],
+     "DYR_ECOLI_Thompson_2019": [
+      0.083,
+      0.099
+     ],
+     "GFP_AEQVI_Sarkisyan_2016": [
+      0.405,
+      0.429
+     ]
+    },
+    "n_proteins": 10,
+    "protein_median_diff": -0.012,
+    "protein_wilcoxon_p": 0.048828125
+   },
+   "interior": {
+    "n": 12,
+    "median_assembly": 0.218,
+    "median_single": 0.235,
+    "median_diff": -0.002,
+    "mean_diff": -0.005,
+    "wilcoxon_p": 0.6220703125,
+    "pairs": {
+     "AMIE_PSEAE_Wrenbeck_2017": [
+      0.236,
+      0.279
+     ],
+     "CBS_HUMAN_Sun_2020": [
+      0.174,
+      0.188
+     ],
+     "I6TAH8_I68A0_Doud_2015": [
+      0.148,
+      0.15
+     ],
+     "CCDB_ECOLI_Tripathi_2016": [
+      0.421,
+      0.415
+     ],
+     "MTHR_HUMAN_Weile_2021": [
+      0.142,
+      0.17
+     ],
+     "CCDB_ECOLI_Adkar_2012": [
+      0.517,
+      0.464
+     ],
+     "MET_HUMAN_Estevam_2023": [
+      0.2,
+      0.191
+     ],
+     "CASP3_HUMAN_Roychowdhury_2020": [
+      0.433,
+      0.421
+     ],
+     "CASP7_HUMAN_Roychowdhury_2020": [
+      0.33,
+      0.352
+     ],
+     "DYR_ECOLI_Nguyen_2023": [
+      0.173,
+      0.143
+     ],
+     "DYR_ECOLI_Thompson_2019": [
+      0.149,
+      0.15
+     ],
+     "GFP_AEQVI_Sarkisyan_2016": [
+      0.306,
+      0.368
+     ]
+    },
+    "n_proteins": 10,
+    "protein_median_diff": -0.008,
+    "protein_wilcoxon_p": 0.375
+   }
+  },
+  "esmif": {
+   "all": {
+    "n": 12,
+    "median_assembly": 0.414,
+    "median_single": 0.378,
+    "median_diff": 0.003,
+    "mean_diff": 0.013,
+    "wilcoxon_p": 0.46484375,
+    "pairs": {
+     "AMIE_PSEAE_Wrenbeck_2017": [
+      0.347,
+      0.41
+     ],
+     "CBS_HUMAN_Sun_2020": [
+      0.302,
+      0.334
+     ],
+     "I6TAH8_I68A0_Doud_2015": [
+      0.171,
+      0.184
+     ],
+     "CCDB_ECOLI_Tripathi_2016": [
+      0.425,
+      0.318
+     ],
+     "MTHR_HUMAN_Weile_2021": [
+      0.302,
+      0.296
+     ],
+     "CCDB_ECOLI_Adkar_2012": [
+      0.411,
+      0.313
+     ],
+     "MET_HUMAN_Estevam_2023": [
+      0.472,
+      0.473
+     ],
+     "CASP3_HUMAN_Roychowdhury_2020": [
+      0.577,
+      0.541
+     ],
+     "CASP7_HUMAN_Roychowdhury_2020": [
+      0.486,
+      0.486
+     ],
+     "DYR_ECOLI_Nguyen_2023": [
+      0.418,
+      0.401
+     ],
+     "DYR_ECOLI_Thompson_2019": [
+      0.373,
+      0.354
+     ],
+     "GFP_AEQVI_Sarkisyan_2016": [
+      0.473,
+      0.486
+     ]
+    },
+    "n_proteins": 10,
+    "protein_median_diff": -0.001,
+    "protein_wilcoxon_p": 1.0
+   },
+   "core": {
+    "n": 12,
+    "median_assembly": 0.295,
+    "median_single": 0.254,
+    "median_diff": -0.001,
+    "mean_diff": 0.016,
+    "wilcoxon_p": 0.791015625,
+    "pairs": {
+     "AMIE_PSEAE_Wrenbeck_2017": [
+      0.168,
+      0.217
+     ],
+     "CBS_HUMAN_Sun_2020": [
+      0.281,
+      0.321
+     ],
+     "I6TAH8_I68A0_Doud_2015": [
+      0.068,
+      0.007
+     ],
+     "CCDB_ECOLI_Tripathi_2016": [
+      0.432,
+      0.176
+     ],
+     "MTHR_HUMAN_Weile_2021": [
+      -0.078,
+      -0.096
+     ],
+     "CCDB_ECOLI_Adkar_2012": [
+      0.31,
+      0.177
+     ],
+     "MET_HUMAN_Estevam_2023": [
+      0.35,
+      0.369
+     ],
+     "CASP3_HUMAN_Roychowdhury_2020": [
+      0.441,
+      0.291
+     ],
+     "CASP7_HUMAN_Roychowdhury_2020": [
+      0.463,
+      0.414
+     ],
+     "DYR_ECOLI_Nguyen_2023": [
+      0.267,
+      0.435
+     ],
+     "DYR_ECOLI_Thompson_2019": [
+      0.48,
+      0.623
+     ],
+     "GFP_AEQVI_Sarkisyan_2016": [
+      0.047,
+      0.108
+     ]
+    },
+    "n_proteins": 10,
+    "protein_median_diff": -0.001,
+    "protein_wilcoxon_p": 0.76953125
+   },
+   "rim": {
+    "n": 11,
+    "median_assembly": 0.114,
+    "median_single": 0.127,
+    "median_diff": -0.013,
+    "mean_diff": 0.001,
+    "wilcoxon_p": 0.8984375,
+    "pairs": {
+     "AMIE_PSEAE_Wrenbeck_2017": [
+      0.184,
+      0.23
+     ],
+     "CBS_HUMAN_Sun_2020": [
+      0.114,
+      0.127
+     ],
+     "I6TAH8_I68A0_Doud_2015": [
+      -0.018,
+      0.015
+     ],
+     "CCDB_ECOLI_Tripathi_2016": [
+      -0.174,
+      -0.169
+     ],
+     "MTHR_HUMAN_Weile_2021": [
+      -0.108,
+      -0.018
+     ],
+     "CCDB_ECOLI_Adkar_2012": [
+      -0.522,
+      -0.429
+     ],
+     "MET_HUMAN_Estevam_2023": [
+      0.104,
+      0.158
+     ],
+     "CASP3_HUMAN_Roychowdhury_2020": [
+      0.315,
+      0.159
+     ],
+     "CASP7_HUMAN_Roychowdhury_2020": [
+      0.538,
+      0.469
+     ],
+     "DYR_ECOLI_Nguyen_2023": [
+      0.23,
+      0.13
+     ],
+     "DYR_ECOLI_Thompson_2019": [
+      0.138,
+      0.118
+     ]
+    },
+    "n_proteins": 9,
+    "protein_median_diff": -0.033,
+    "protein_wilcoxon_p": 1.0
+   },
+   "surface": {
+    "n": 12,
+    "median_assembly": 0.235,
+    "median_single": 0.225,
+    "median_diff": -0.004,
+    "mean_diff": -0.003,
+    "wilcoxon_p": 0.3095703125,
+    "pairs": {
+     "AMIE_PSEAE_Wrenbeck_2017": [
+      0.35,
+      0.357
+     ],
+     "CBS_HUMAN_Sun_2020": [
+      0.165,
+      0.182
+     ],
+     "I6TAH8_I68A0_Doud_2015": [
+      0.093,
+      0.12
+     ],
+     "CCDB_ECOLI_Tripathi_2016": [
+      0.021,
+      0.023
+     ],
+     "MTHR_HUMAN_Weile_2021": [
+      0.341,
+      0.343
+     ],
+     "CCDB_ECOLI_Adkar_2012": [
+      0.065,
+      0.076
+     ],
+     "MET_HUMAN_Estevam_2023": [
+      0.177,
+      0.182
+     ],
+     "CASP3_HUMAN_Roychowdhury_2020": [
+      0.294,
+      0.28
+     ],
+     "CASP7_HUMAN_Roychowdhury_2020": [
+      0.292,
+      0.301
+     ],
+     "DYR_ECOLI_Nguyen_2023": [
+      0.272,
+      0.268
+     ],
+     "DYR_ECOLI_Thompson_2019": [
+      0.197,
+      0.17
+     ],
+     "GFP_AEQVI_Sarkisyan_2016": [
+      0.393,
+      0.392
+     ]
+    },
+    "n_proteins": 10,
+    "protein_median_diff": -0.006,
+    "protein_wilcoxon_p": 0.275390625
+   },
+   "interior": {
+    "n": 12,
+    "median_assembly": 0.412,
+    "median_single": 0.383,
+    "median_diff": 0.007,
+    "mean_diff": 0.008,
+    "wilcoxon_p": 0.26611328125,
+    "pairs": {
+     "AMIE_PSEAE_Wrenbeck_2017": [
+      0.308,
+      0.301
+     ],
+     "CBS_HUMAN_Sun_2020": [
+      0.301,
+      0.341
+     ],
+     "I6TAH8_I68A0_Doud_2015": [
+      0.156,
+      0.174
+     ],
+     "CCDB_ECOLI_Tripathi_2016": [
+      0.491,
+      0.443
+     ],
+     "MTHR_HUMAN_Weile_2021": [
+      0.283,
+      0.259
+     ],
+     "CCDB_ECOLI_Adkar_2012": [
+      0.413,
+      0.36
+     ],
+     "MET_HUMAN_Estevam_2023": [
+      0.424,
+      0.42
+     ],
+     "CASP3_HUMAN_Roychowdhury_2020": [
+      0.579,
+      0.567
+     ],
+     "CASP7_HUMAN_Roychowdhury_2020": [
+      0.411,
+      0.414
+     ],
+     "DYR_ECOLI_Nguyen_2023": [
+      0.424,
+      0.407
+     ],
+     "DYR_ECOLI_Thompson_2019": [
+      0.323,
+      0.317
+     ],
+     "GFP_AEQVI_Sarkisyan_2016": [
+      0.437,
+      0.445
+     ]
+    },
+    "n_proteins": 10,
+    "protein_median_diff": 0.006,
+    "protein_wilcoxon_p": 0.556640625
+   }
+  }
+ }
+}

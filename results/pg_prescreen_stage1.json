@@ -1,0 +1,937 @@
+{
+ "resolved": [
+  {
+   "raw": "A0A140D2T1_ZIKV",
+   "accession": "A0A140D2T1",
+   "name": "A0A140D2T1_ZIKV"
+  },
+  {
+   "raw": "A0A192B1T2_9HIV1",
+   "accession": "A0A192B1T2",
+   "name": "A0A192B1T2_HV1"
+  },
+  {
+   "raw": "A0A1I9GEU1_NEIME",
+   "accession": "A0A1I9GEU1",
+   "name": "A0A1I9GEU1_NEIME"
+  },
+  {
+   "raw": "A0A247D711_LISMN",
+   "accession": "A0A247D711",
+   "name": "A0A247D711_LISMN"
+  },
+  {
+   "raw": "A0A2Z5U3Z0_9INFA",
+   "accession": "A0A2Z5U3Z0",
+   "name": "A0A2Z5U3Z0_9INFA"
+  },
+  {
+   "raw": "A4D664_9INFA",
+   "accession": "A4D664",
+   "name": "A4D664_9INFA"
+  },
+  {
+   "raw": "A4GRB6_PSEAI",
+   "accession": "A4GRB6",
+   "name": "A4GRB6_PSEAI"
+  },
+  {
+   "raw": "A4_HUMAN",
+   "accession": "P05067",
+   "name": "A4_HUMAN"
+  },
+  {
+   "raw": "AACC1_PSEAI",
+   "accession": "P23181",
+   "name": "AACC1_PSEAI"
+  },
+  {
+   "raw": "ACE2_HUMAN",
+   "accession": "Q9BYF1",
+   "name": "ACE2_HUMAN"
+  },
+  {
+   "raw": "ADRB2_HUMAN",
+   "accession": "P07550",
+   "name": "ADRB2_HUMAN"
+  },
+  {
+   "raw": "AICDA_HUMAN",
+   "accession": "Q9GZX7",
+   "name": "AICDA_HUMAN"
+  },
+  {
+   "raw": "AMFR_HUMAN",
+   "accession": "Q9UKV5",
+   "name": "AMFR_HUMAN"
+  },
+  {
+   "raw": "AMIE_PSEAE",
+   "accession": "P11436",
+   "name": "AMIE_PSEAE"
+  },
+  {
+   "raw": "ANCSZ",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "ARGR_ECOLI",
+   "accession": "P0A6D0",
+   "name": "ARGR_ECOLI"
+  },
+  {
+   "raw": "B2L11_HUMAN",
+   "accession": "O43521",
+   "name": "B2L11_HUMAN"
+  },
+  {
+   "raw": "BBC1_YEAST",
+   "accession": "P47068",
+   "name": "BBC1_YEAST"
+  },
+  {
+   "raw": "BCHB_CHLTE",
+   "accession": "Q9F715",
+   "name": "BCHB_CHLTE"
+  },
+  {
+   "raw": "BLAT_ECOLX",
+   "accession": "P62593",
+   "name": "BLAT_ECOLX"
+  },
+  {
+   "raw": "BRCA1_HUMAN",
+   "accession": "P38398",
+   "name": "BRCA1_HUMAN"
+  },
+  {
+   "raw": "BRCA2_HUMAN",
+   "accession": "P51587",
+   "name": "BRCA2_HUMAN"
+  },
+  {
+   "raw": "C6KNH7_9INFA",
+   "accession": "C6KNH7",
+   "name": "C6KNH7_9INFA"
+  },
+  {
+   "raw": "CALM1_HUMAN",
+   "accession": "P0DP23",
+   "name": "CALM1_HUMAN"
+  },
+  {
+   "raw": "CAPSD_AAV2S",
+   "accession": "P03135",
+   "name": "CAPSD_AAV2S"
+  },
+  {
+   "raw": "CAR11_HUMAN",
+   "accession": "Q9BXL7",
+   "name": "CAR11_HUMAN"
+  },
+  {
+   "raw": "CAS9_STRP1",
+   "accession": "Q99ZW2",
+   "name": "CAS9_STRP1"
+  },
+  {
+   "raw": "CASP3_HUMAN",
+   "accession": "P42574",
+   "name": "CASP3_HUMAN"
+  },
+  {
+   "raw": "CASP7_HUMAN",
+   "accession": "P55210",
+   "name": "CASP7_HUMAN"
+  },
+  {
+   "raw": "CATR_CHLRE",
+   "accession": "P05434",
+   "name": "CATR_CHLRE"
+  },
+  {
+   "raw": "CBPA2_HUMAN",
+   "accession": "P48052",
+   "name": "CBPA2_HUMAN"
+  },
+  {
+   "raw": "CBS_HUMAN",
+   "accession": "P35520",
+   "name": "CBS_HUMAN"
+  },
+  {
+   "raw": "CBX4_HUMAN",
+   "accession": "O00257",
+   "name": "CBX4_HUMAN"
+  },
+  {
+   "raw": "CCDB_ECOLI",
+   "accession": "P62554",
+   "name": "CCDB_ECOLI"
+  },
+  {
+   "raw": "CCR5_HUMAN",
+   "accession": "P51681",
+   "name": "CCR5_HUMAN"
+  },
+  {
+   "raw": "CD19_HUMAN",
+   "accession": "P15391",
+   "name": "CD19_HUMAN"
+  },
+  {
+   "raw": "CP2C9_HUMAN",
+   "accession": "P11712",
+   "name": "CP2C9_HUMAN"
+  },
+  {
+   "raw": "CSN4_MOUSE",
+   "accession": "O88544",
+   "name": "CSN4_MOUSE"
+  },
+  {
+   "raw": "CUE1_YEAST",
+   "accession": "P38428",
+   "name": "CUE1_YEAST"
+  },
+  {
+   "raw": "D7PM05_CLYGR",
+   "accession": "D7PM05",
+   "name": "D7PM05_CLYGR"
+  },
+  {
+   "raw": "DLG4_HUMAN",
+   "accession": "P78352",
+   "name": "DLG4_HUMAN"
+  },
+  {
+   "raw": "DLG4_RAT",
+   "accession": "P31016",
+   "name": "DLG4_RAT"
+  },
+  {
+   "raw": "DN7A_SACS2",
+   "accession": "P61991",
+   "name": "DN7A_SACS2"
+  },
+  {
+   "raw": "DNJA1_HUMAN",
+   "accession": "P31689",
+   "name": "DNJA1_HUMAN"
+  },
+  {
+   "raw": "DOCK1_MOUSE",
+   "accession": "Q8BUR4",
+   "name": "DOCK1_MOUSE"
+  },
+  {
+   "raw": "DYR_ECOLI",
+   "accession": "P0ABQ4",
+   "name": "DYR_ECOLI"
+  },
+  {
+   "raw": "ENVZ_ECOLI",
+   "accession": "P0AEJ4",
+   "name": "ENVZ_ECOLI"
+  },
+  {
+   "raw": "ENV_HV1B9",
+   "accession": "Q73372",
+   "name": "ENV_HV1B9"
+  },
+  {
+   "raw": "ENV_HV1BR",
+   "accession": "P03377",
+   "name": "ENV_HV1BR"
+  },
+  {
+   "raw": "EPHB2_HUMAN",
+   "accession": "P29323",
+   "name": "EPHB2_HUMAN"
+  },
+  {
+   "raw": "ERBB2_HUMAN",
+   "accession": "P04626",
+   "name": "ERBB2_HUMAN"
+  },
+  {
+   "raw": "ESTA_BACSU",
+   "accession": "P37957",
+   "name": "ESTA_BACSU"
+  },
+  {
+   "raw": "F7YBW8_MESOW",
+   "accession": "F7YBW8",
+   "name": "F7YBW8_MESOW"
+  },
+  {
+   "raw": "FECA_ECOLI",
+   "accession": "P13036",
+   "name": "FECA_ECOLI"
+  },
+  {
+   "raw": "FKBP3_HUMAN",
+   "accession": "Q00688",
+   "name": "FKBP3_HUMAN"
+  },
+  {
+   "raw": "GAL4_YEAST",
+   "accession": "P04386",
+   "name": "GAL4_YEAST"
+  },
+  {
+   "raw": "GCN4_YEAST",
+   "accession": "P03069",
+   "name": "GCN4_YEAST"
+  },
+  {
+   "raw": "GDIA_HUMAN",
+   "accession": "P31150",
+   "name": "GDIA_HUMAN"
+  },
+  {
+   "raw": "GFP_AEQVI",
+   "accession": "P42212",
+   "name": "GFP_AEQVI"
+  },
+  {
+   "raw": "GLPA_HUMAN",
+   "accession": "P02724",
+   "name": "GLPA_HUMAN"
+  },
+  {
+   "raw": "GRB2_HUMAN",
+   "accession": "P62993",
+   "name": "GRB2_HUMAN"
+  },
+  {
+   "raw": "HCP_LAMBD",
+   "accession": "P68660",
+   "name": "HCP_LAMBD"
+  },
+  {
+   "raw": "HECD1_HUMAN",
+   "accession": "Q9ULT8",
+   "name": "HECD1_HUMAN"
+  },
+  {
+   "raw": "HEM3_HUMAN",
+   "accession": "P08397",
+   "name": "HEM3_HUMAN"
+  },
+  {
+   "raw": "HIS7_YEAST",
+   "accession": "P06633",
+   "name": "HIS7_YEAST"
+  },
+  {
+   "raw": "HMDH_HUMAN",
+   "accession": "P04035",
+   "name": "HMDH_HUMAN"
+  },
+  {
+   "raw": "HSP82_YEAST",
+   "accession": "P02829",
+   "name": "HSP82_YEAST"
+  },
+  {
+   "raw": "HXK4_HUMAN",
+   "accession": "P35557",
+   "name": "HXK4_HUMAN"
+  },
+  {
+   "raw": "I6TAH8_I68A0",
+   "accession": "I6TAH8",
+   "name": "I6TAH8_I68A0"
+  },
+  {
+   "raw": "IF1_ECOLI",
+   "accession": "P69222",
+   "name": "IF1_ECOLI"
+  },
+  {
+   "raw": "ILF3_HUMAN",
+   "accession": "Q12906",
+   "name": "ILF3_HUMAN"
+  },
+  {
+   "raw": "ISDH_STAAW",
+   "accession": "Q8NW39",
+   "name": "ISDH_STAAW"
+  },
+  {
+   "raw": "KCNE1_HUMAN",
+   "accession": "P15382",
+   "name": "KCNE1_HUMAN"
+  },
+  {
+   "raw": "KCNH2_HUMAN",
+   "accession": "Q12809",
+   "name": "KCNH2_HUMAN"
+  },
+  {
+   "raw": "KCNJ2_MOUSE",
+   "accession": "P35561",
+   "name": "KCNJ2_MOUSE"
+  },
+  {
+   "raw": "KKA2_KLEPN",
+   "accession": "P00552",
+   "name": "KKA2_KLEPN"
+  },
+  {
+   "raw": "LGK_LIPST",
+   "accession": "B3VI55",
+   "name": "LGK_LIPST"
+  },
+  {
+   "raw": "LYAM1_HUMAN",
+   "accession": "P14151",
+   "name": "LYAM1_HUMAN"
+  },
+  {
+   "raw": "MAFG_MOUSE",
+   "accession": "O54790",
+   "name": "MAFG_MOUSE"
+  },
+  {
+   "raw": "MBD11_ARATH",
+   "accession": "Q9LW00",
+   "name": "MBD11_ARATH"
+  },
+  {
+   "raw": "MET_HUMAN",
+   "accession": "P08581",
+   "name": "MET_HUMAN"
+  },
+  {
+   "raw": "MK01_HUMAN",
+   "accession": "P28482",
+   "name": "MK01_HUMAN"
+  },
+  {
+   "raw": "MLAC_ECOLI",
+   "accession": "P0ADV7",
+   "name": "MLAC_ECOLI"
+  },
+  {
+   "raw": "MSH2_HUMAN",
+   "accession": "P43246",
+   "name": "MSH2_HUMAN"
+  },
+  {
+   "raw": "MTH3_HAEAE",
+   "accession": "P20589",
+   "name": "MTH3_HAEAE"
+  },
+  {
+   "raw": "MTHR_HUMAN",
+   "accession": "P42898",
+   "name": "MTHR_HUMAN"
+  },
+  {
+   "raw": "MYO3_YEAST",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "NCAP_I34A1",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "NKX31_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "NPC1_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "NRAM_I33A0",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "NUD15_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "NUSA_ECOLI",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "NUSG_MYCTU",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "OBSCN_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "ODP2_GEOSE",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "OPSD_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "OTC_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "OTU7A_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "OXDA_RHOTO",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "P53_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "P84126_THETH",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "PABP_YEAST",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "PAI1_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "PA_I34A1",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "PHOT_CHLRE",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "PIN1_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "PITX2_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "PKN1_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "POLG_CXB3N",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "POLG_DEN26",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "POLG_HCVJF",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "POLG_PESV",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "PPARG_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "PPM1D_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "PR40A_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "PRKN_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "PSAE_PICP2",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "PTEN_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "Q2N0S5_9HIV1",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "Q53Z42_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "Q59976_STRSQ",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "Q6WV12_9MAXI",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "Q837P4_ENTFA",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "Q837P5_ENTFA",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "Q8WTC7_9CNID",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "R1AB_SARS2",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "RAD_ANTMA",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "RAF1_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "RASH_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "RASK_HUMAN",
+   "accession": "C0HAH5",
+   "name": "C0HAH5_SALSA"
+  },
+  {
+   "raw": "RBP1_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "RCD1_ARATH",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "RCRO_LAMBD",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "RD23A_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "RDRP_I33A0",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "REV_HV1H2",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "RFAH_ECOLI",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "RL20_AQUAE",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "RL40A_YEAST",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "RNC_ECOLI",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "RPC1_BP434",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "RPC1_LAMBD",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "RS15_GEOSE",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "S22A1_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "SAV1_MOUSE",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "SBI_STAAM",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "SC6A4_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "SCIN_STAAR",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "SCN5A_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "SDA_BACSU",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "SERC_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "SHOC2_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "SOX30_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "SPA_STAAU",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "SPG1_STRSG",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "SPG2_STRSG",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "SPIKE_SARS2",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "SPTN1_CHICK",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "SQSTM_MOUSE",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "SR43C_ARATH",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "SRBS1_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "SRC_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "SUMO1_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "SYUA_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "TADBP_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "TAT_HV1BR",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "TCRG1_MOUSE",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "THO1_YEAST",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "TNKS2_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "TPK1_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "TPMT_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "TPOR_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "TRPC_SACS2",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "TRPC_THEMA",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "UBC9_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "UBE4B_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "UBE4B_MOUSE",
+   "accession": "Q9VK44",
+   "name": "Q9VK44_DROME"
+  },
+  {
+   "raw": "UBR5_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "VG08_BPP22",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "VILI_CHICK",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "VKOR1_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "VRPI_BPT7",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "YAIA_ECOLI",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "YAP1_HUMAN",
+   "accession": null,
+   "name": null
+  },
+  {
+   "raw": "YNZC_BACSU",
+   "accession": null,
+   "name": null
+  }
+ ],
+ "assays": 217,
+ "assays_homo": 39,
+ "single_mutants_homo": 157786
+}

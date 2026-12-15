@@ -1,0 +1,25 @@
+pdb	title	method	resolution	deposit_date	release_date	n_protein_entities	n_rna_entities	n_dna_entities	n_nucleic_entities	polymer_types	entity_descriptions
+7XT2	Crystal structure of TRIM72	X-ray	3.0	2022-05-15	2023-03-29	1	0	0	0	Protein	Tripartite motif-containing protein 72
+8AMR	Coiled-coil domain of human TRIM3	X-ray	3.8	2022-08-04	2023-11-15	1	0	0	0	Protein	Tripartite motif-containing protein 3
+8E9Q	Crystal structure of E. coli aspartate aminotransferase mutant HEX bound to maleic acid at 278 K	X-ray	1.8	2022-08-26	2022-10-05	1	0	0	0	Protein	Aspartate aminotransferase
+4G85	Crystal structure of human HisRS	X-ray	3.11	2012-07-21	2012-09-26	1	0	0	0	Protein	Histidine-tRNA ligase, cytoplasmic
+9L64	A novel allosteric covalent inhibitory site of fucosyltransferase 8 revealed by crystal structures	X-ray	2.49	2024-12-24	2026-01-07	1	0	0	0	Protein	Alpha-(1,6)-fucosyltransferase
+6POA	Structure of human neuronal nitric oxide synthase R354A/G357D mutant heme domain in complex with 7-(3-(Aminomethyl)-4-(pyridin-3-ylmethoxy)phenyl)-4-methylquinolin-2-amine	X-ray	1.809	2019-07-03	2020-04-29	1	0	0	0	Protein	Nitric oxide synthase, brain
+4GU1	Crystal structure of LSD2	X-ray	2.939	2012-08-29	2013-01-16	1	0	0	0	Protein	Lysine-specific histone demethylase 1B
+5VR6	Structure of Human Sts-1 histidine phosphatase domain with sulfate bound	X-ray	1.87	2017-05-10	2017-08-16	1	0	0	0	Protein	Ubiquitin-associated and SH3 domain-containing protein B
+2ONI	Catalytic Domain of the Human NEDD4-like E3 Ligase	X-ray	2.2	2007-01-24	2007-04-17	1	0	0	0	Protein	E3 ubiquitin-protein ligase NEDD4-like protein
+9KJT	The cryo-EM structure of human PNPase in the closed conformation	EM	3.84	2024-11-12	2025-03-12	1	0	0	0	Protein	Polyribonucleotide nucleotidyltransferase 1, mitochondrial
+1D5F	STRUCTURE OF E6AP: INSIGHTS INTO UBIQUITINATION PATHWAY	X-ray	2.8	1999-10-07	1999-11-17	1	0	0	0	Protein	E6AP HECT CATALYTIC DOMAIN, E3 LIGASE
+1C4T	CATALYTIC DOMAIN FROM TRIMERIC DIHYDROLIPOAMIDE SUCCINYLTRANSFERASE	X-ray	3.0	1999-09-22	2000-02-18	1	0	0	0	Protein	PROTEIN (DIHYDROLIPOAMIDE SUCCINYLTRANSFERASE)
+1YVS	Trimeric domain swapped barnase	X-ray	2.2	1998-12-10	1999-02-02	1	0	0	0	Protein	BARNASE
+1B47	STRUCTURE OF THE N-TERMINAL DOMAIN OF CBL IN COMPLEX WITH ITS BINDING SITE IN ZAP-70	X-ray	2.2	1999-01-06	1999-04-27	1	0	0	0	Protein	CBL
+3SB5	Zn-mediated Trimer of T4 Lysozyme R125C/E128C by Synthetic Symmetrization	X-ray	2.46	2011-06-03	2011-09-21	1	0	0	0	Protein	Lysozyme
+1SND	STAPHYLOCOCCAL NUCLEASE DIMER CONTAINING A DELETION OF RESIDUES 114-119 COMPLEXED WITH CALCIUM CHLORIDE AND THE COMPETITIVE INHIBITOR DEOXYTHYMIDINE-3',5'-DIPHOSPHATE	X-ray	1.84	1996-08-23	1997-04-21	1	0	0	0	Protein	STAPHYLOCOCCAL NUCLEASE DIMER
+7A20	Azobenzene-Based Inhibitors for Tryptophan Synthase	X-ray	2.5	2020-08-14	2020-11-04	1	0	0	0	Protein	Tryptophan synthase alpha chain,Tryptophan synthase beta chain
+7K0V	Crystal structure of bRaf in complex with inhibitor GNE-0749	X-ray	1.93	2020-09-06	2021-05-26	1	0	0	0	Protein	Non-specific serine/threonine protein kinase
+4M3L	Crystal Structure of the coiled coil domain of MuRF1	X-ray	2.1	2013-08-06	2014-03-26	1	0	0	0	Protein	E3 ubiquitin-protein ligase TRIM63
+4UY9	Structure of MLK1 kinase domain with leucine zipper 1	X-ray	2.81	2014-08-29	2015-09-30	1	0	0	0	Protein	MITOGEN-ACTIVATED PROTEIN KINASE KINASE KINASE 9
+3V5J	Crystal Structure of Interleukin-2 Inducible T-cell Kinase Itk Catalytic Domain with Thienopyrazolylindole Inhibitor 090	X-ray	2.59	2011-12-16	2012-05-02	1	0	0	0	Protein	Tyrosine-protein kinase ITK/TSK
+1ZBH	3'-end specific recognition of histone mRNA stem-loop by 3'-exonuclease	X-ray	3.0	2005-04-08	2006-09-26	1	1	0	1	Protein;RNA	3'-5' exonuclease ERI1 | 5'-R(*CP*CP*GP*GP*CP*UP*CP*UP*UP*UP*UP*CP*AP*GP*AP*GP*CP*CP*GP*G)-3'
+1XKL	Crystal Structure of Salicylic Acid-binding Protein 2 (SABP2) from Nicotiana tabacum, NESG Target AR2241	X-ray	2.0	2004-09-29	2004-11-30	1	0	0	0	Protein	salicylic acid-binding protein 2
+3ZQS	Human FANCL central domain	X-ray	2.0	2011-06-10	2011-07-20	1	0	0	0	Protein	E3 UBIQUITIN-PROTEIN LIGASE FANCL

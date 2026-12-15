@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Third-party dumps, model weights, and local tools
+data/raw/
+data/cache/
+data/af3/
+data/foldx/
+data/tmp/
+external/
+weights/
+
+# Local build products and previews
+figures_preview/
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db

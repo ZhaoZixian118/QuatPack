@@ -1,0 +1,51 @@
+{
+ "n": 24,
+ "n_pre_af3_cutoff": 19,
+ "cutoff": "2021-09-30",
+ "n_cryoem": 1,
+ "n_rna_complex": 1,
+ "n_dna_complex": 0,
+ "chain2": {
+  "n": 9,
+  "success": 7
+ },
+ "chain3": {
+  "n": 6,
+  "success": 1
+ },
+ "chain4": {
+  "n": 9,
+  "success": 0
+ },
+ "spearman_iptm_nchains": -0.4729412124277345,
+ "partial_spearman_iptm_success_given_nchains": 0.5945624558743157,
+ "auc_boot": {
+  "auc": 0.9453125,
+  "ci95": [
+   0.8319327731092437,
+   1.0
+  ],
+  "n_boot": 9999
+ },
+ "tau_boot": {
+  "tau": 0.47,
+  "ci95": [
+   0.47,
+   0.65
+  ]
+ },
+ "spearman_p": {
+  "recovery": 2.5094352507986397e-06,
+  "irmsd": 0.0012067497168464412
+ },
+ "sensitivity_drop4": {
+  "n": 20,
+  "success": 8,
+  "spearman_iptm_recovery": 0.8288895512703616,
+  "chain_counts": {
+   "2": 9,
+   "3": 5,
+   "4": 6
+  }
+ }
+}

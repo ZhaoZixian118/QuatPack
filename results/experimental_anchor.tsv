@@ -1,0 +1,75 @@
+pdb	compartment	model	predicted_assembly	predicted_single	measured_ddg	measured_dtm
+1V7Y	surface	proteinmpnn	-5.4926	-5.4731		-6.4
+1V7Y	interior	proteinmpnn	-5.1366	-5.1495		-7.6
+1V7Y	interior	proteinmpnn	0.4458	0.3675		7.6
+1V7Y	interior	proteinmpnn	2.992	3.582		7.6
+1V7Y	interior	proteinmpnn	0.0544	-0.0539		3.7
+1V7Y	interior	proteinmpnn	-1.3862	-1.0537		2.3
+1V7Y	interior	proteinmpnn	2.7705	3.0586		1.9
+1V7Y	interface_core	proteinmpnn	-2.4146	-2.1836		1.4
+1V7Y	interface_core	proteinmpnn	-0.2741	0.144		0.8
+1V7Y	interior	proteinmpnn	-0.5066	0.7881		0.8
+1V7Y	interior	proteinmpnn	-0.3126	-0.1061		-1.6
+1V7Y	interior	proteinmpnn	-0.2553	-0.9936	-0.33999999999999997	-1.8
+1V7Y	interior	proteinmpnn	-2.4184	-2.4977		-2.3
+1V7Y	interface_rim	proteinmpnn	-0.2168	-0.9117		-2.7
+1V7Y	surface	proteinmpnn	-3.3587	-3.1154		-3.1
+1V7Y	interior	proteinmpnn	-5.6146	-5.6164		-3.3
+1V7Y	surface	proteinmpnn	-5.5842	-5.2642		-3.3
+1V7Y	surface	proteinmpnn	-5.5178	-4.6129		-4.3
+1V7Y	interior	proteinmpnn	-5.5086	-5.4884		-4.3
+1V7Y	interior	proteinmpnn	-3.7413	-3.5504		-4.5
+1V7Y	surface	proteinmpnn	-5.303	-5.2718		-4.6
+1V7Y	surface	proteinmpnn	-4.295	-4.1816		-5.1
+1V7Y	interior	proteinmpnn	-2.7247	-2.7		-5.2
+1V7Y	interior	proteinmpnn	1.2327	0.6806	1.315	
+1V7Y	interior	proteinmpnn	0.4114	-0.5255	0.59	
+1V7Y	interior	proteinmpnn	-1.2568	-1.3805		-4.4
+1V7Y	interior	proteinmpnn	-2.5199	-2.6011		-4.8
+1V7Y	interior	proteinmpnn	-0.6521	-0.7334	0.69	-1.7
+1V7Y	interior	proteinmpnn	1.2714	0.989		-4.4
+1V7Y	interior	proteinmpnn	-5.307	-5.2903		-8.5
+1V7Y	interior	proteinmpnn	-3.7253	-3.6762		-4.3
+1V7Y	interior	proteinmpnn	-3.9185	-3.9057		-4.2
+1V7Y	interior	proteinmpnn	-2.6559	-2.7381		-8.2
+1V7Y	interior	proteinmpnn	-0.4852	-0.6286	1.03	-2.9
+1V7Y	interior	proteinmpnn	1.5352	1.3333	1.12	-3.3
+1V7Y	surface	proteinmpnn	-2.8775	-2.8	0.915	-2.6
+1V7Y	surface	proteinmpnn	-4.2018	-4.1538	0.69	-2.3
+1V7Y	interior	proteinmpnn	-5.1797	-5.15	1.8	-6.3
+1V7Y	interior	proteinmpnn	-3.9583	-3.9676	1.64	-6.7
+1V7Y	interior	proteinmpnn	1.0845	1.1538		-1.5
+1V7Y	interior	proteinmpnn	-2.7938	-1.0713	-0.1	0.2
+1V7Y	interior	proteinmpnn	-2.8757	-1.5752	-0.4	1.8
+1V7Y	interior	proteinmpnn	2.5985	1.276	-2.75	
+1V7Y	interior	proteinmpnn	0.4909	-1.062	-1.01	
+1V7Y	interior	proteinmpnn	0.6878	-0.0707	-0.0	
+1V7Y	surface	proteinmpnn	-5.558	-5.5452	1.6	
+1V7Y	surface	proteinmpnn	-5.4172	-5.4429	1.935	
+1V7Y	interior	proteinmpnn	-5.1343	-5.0955	2.21	
+1V7Y	interior	proteinmpnn	-5.0372	-4.9975	1.495	
+1V7Y	interior	proteinmpnn	-5.331	-5.3178	2.035	
+1V7Y	interior	proteinmpnn	-5.0847	-4.588	0.64	
+1V7Y	interior	proteinmpnn	-3.984	-3.9719	2.005	
+1V7Y	interior	proteinmpnn	-2.1131	-0.4366	-0.7000000000000001	
+1V7Y	interior	proteinmpnn	-5.3416	-3.3536	-1.7	
+1V7Y	interior	proteinmpnn	-5.5694	-4.1852	-0.1	
+1V7Y	interior	proteinmpnn	-3.1737	-1.7377	0.55	
+1V7Y	interior	proteinmpnn	-1.4548	-0.4409	-0.2	
+1V7Y	interior	proteinmpnn	-0.7513	-0.2738	-0.7999999999999999	
+1V7Y	interior	proteinmpnn	-3.3575	-1.1503	1.35	
+1V7Y	interior	proteinmpnn	-4.0551	-3.0159	0.3	
+1V7Y	interior	proteinmpnn	-3.1618	-3.1925	0.6499999999999999	
+1V7Y	interior	proteinmpnn	-2.5951	-2.6669	0.9	
+1V7Y	interior	proteinmpnn	0.6886	-0.419	-0.255	
+1V7Y	interior	proteinmpnn	-0.1554	-1.6077	-0.85	
+1V7Y	interior	proteinmpnn	4.0709	2.287	-0.74	
+1V7Y	interior	proteinmpnn	-0.844	-2.0066	-0.4	
+1V7Y	interior	proteinmpnn	1.7607	0.2914	0.44	
+1V7Y	interior	proteinmpnn	1.2487	0.1475	1.0350000000000001	
+1V7Y	interior	proteinmpnn	0.1418	-0.522	-0.5	
+1V7Y	interior	proteinmpnn	-0.8189	-0.7372	-0.29500000000000004	
+1V7Y	interior	proteinmpnn	0.1415	0.1235	0.20999999999999996	
+1V7Y	interior	proteinmpnn	-0.3169	-0.4688	0.41500000000000004	
+1V7Y	interior	proteinmpnn	0.7931	-0.4866	0.060000000000000005	
+1V7Y	interior	proteinmpnn	-0.056	-1.5563	0.44	

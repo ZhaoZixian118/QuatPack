@@ -1,0 +1,25 @@
+n_index	n_copies	cluster	uniprot	pdb	assembly_id	n_interface_core	interface_area_per_copy_A2	length	name
+1	2	Q6ZMU5	Q6ZMU5	7XT2	1	111	5480.2	477	TRI72_HUMAN Tripartite motif-containing protein 72
+2	2	O75382	O75382	8AMR	1	98	4804.3	744	TRIM3_HUMAN Tripartite motif-containing protein 3
+3	2	P00509	P00509	8E9Q	1	75	3519.0	396	AAT_ECOLI Aspartate aminotransferase
+4	2	P12081	P12081	4G85	1	74	3826.4	509	HARS1_HUMAN Histidine--tRNA ligase, cytoplasmic
+5	2	Q9BYC5	Q9BYC5	9L64	1	71	3180.2	575	FUT8_HUMAN Alpha-(1,6)-fucosyltransferase
+6	2	P29475	P29475	6POA	1	64	2734.2	1434	NOS1_HUMAN Nitric oxide synthase 1
+7	2	Q8NB78	Q8NB78	4GU1	3	58	3139.0	822	KDM1B_HUMAN Lysine-specific histone demethylase 2
+8	2	Q8TF42	Q8TF42	5VR6	1	46	2501.3	649	UBS3B_HUMAN Ubiquitin-associated and SH3 domain-containing protein B
+9	2	Q96PU5	Q96PU5	2ONI	1	44	2098.9	975	NED4L_HUMAN E3 ubiquitin-protein ligase NEDD4-like
+10	3	Q8TCS8	Q8TCS8	9KJT	1	190	5534.8	783	PNPT1_HUMAN Polyribonucleotide nucleotidyltransferase 1, mitochondrial
+11	3	Q05086	Q05086	1D5F	1	75	2520.8	875	UBE3A_HUMAN Ubiquitin-protein ligase E3A
+12	3	P0AFG6	P0AFG6	1C4T	1	72	2647.4	405	ODO2_ECOLI Dihydrolipoyllysine-residue succinyltransferase component of 2-oxoglutarate dehydrogenase complex
+13	3	P00648	P00648	1YVS	1	66	2776.8	157	RNBR_BACAM Ribonuclease
+14	3	P22681	P22681	1B47	1	38	977.5	906	CBL_HUMAN E3 ubiquitin-protein ligase CBL
+15	3	P00720	P00720	3SB5	1	21	605.1	164	ENLYS_BPT4 Endolysin
+16	4	P00644	P00644	1SND	1	100	2611.8	231	NUC_STAAU Thermonuclease
+17	4	P0A877	P00929	7A20	1	93	2115.9	268	TRPA_SALTY Tryptophan synthase alpha chain
+18	4	P04049	P15056	7K0V	1	80	1987.3	766	BRAF_HUMAN Serine/threonine-protein kinase B-raf
+19	4	Q969Q1	Q969Q1	4M3L	1	79	1688.0	353	TRI63_HUMAN E3 ubiquitin-protein ligase TRIM63
+20	4	Q16584	P80192	4UY9	1	72	1567.0	1104	M3K9_HUMAN Mitogen-activated protein kinase kinase kinase 9
+21	4	Q13882	Q08881	3V5J	4	62	1532.3	620	ITK_HUMAN Tyrosine-protein kinase ITK/TSK
+22	4	Q8IV48	Q8IV48	1ZBH	1	56	1176.4	349	ERI1_HUMAN 3'-5' exoribonuclease 1
+23	4	Q6RYA0	Q6RYA0	1XKL	1	55	1163.9	260	SABP2_TOBAC Salicylic acid-binding protein 2
+24	4	Q9NW38	Q9NW38	3ZQS	1	40	1144.3	375	FANCL_HUMAN E3 ubiquitin-protein ligase FANCL

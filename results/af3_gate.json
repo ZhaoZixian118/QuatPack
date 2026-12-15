@@ -1,0 +1,12 @@
+{
+ "n": 24,
+ "n_success": 8,
+ "success_definition": "interface-core RMSD <= 4 A and core-contact recovery >= 0.5",
+ "auc": 0.9453125,
+ "youden_j": 0.875,
+ "tau_star": 0.47,
+ "tpr": 1.0,
+ "fpr": 0.125,
+ "spearman_iptm_vs_irmsd": -0.6208398102544506,
+ "spearman_iptm_vs_recovery": 0.8015032013939958
+}

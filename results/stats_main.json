@@ -1,0 +1,212 @@
+{
+ "proteinmpnn": {
+  "interface_core": {
+   "n": 98,
+   "median": -0.6414,
+   "mean": -0.6308,
+   "odds_ratio_from_median": 1.899,
+   "wilcoxon_stat": 308.0,
+   "wilcoxon_p": 6.21244741453123e-14,
+   "rank_biserial": -0.873,
+   "hodges_lehmann": -0.6514,
+   "bootstrap_ci95": [
+    -0.757,
+    -0.5354
+   ],
+   "n_negative": 87,
+   "n_positive": 7,
+   "n_near_zero": 4
+  },
+  "interface_rim": {
+   "n": 98,
+   "median": 0.0611,
+   "mean": 0.0651,
+   "odds_ratio_from_median": 1.063,
+   "wilcoxon_stat": 1982.0,
+   "wilcoxon_p": 0.11604825217839461,
+   "rank_biserial": 0.1828,
+   "hodges_lehmann": 0.0542,
+   "bootstrap_ci95": [
+    -0.0132,
+    0.1225
+   ],
+   "n_negative": 35,
+   "n_positive": 52,
+   "n_near_zero": 11
+  },
+  "interior": {
+   "n": 100,
+   "median": -0.0014,
+   "mean": -0.0154,
+   "odds_ratio_from_median": 1.001,
+   "wilcoxon_stat": 745.5,
+   "wilcoxon_p": 2.699945755849163e-07,
+   "rank_biserial": -0.6277,
+   "hodges_lehmann": -0.0027,
+   "bootstrap_ci95": [
+    -0.0023,
+    -0.0003
+   ],
+   "n_negative": 10,
+   "n_positive": 3,
+   "n_near_zero": 87
+  },
+  "surface": {
+   "n": 100,
+   "median": 0.0097,
+   "mean": 0.0219,
+   "odds_ratio_from_median": 1.01,
+   "wilcoxon_stat": 322.5,
+   "wilcoxon_p": 3.6980252016805115e-13,
+   "rank_biserial": 0.8586,
+   "hodges_lehmann": 0.0164,
+   "bootstrap_ci95": [
+    0.0038,
+    0.0168
+   ],
+   "n_negative": 1,
+   "n_positive": 17,
+   "n_near_zero": 82
+  }
+ },
+ "solublempnn": {
+  "interface_core": {
+   "n": 98,
+   "median": -0.7529,
+   "mean": -0.8296,
+   "odds_ratio_from_median": 2.123,
+   "wilcoxon_stat": 176.0,
+   "wilcoxon_p": 1.5704378681442194e-15,
+   "rank_biserial": -0.9274,
+   "hodges_lehmann": -0.8255,
+   "bootstrap_ci95": [
+    -0.9214,
+    -0.6537
+   ],
+   "n_negative": 91,
+   "n_positive": 6,
+   "n_near_zero": 1
+  },
+  "interface_rim": {
+   "n": 98,
+   "median": 0.003,
+   "mean": -0.0394,
+   "odds_ratio_from_median": 1.003,
+   "wilcoxon_stat": 2271.0,
+   "wilcoxon_p": 0.5840468956548857,
+   "rank_biserial": -0.0637,
+   "hodges_lehmann": -0.0204,
+   "bootstrap_ci95": [
+    -0.0779,
+    0.0514
+   ],
+   "n_negative": 42,
+   "n_positive": 40,
+   "n_near_zero": 16
+  },
+  "interior": {
+   "n": 100,
+   "median": -0.0005,
+   "mean": -0.0403,
+   "odds_ratio_from_median": 1.001,
+   "wilcoxon_stat": 697.5,
+   "wilcoxon_p": 4.379322375281676e-07,
+   "rank_biserial": -0.6271,
+   "hodges_lehmann": -0.0021,
+   "bootstrap_ci95": [
+    -0.0011,
+    -0.0002
+   ],
+   "n_negative": 14,
+   "n_positive": 0,
+   "n_near_zero": 86
+  },
+  "surface": {
+   "n": 100,
+   "median": 0.012,
+   "mean": 0.0135,
+   "odds_ratio_from_median": 1.012,
+   "wilcoxon_stat": 312.0,
+   "wilcoxon_p": 1.0971627409103322e-13,
+   "rank_biserial": 0.8687,
+   "hodges_lehmann": 0.0182,
+   "bootstrap_ci95": [
+    0.0062,
+    0.0177
+   ],
+   "n_negative": 1,
+   "n_positive": 19,
+   "n_near_zero": 80
+  }
+ },
+ "dd_polarity_solublempnn_minus_proteinmpnn": {
+  "interface_core": {
+   "n": 98,
+   "median": -0.1847,
+   "mean": -0.1988,
+   "odds_ratio_from_median": 1.203,
+   "wilcoxon_stat": 857.0,
+   "wilcoxon_p": 2.7272633826969967e-08,
+   "rank_biserial": -0.6467,
+   "hodges_lehmann": -0.1808,
+   "bootstrap_ci95": [
+    -0.2516,
+    -0.1202
+   ],
+   "n_negative": 67,
+   "n_positive": 21,
+   "n_near_zero": 10
+  },
+  "interface_rim": {
+   "n": 98,
+   "median": -0.103,
+   "mean": -0.1045,
+   "odds_ratio_from_median": 1.109,
+   "wilcoxon_stat": 1135.5,
+   "wilcoxon_p": 4.848977371012671e-06,
+   "rank_biserial": -0.5318,
+   "hodges_lehmann": -0.0955,
+   "bootstrap_ci95": [
+    -0.1242,
+    -0.0646
+   ],
+   "n_negative": 65,
+   "n_positive": 20,
+   "n_near_zero": 13
+  },
+  "interior": {
+   "n": 100,
+   "median": 0.0002,
+   "mean": -0.0249,
+   "odds_ratio_from_median": 1.0,
+   "wilcoxon_stat": 1676.0,
+   "wilcoxon_p": 0.13495588464162508,
+   "rank_biserial": 0.1814,
+   "hodges_lehmann": 0.0004,
+   "bootstrap_ci95": [
+    0.0,
+    0.0008
+   ],
+   "n_negative": 6,
+   "n_positive": 3,
+   "n_near_zero": 91
+  },
+  "surface": {
+   "n": 100,
+   "median": 0.0008,
+   "mean": -0.0084,
+   "odds_ratio_from_median": 1.001,
+   "wilcoxon_stat": 1845.0,
+   "wilcoxon_p": 0.07755663437392024,
+   "rank_biserial": 0.2075,
+   "hodges_lehmann": 0.0022,
+   "bootstrap_ci95": [
+    -0.0,
+    0.0034
+   ],
+   "n_negative": 5,
+   "n_positive": 3,
+   "n_near_zero": 92
+  }
+ }
+}

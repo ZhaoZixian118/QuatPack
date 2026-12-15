@@ -1,0 +1,60 @@
+{
+ "entries": 4416,
+ "skipped": {
+  "<unresolved>": 58
+ },
+ "by_model_K": {
+  "proteinmpnn": {
+   "10": {
+    "n": 736,
+    "single_iface_median": 1.0,
+    "single_charged_median": 0.0,
+    "assembly_iface_median": 0.0,
+    "assembly_charged_median": 0.0,
+    "jaccard_median": 0.3333
+   },
+   "20": {
+    "n": 736,
+    "single_iface_median": 2.0,
+    "single_charged_median": 0.0,
+    "assembly_iface_median": 0.0,
+    "assembly_charged_median": 0.0,
+    "jaccard_median": 0.339
+   },
+   "50": {
+    "n": 736,
+    "single_iface_median": 5.0,
+    "single_charged_median": 1.0,
+    "assembly_iface_median": 2.0,
+    "assembly_charged_median": 0.0,
+    "jaccard_median": 0.3553
+   }
+  },
+  "solublempnn": {
+   "10": {
+    "n": 736,
+    "single_iface_median": 1.0,
+    "single_charged_median": 0.0,
+    "assembly_iface_median": 0.0,
+    "assembly_charged_median": 0.0,
+    "jaccard_median": 0.3333
+   },
+   "20": {
+    "n": 736,
+    "single_iface_median": 2.0,
+    "single_charged_median": 0.0,
+    "assembly_iface_median": 0.0,
+    "assembly_charged_median": 0.0,
+    "jaccard_median": 0.3448
+   },
+   "50": {
+    "n": 736,
+    "single_iface_median": 6.0,
+    "single_charged_median": 1.0,
+    "assembly_iface_median": 1.0,
+    "assembly_charged_median": 0.0,
+    "jaccard_median": 0.3562
+   }
+  }
+ }
+}

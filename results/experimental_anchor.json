@@ -1,0 +1,31 @@
+{
+ "n_rows": 74,
+ "by_compartment": {
+  "interface_core": {
+   "n": 2
+  },
+  "interface_rim": {
+   "n": 1
+  },
+  "interior": {
+   "n": 61,
+   "measured_ddg": {
+    "n": 40,
+    "rho_assembly": -0.3276,
+    "p_assembly": 0.03904365887324785,
+    "rho_single": -0.3733,
+    "p_single": 0.017659203330785356
+   },
+   "measured_dtm": {
+    "n": 29,
+    "rho_assembly": 0.6178,
+    "p_assembly": 0.0003557886634465878,
+    "rho_single": 0.7003,
+    "p_single": 2.3395374637714594e-05
+   }
+  },
+  "surface": {
+   "n": 10
+  }
+ }
+}

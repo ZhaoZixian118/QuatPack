@@ -1,0 +1,173 @@
+{
+  "n_entries": 21,
+  "n_homo_pdbs": 48,
+  "n_homo_pdbs_any_biological_pair": 48,
+  "n_candidates_ge_min_cor_rim": 21,
+  "n_cor_rim_mutations_with_both_quantities": 219,
+  "n_cor_rim_sur_mutations_with_both_quantities": 240,
+  "n_cor_mutations_with_both_quantities": 170,
+  "n_rim_mutations_with_both_quantities": 49,
+  "n_rim_sur_mutations_with_both_quantities": 70,
+  "n_skempi_rows_total": 7085,
+  "n_skempi_single_mutations": 4956,
+  "n_unique_pdb_codes": 345,
+  "skempi_skip_counts": {
+    "single_mutations": 4956,
+    "skip_multi_mutant": 1973,
+    "skip_missing_affinity": 156
+  },
+  "n_mutations_with_both_quantities": 312,
+  "n_repeated_assays_merged": 74,
+  "n_pdb_in_tsv": 21,
+  "n_components_in_tsv": 17,
+  "n_pdb_after_dedup": 17,
+  "n_mutations_after_dedup": 252,
+  "n_cor_after_dedup": 132,
+  "n_rim_after_dedup": 39,
+  "n_rim_sur_after_dedup": 59,
+  "correlation_primary_deduplicated": {
+    "COR": {
+      "assembly": {
+        "n": 132,
+        "spearman_rho": -0.189508507368351,
+        "p_value": 0.02952987718838144
+      },
+      "single": {
+        "n": 132,
+        "spearman_rho": -0.19952699200145077,
+        "p_value": 0.021807654786282906
+      },
+      "assembly_full": {
+        "n": 132,
+        "spearman_rho": -0.4159314780371522,
+        "p_value": 7.054700222545044e-07
+      }
+    },
+    "RIM_SUR": {
+      "assembly": {
+        "n": 59,
+        "spearman_rho": -0.036856258239027696,
+        "p_value": 0.7816762636253701
+      },
+      "single": {
+        "n": 59,
+        "spearman_rho": 0.07909043203394842,
+        "p_value": 0.5515488367413384
+      },
+      "assembly_full": {
+        "n": 59,
+        "spearman_rho": -0.13883205918745564,
+        "p_value": 0.2943339720867917
+      }
+    },
+    "RIM": {
+      "assembly": {
+        "n": 39,
+        "spearman_rho": 0.0931362643103171,
+        "p_value": 0.5727948791233906
+      },
+      "single": {
+        "n": 39,
+        "spearman_rho": 0.11156104703257547,
+        "p_value": 0.4989476060339433
+      },
+      "assembly_full": {
+        "n": 39,
+        "spearman_rho": -0.19153675225556516,
+        "p_value": 0.2427733929033659
+      }
+    },
+    "SUR": {
+      "assembly": {
+        "n": 20,
+        "spearman_rho": -0.3852521782849092,
+        "p_value": 0.09345762891829616
+      },
+      "single": {
+        "n": 20,
+        "spearman_rho": -0.032355163410646676,
+        "p_value": 0.8922841223202939
+      },
+      "assembly_full": {
+        "n": 20,
+        "spearman_rho": 0.04138451133919923,
+        "p_value": 0.8624677680952644
+      }
+    }
+  },
+  "correlation_secondary_full": {
+    "COR": {
+      "assembly": {
+        "n": 170,
+        "spearman_rho": -0.1250623658816922,
+        "p_value": 0.10416907472023855
+      },
+      "single": {
+        "n": 170,
+        "spearman_rho": -0.13509827998429255,
+        "p_value": 0.07899761563067181
+      },
+      "assembly_full": {
+        "n": 170,
+        "spearman_rho": -0.3807174151644358,
+        "p_value": 3.0307367316722035e-07
+      }
+    },
+    "RIM_SUR": {
+      "assembly": {
+        "n": 70,
+        "spearman_rho": 0.0792846711516078,
+        "p_value": 0.5141254737953872
+      },
+      "single": {
+        "n": 70,
+        "spearman_rho": 0.18065216176764487,
+        "p_value": 0.13450438505502485
+      },
+      "assembly_full": {
+        "n": 70,
+        "spearman_rho": -0.029677069581356613,
+        "p_value": 0.807324433968368
+      }
+    },
+    "RIM": {
+      "assembly": {
+        "n": 49,
+        "spearman_rho": 0.15981222656949864,
+        "p_value": 0.2726961969234102
+      },
+      "single": {
+        "n": 49,
+        "spearman_rho": 0.17420145003456844,
+        "p_value": 0.231263732999299
+      },
+      "assembly_full": {
+        "n": 49,
+        "spearman_rho": -0.0859271358694239,
+        "p_value": 0.5571702728090773
+      }
+    },
+    "SUR": {
+      "assembly": {
+        "n": 21,
+        "spearman_rho": -0.36387272138874,
+        "p_value": 0.1049065120731226
+      },
+      "single": {
+        "n": 21,
+        "spearman_rho": -0.030539317687983538,
+        "p_value": 0.8954515290162857
+      },
+      "assembly_full": {
+        "n": 21,
+        "spearman_rho": 0.03313840855504597,
+        "p_value": 0.8866068824802855
+      }
+    }
+  },
+  "note_assembly_inputs": "assembly = target chain plus homo-oligomeric partner copies only assembly_full = full REMARK 350 biological unit (target plus nearest chains, including the heteromeric SKEMPI binding partner), added as a sensitivity analysis because every SKEMPI measured interface is heteromeric",
+  "useful_n_cor_threshold": 20,
+  "useful_n_cor_met_full": true,
+  "useful_n_cor_met_dedup": true,
+  "skipped": {}
+}

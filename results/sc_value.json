@@ -1,0 +1,16 @@
+{
+ "rows": 375,
+ "pairs": 183,
+ "sc_value": {
+  "median_paired_diff": -0.0601,
+  "mean_paired_diff": -0.0646
+ },
+ "packstat": {
+  "median_paired_diff": -0.0138,
+  "mean_paired_diff": -0.0129
+ },
+ "dSASA": {
+  "median_paired_diff": -127.1,
+  "mean_paired_diff": -197.5415
+ }
+}

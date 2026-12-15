@@ -1,0 +1,66 @@
+{
+ "n_rows": 18,
+ "AF3": {
+  "n_targets": 6,
+  "assembly_ddg": {
+   "1ZBH": 17.75,
+   "4G85": 8.52,
+   "7XT2": -24.82,
+   "8E9Q": 23.79,
+   "9KJT": -5.63,
+   "9L64": -1.46
+  },
+  "rescue": {
+   "1ZBH": -3.9000000000000004,
+   "4G85": 141.95,
+   "7XT2": 205.9,
+   "8E9Q": 75.22999999999999,
+   "9KJT": 76.11999999999999,
+   "9L64": 89.02
+  },
+  "median_rescue": 82.57
+ },
+ "crystal": {
+  "n_targets": 6,
+  "assembly_ddg": {
+   "1ZBH": 4.08,
+   "4G85": 8.55,
+   "7XT2": 40.57,
+   "8E9Q": 34.65,
+   "9KJT": 13.94,
+   "9L64": -7.62
+  }
+ },
+ "af3_minus_crystal_assembly": {
+  "1ZBH": {
+   "af3_assembly_ddg": 17.75,
+   "crystal_assembly_ddg": 4.08,
+   "difference": 13.67
+  },
+  "4G85": {
+   "af3_assembly_ddg": 8.52,
+   "crystal_assembly_ddg": 8.55,
+   "difference": -0.03
+  },
+  "7XT2": {
+   "af3_assembly_ddg": -24.82,
+   "crystal_assembly_ddg": 40.57,
+   "difference": -65.39
+  },
+  "8E9Q": {
+   "af3_assembly_ddg": 23.79,
+   "crystal_assembly_ddg": 34.65,
+   "difference": -10.86
+  },
+  "9KJT": {
+   "af3_assembly_ddg": -5.63,
+   "crystal_assembly_ddg": 13.94,
+   "difference": -19.57
+  },
+  "9L64": {
+   "af3_assembly_ddg": -1.46,
+   "crystal_assembly_ddg": -7.62,
+   "difference": 6.16
+  }
+ }
+}

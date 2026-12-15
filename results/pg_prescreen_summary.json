@@ -1,0 +1,22 @@
+{
+ "n_assays": 217,
+ "n_uniprot_ids": 178,
+ "resolved": 87,
+ "assays_with_homo_assembly": 39,
+ "assays_scored_stage2": 39,
+ "unique_proteins_stage2": 31,
+ "assays_with_core": 31,
+ "core_single_mutants": 7031,
+ "author_defined": {
+  "assays": 31,
+  "unique_proteins": 26,
+  "assays_with_core": 24,
+  "core_single_mutants": 6497
+ },
+ "verdict": "PASS (>=10 proteins and >=500 core mutations, including author-defined subset)",
+ "benchmark_subset": {
+  "assays": 14,
+  "core_single_mutants": 4225,
+  "min_coverage": 0.7
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "all": {
+  "proteinmpnn": {
+   "n_enzymes": 98,
+   "median": -0.6414,
+   "n_negative": 87,
+   "n_positive": 7
+  },
+  "solublempnn": {
+   "n_enzymes": 98,
+   "median": -0.7529,
+   "n_negative": 91,
+   "n_positive": 6
+  }
+ },
+ "drop_coverage_below_95pct": {
+  "proteinmpnn": {
+   "n_enzymes": 98,
+   "median": -0.6603,
+   "n_negative": 87,
+   "n_positive": 7
+  },
+  "solublempnn": {
+   "n_enzymes": 98,
+   "median": -0.7529,
+   "n_negative": 91,
+   "n_positive": 5
+  }
+ },
+ "author_defined_only": {
+  "proteinmpnn": {
+   "n_enzymes": 88,
+   "median": -0.6414,
+   "n_negative": 77,
+   "n_positive": 5
+  },
+  "solublempnn": {
+   "n_enzymes": 88,
+   "median": -0.763,
+   "n_negative": 84,
+   "n_positive": 4
+  }
+ }
+}

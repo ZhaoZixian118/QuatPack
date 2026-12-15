@@ -1,0 +1,10 @@
+model	n_label	k	single_excess	assembly_excess	p_str	two_sided
+ProteinMPNN	n = 736	10	0.1638	-0.2399	$3.2\times 10^{-4}$	false
+ProteinMPNN	n = 736	20	0.2265	-0.3491	$1.3\times 10^{-4}$	false
+ProteinMPNN	n = 736	50	0.6348	-0.3498	$9.2\times 10^{-8}$	false
+SolubleMPNN	n = 736	10	0.0871	-0.2596	$9.5\times 10^{-3}$	false
+SolubleMPNN	n = 736	20	0.1260	-0.3506	$1.5\times 10^{-3}$	false
+SolubleMPNN	n = 736	50	0.6333	-0.4854	$3.5\times 10^{-8}$	false
+ESM-IF1	n = 100	10	0.0000	-0.0675	$0.008^\dagger$	true
+ESM-IF1	n = 100	20	0.1280	-0.0418	$0.015^\dagger$	true
+ESM-IF1	n = 100	50	0.6522	0.2791	$8.8\times 10^{-6\dagger}$	true

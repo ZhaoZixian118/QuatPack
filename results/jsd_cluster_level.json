@@ -1,0 +1,51 @@
+{
+ "n_structures": 736,
+ "failed": 29,
+ "n_clusters": 80,
+ "by_compartment": {
+  "interface_core": {
+   "n_positions": 13791,
+   "n_structures": 715,
+   "n_enzymes": 98,
+   "n_clusters": 79,
+   "median_structure": 0.271048,
+   "median_enzyme": 0.229974,
+   "median_cluster": 0.228098,
+   "q1_cluster": 0.158177,
+   "q3_cluster": 0.364512
+  },
+  "interface_rim": {
+   "n_positions": 7920,
+   "n_structures": 722,
+   "n_enzymes": 98,
+   "n_clusters": 79,
+   "median_structure": 0.089552,
+   "median_enzyme": 0.096147,
+   "median_cluster": 0.095092,
+   "q1_cluster": 0.060667,
+   "q3_cluster": 0.17759
+  },
+  "interior": {
+   "n_positions": 113744,
+   "n_structures": 730,
+   "n_enzymes": 100,
+   "n_clusters": 80,
+   "median_structure": 6.5e-05,
+   "median_enzyme": 9e-05,
+   "median_cluster": 7.8e-05,
+   "q1_cluster": 1.8e-05,
+   "q3_cluster": 0.00048
+  },
+  "surface": {
+   "n_positions": 73685,
+   "n_structures": 735,
+   "n_enzymes": 100,
+   "n_clusters": 80,
+   "median_structure": 0.000166,
+   "median_enzyme": 0.000264,
+   "median_cluster": 0.000222,
+   "q1_cluster": 4.5e-05,
+   "q3_cluster": 0.001499
+  }
+ }
+}

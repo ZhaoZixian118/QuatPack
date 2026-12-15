@@ -1,0 +1,116 @@
+{
+ "pairs": 183,
+ "clusters": 75,
+ "energy_cluster": {
+  "dg_iam": {
+   "n_clusters": 74,
+   "median": 14.39,
+   "p": 5.674901098070682e-12
+  },
+  "rigid_sum": {
+   "n_clusters": 74,
+   "median": 14.86,
+   "p": 2.646431293793151e-12
+  },
+  "repack_residual": {
+   "n_clusters": 74,
+   "median": 0.505,
+   "p": 0.08138104207066753
+  },
+  "fa_sol_lk": {
+   "n_clusters": 74,
+   "median": 2.73,
+   "p": 0.010580906375048915
+  },
+  "fa_atr": {
+   "n_clusters": 74,
+   "median": 10.4,
+   "p": 1.1590681754230462e-11
+  },
+  "fa_rep": {
+   "n_clusters": 74,
+   "median": -2.0975,
+   "p": 2.1766755257114592e-11
+  },
+  "fa_elec": {
+   "n_clusters": 74,
+   "median": 0.695,
+   "p": 0.08619231179632908
+  },
+  "hbond": {
+   "n_clusters": 74,
+   "median": 0.775,
+   "p": 0.0010057492919067676
+  },
+  "ddg": {
+   "n_clusters": 75,
+   "median": 15.455,
+   "p": 6.137200694312909e-13
+  },
+  "dSASA_int": {
+   "n_clusters": 75,
+   "median": -123.75,
+   "p": 4.459633902335428e-07
+  },
+  "dg_per_100A2": {
+   "n_clusters": 75,
+   "median": 0.6002,
+   "p": 7.442305165454833e-12
+  },
+  "n_mutations": {
+   "n_clusters": 75,
+   "median": 5.0,
+   "p": 2.2607902859146044e-07
+  }
+ },
+ "geometry_cluster": {
+  "sc_value": {
+   "n_clusters": 75,
+   "median": -0.0658,
+   "p": 8.227119388845797e-09
+  },
+  "packstat": {
+   "n_clusters": 75,
+   "median": -0.0152,
+   "p": 0.009091475501536796
+  },
+  "dSASA": {
+   "n_clusters": 75,
+   "median": -119.85,
+   "p": 3.9920901132879797e-07
+  }
+ },
+ "n_pairs_main": 183,
+ "n_clusters_main": 75,
+ "n_pairs_decomp": 179,
+ "n_clusters_decomp": 74,
+ "n_nonzero_area": 183,
+ "state_cluster": {
+  "wt": {
+   "median": -50.71,
+   "n_clusters": 75
+  },
+  "assembly": {
+   "median": -45.49,
+   "n_clusters": 75
+  },
+  "single": {
+   "median": -31.94,
+   "n_clusters": 75
+  }
+ },
+ "absolute": {
+  "sc_value": {
+   "assembly": 0.6628,
+   "single": 0.6035
+  },
+  "packstat": {
+   "assembly": 0.599,
+   "single": 0.5884
+  },
+  "dSASA": {
+   "assembly": 1983.9,
+   "single": 1769.6
+  }
+ }
+}

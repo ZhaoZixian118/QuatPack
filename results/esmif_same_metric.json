@@ -1,0 +1,22 @@
+{
+ "residues": 20037,
+ "failed_structures": 0,
+ "by_compartment": {
+  "interface_core": {
+   "n": 1163,
+   "median_delta": 0.0972
+  },
+  "interface_rim": {
+   "n": 852,
+   "median_delta": 0.1927
+  },
+  "interior": {
+   "n": 10395,
+   "median_delta": 0.1379
+  },
+  "surface": {
+   "n": 7627,
+   "median_delta": 0.1679
+  }
+ }
+}

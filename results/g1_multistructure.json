@@ -1,0 +1,165 @@
+{
+ "proteins_with_mutations": 103,
+ "enzymes_by_threshold": {
+  "covered_any_structure": {
+   ">= 1": 54,
+   ">= 3": 54,
+   ">= 5": 54,
+   ">= 10": 53
+  },
+  "interface_core_loose": {
+   ">= 1": 41,
+   ">= 3": 38,
+   ">= 5": 37,
+   ">= 10": 35
+  },
+  "interface_core_strict": {
+   ">= 1": 21,
+   ">= 3": 18,
+   ">= 5": 18,
+   ">= 10": 17
+  }
+ },
+ "totals": {
+  "interface_core_loose": 4747,
+  "interface_core_strict": 1394,
+  "mutations_covered": 36376
+ },
+ "top_enzymes": [
+  {
+   "protein_id": 6983,
+   "uniprot": "Q12923",
+   "n_structures": 2,
+   "mutations_total": 7745,
+   "mutations_covered_any_structure": 3173,
+   "interface_core_loose": 627,
+   "interface_core_strict": 285
+  },
+  {
+   "protein_id": 8152,
+   "uniprot": "O43353",
+   "n_structures": 25,
+   "mutations_total": 1539,
+   "mutations_covered_any_structure": 1539,
+   "interface_core_loose": 456,
+   "interface_core_strict": 0
+  },
+  {
+   "protein_id": 1764,
+   "uniprot": "P12931",
+   "n_structures": 3,
+   "mutations_total": 1083,
+   "mutations_covered_any_structure": 1083,
+   "interface_core_loose": 380,
+   "interface_core_strict": 0
+  },
+  {
+   "protein_id": 1670,
+   "uniprot": "Q8TCS8",
+   "n_structures": 11,
+   "mutations_total": 1136,
+   "mutations_covered_any_structure": 1136,
+   "interface_core_loose": 340,
+   "interface_core_strict": 19
+  },
+  {
+   "protein_id": 1012,
+   "uniprot": "P08631",
+   "n_structures": 3,
+   "mutations_total": 1102,
+   "mutations_covered_any_structure": 1102,
+   "interface_core_loose": 304,
+   "interface_core_strict": 0
+  },
+  {
+   "protein_id": 1732,
+   "uniprot": "Q13882",
+   "n_structures": 1,
+   "mutations_total": 893,
+   "mutations_covered_any_structure": 893,
+   "interface_core_loose": 304,
+   "interface_core_strict": 190
+  },
+  {
+   "protein_id": 7062,
+   "uniprot": "Q8TBB1",
+   "n_structures": 2,
+   "mutations_total": 6305,
+   "mutations_covered_any_structure": 1596,
+   "interface_core_loose": 209,
+   "interface_core_strict": 95
+  },
+  {
+   "protein_id": 8186,
+   "uniprot": "P55072",
+   "n_structures": 80,
+   "mutations_total": 1539,
+   "mutations_covered_any_structure": 1539,
+   "interface_core_loose": 190,
+   "interface_core_strict": 0
+  },
+  {
+   "protein_id": 11,
+   "uniprot": "P00644",
+   "n_structures": 5,
+   "mutations_total": 566,
+   "mutations_covered_any_structure": 565,
+   "interface_core_loose": 173,
+   "interface_core_strict": 0
+  },
+  {
+   "protein_id": 5715,
+   "uniprot": "P29323",
+   "n_structures": 1,
+   "mutations_total": 1205,
+   "mutations_covered_any_structure": 1205,
+   "interface_core_loose": 166,
+   "interface_core_strict": 73
+  },
+  {
+   "protein_id": 45,
+   "uniprot": "P06241",
+   "n_structures": 2,
+   "mutations_total": 1159,
+   "mutations_covered_any_structure": 1121,
+   "interface_core_loose": 152,
+   "interface_core_strict": 0
+  },
+  {
+   "protein_id": 5,
+   "uniprot": "P61626",
+   "n_structures": 5,
+   "mutations_total": 133,
+   "mutations_covered_any_structure": 133,
+   "interface_core_loose": 126,
+   "interface_core_strict": 0
+  },
+  {
+   "protein_id": 1772,
+   "uniprot": "P06239",
+   "n_structures": 2,
+   "mutations_total": 1102,
+   "mutations_covered_any_structure": 1083,
+   "interface_core_loose": 114,
+   "interface_core_strict": 114
+  },
+  {
+   "protein_id": 7027,
+   "uniprot": "O14936",
+   "n_structures": 1,
+   "mutations_total": 1558,
+   "mutations_covered_any_structure": 1539,
+   "interface_core_loose": 114,
+   "interface_core_strict": 38
+  },
+  {
+   "protein_id": 8002,
+   "uniprot": "Q969Q1",
+   "n_structures": 2,
+   "mutations_total": 748,
+   "mutations_covered_any_structure": 748,
+   "interface_core_loose": 114,
+   "interface_core_strict": 76
+  }
+ ]
+}

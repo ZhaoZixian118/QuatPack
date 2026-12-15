@@ -1,0 +1,3 @@
+pdb	context	n_mutations	dg_wt	dg_design	ddg	recovery	dSASA_wt	dSASA_design	n_mutations_scored_pair	ddg_per_mut	dg_design_per_100A2	dg_wt_per_100A2	rel_ddg_pct_wt
+1ZBH	assembly	40	-42.33	-24.58	17.75	0.6207	1455.6	894.9	20	0.8875	-2.747	-2.908	41.93
+1ZBH	single	42	-42.33	-28.48	13.85	0.5862	1455.6	1144.2	21	0.6595	-2.489	-2.908	32.72

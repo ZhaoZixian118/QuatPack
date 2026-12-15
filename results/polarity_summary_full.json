@@ -1,0 +1,281 @@
+{
+ "npz_assemblies": 1530,
+ "residues": 1014916,
+ "entries": 5818,
+ "misses": {
+  "results/mpnn_npz/proteinmpnn_1DHI_assembly1.npz: 317 modelle": 1,
+  "results/mpnn_npz/proteinmpnn_2IW4_assembly1.npz: 615 modelle": 1,
+  "results/mpnn_npz/proteinmpnn_2Q7W_assembly1.npz: 752 modelle": 1,
+  "results/mpnn_npz/proteinmpnn_2QA3_assembly1.npz: 764 modelle": 1,
+  "results/mpnn_npz/proteinmpnn_2QB2_assembly1.npz: 762 modelle": 1,
+  "results/mpnn_npz/proteinmpnn_2QB3_assembly1.npz: 762 modelle": 1,
+  "results/mpnn_npz/proteinmpnn_2QBT_assembly1.npz: 786 modelle": 1,
+  "results/mpnn_npz/proteinmpnn_2Y43_assembly1.npz: 176 modelle": 1,
+  "results/mpnn_npz/proteinmpnn_3ODU_assembly1.npz: 921 modelle": 1,
+  "results/mpnn_npz/proteinmpnn_4LP6_assembly3.npz: 512 modelle": 1,
+  "results/mpnn_npz/proteinmpnn_4UCH_assembly1.npz: 821 modelle": 1,
+  "results/mpnn_npz/proteinmpnn_4UH5_assembly1.npz: 824 modelle": 1,
+  "results/mpnn_npz/proteinmpnn_4UH6_assembly1.npz: 821 modelle": 1,
+  "results/mpnn_npz/proteinmpnn_5ADF_assembly1.npz: 821 modelle": 1,
+  "results/mpnn_npz/proteinmpnn_5ADG_assembly1.npz: 821 modelle": 1,
+  "results/mpnn_npz/proteinmpnn_5ADI_assembly1.npz: 821 modelle": 1,
+  "results/mpnn_npz/proteinmpnn_5AR7_assembly1.npz: 556 modelle": 1,
+  "results/mpnn_npz/proteinmpnn_5FVU_assembly1.npz: 821 modelle": 1,
+  "results/mpnn_npz/proteinmpnn_5FVW_assembly1.npz: 822 modelle": 1,
+  "results/mpnn_npz/proteinmpnn_5FVX_assembly1.npz: 822 modelle": 1,
+  "results/mpnn_npz/proteinmpnn_5T4L_assembly1.npz: 790 modelle": 1,
+  "results/mpnn_npz/proteinmpnn_5TGL_assembly1.npz: 6 modelled ": 1,
+  "results/mpnn_npz/proteinmpnn_5VC8_assembly1.npz: 249 modelle": 1,
+  "results/mpnn_npz/proteinmpnn_5VWQ_assembly1.npz: 790 modelle": 1,
+  "results/mpnn_npz/proteinmpnn_5XZC_assembly2.npz: 0 modelled ": 1,
+  "results/mpnn_npz/proteinmpnn_6PFL_assembly1.npz: 306 modelle": 1,
+  "results/mpnn_npz/proteinmpnn_7LMT_assembly1.npz: 1010 modell": 1,
+  "results/mpnn_npz/proteinmpnn_7MDN_assembly1.npz: 1009 modell": 1,
+  "results/mpnn_npz/proteinmpnn_8S1C_assembly1.npz: 120 modelle": 1,
+  "results/mpnn_npz/solublempnn_1DHI_assembly1.npz: 317 modelle": 1,
+  "results/mpnn_npz/solublempnn_2IW4_assembly1.npz: 615 modelle": 1,
+  "results/mpnn_npz/solublempnn_2Q7W_assembly1.npz: 752 modelle": 1,
+  "results/mpnn_npz/solublempnn_2QA3_assembly1.npz: 764 modelle": 1,
+  "results/mpnn_npz/solublempnn_2QB2_assembly1.npz: 762 modelle": 1,
+  "results/mpnn_npz/solublempnn_2QB3_assembly1.npz: 762 modelle": 1,
+  "results/mpnn_npz/solublempnn_2QBT_assembly1.npz: 786 modelle": 1,
+  "results/mpnn_npz/solublempnn_2Y43_assembly1.npz: 176 modelle": 1,
+  "results/mpnn_npz/solublempnn_3ODU_assembly1.npz: 921 modelle": 1,
+  "results/mpnn_npz/solublempnn_4LP6_assembly3.npz: 512 modelle": 1,
+  "results/mpnn_npz/solublempnn_4UCH_assembly1.npz: 821 modelle": 1,
+  "results/mpnn_npz/solublempnn_4UH5_assembly1.npz: 824 modelle": 1,
+  "results/mpnn_npz/solublempnn_4UH6_assembly1.npz: 821 modelle": 1,
+  "results/mpnn_npz/solublempnn_5ADF_assembly1.npz: 821 modelle": 1,
+  "results/mpnn_npz/solublempnn_5ADG_assembly1.npz: 821 modelle": 1,
+  "results/mpnn_npz/solublempnn_5ADI_assembly1.npz: 821 modelle": 1,
+  "results/mpnn_npz/solublempnn_5AR7_assembly1.npz: 556 modelle": 1,
+  "results/mpnn_npz/solublempnn_5FVU_assembly1.npz: 821 modelle": 1,
+  "results/mpnn_npz/solublempnn_5FVW_assembly1.npz: 822 modelle": 1,
+  "results/mpnn_npz/solublempnn_5FVX_assembly1.npz: 822 modelle": 1,
+  "results/mpnn_npz/solublempnn_5T4L_assembly1.npz: 790 modelle": 1,
+  "results/mpnn_npz/solublempnn_5TGL_assembly1.npz: 6 modelled ": 1,
+  "results/mpnn_npz/solublempnn_5VC8_assembly1.npz: 249 modelle": 1,
+  "results/mpnn_npz/solublempnn_5VWQ_assembly1.npz: 790 modelle": 1,
+  "results/mpnn_npz/solublempnn_5XZC_assembly2.npz: 0 modelled ": 1,
+  "results/mpnn_npz/solublempnn_6PFL_assembly1.npz: 306 modelle": 1,
+  "results/mpnn_npz/solublempnn_7LMT_assembly1.npz: 1010 modell": 1,
+  "results/mpnn_npz/solublempnn_7MDN_assembly1.npz: 1009 modell": 1,
+  "results/mpnn_npz/solublempnn_8S1C_assembly1.npz: 120 modelle": 1
+ },
+ "coverage_incomplete": [
+  {
+   "model": "proteinmpnn",
+   "pdb": "2ACJ",
+   "assembly_id": "1",
+   "residues_in_pdb": 247,
+   "residues_joined": 212,
+   "fraction": 0.8583
+  },
+  {
+   "model": "proteinmpnn",
+   "pdb": "4EXM",
+   "assembly_id": "1",
+   "residues_in_pdb": 622,
+   "residues_joined": 582,
+   "fraction": 0.9357
+  },
+  {
+   "model": "proteinmpnn",
+   "pdb": "5ZKQ",
+   "assembly_id": "1",
+   "residues_in_pdb": 678,
+   "residues_joined": 558,
+   "fraction": 0.823
+  },
+  {
+   "model": "proteinmpnn",
+   "pdb": "5ZUO",
+   "assembly_id": "1",
+   "residues_in_pdb": 244,
+   "residues_joined": 204,
+   "fraction": 0.8361
+  },
+  {
+   "model": "proteinmpnn",
+   "pdb": "5ZUP",
+   "assembly_id": "1",
+   "residues_in_pdb": 247,
+   "residues_joined": 212,
+   "fraction": 0.8583
+  },
+  {
+   "model": "proteinmpnn",
+   "pdb": "6VFF",
+   "assembly_id": "1",
+   "residues_in_pdb": 818,
+   "residues_joined": 764,
+   "fraction": 0.934
+  },
+  {
+   "model": "proteinmpnn",
+   "pdb": "7A20",
+   "assembly_id": "1",
+   "residues_in_pdb": 1289,
+   "residues_joined": 1017,
+   "fraction": 0.789
+  },
+  {
+   "model": "proteinmpnn",
+   "pdb": "8E0F",
+   "assembly_id": "1",
+   "residues_in_pdb": 838,
+   "residues_joined": 768,
+   "fraction": 0.9165
+  },
+  {
+   "model": "proteinmpnn",
+   "pdb": "8E4X",
+   "assembly_id": "1",
+   "residues_in_pdb": 838,
+   "residues_joined": 768,
+   "fraction": 0.9165
+  },
+  {
+   "model": "proteinmpnn",
+   "pdb": "9D5J",
+   "assembly_id": "1",
+   "residues_in_pdb": 838,
+   "residues_joined": 768,
+   "fraction": 0.9165
+  },
+  {
+   "model": "proteinmpnn",
+   "pdb": "9D5K",
+   "assembly_id": "1",
+   "residues_in_pdb": 826,
+   "residues_joined": 768,
+   "fraction": 0.9298
+  },
+  {
+   "model": "proteinmpnn",
+   "pdb": "9OP3",
+   "assembly_id": "1",
+   "residues_in_pdb": 839,
+   "residues_joined": 768,
+   "fraction": 0.9154
+  },
+  {
+   "model": "solublempnn",
+   "pdb": "2ACJ",
+   "assembly_id": "1",
+   "residues_in_pdb": 247,
+   "residues_joined": 212,
+   "fraction": 0.8583
+  },
+  {
+   "model": "solublempnn",
+   "pdb": "4EXM",
+   "assembly_id": "1",
+   "residues_in_pdb": 622,
+   "residues_joined": 582,
+   "fraction": 0.9357
+  },
+  {
+   "model": "solublempnn",
+   "pdb": "5ZKQ",
+   "assembly_id": "1",
+   "residues_in_pdb": 678,
+   "residues_joined": 558,
+   "fraction": 0.823
+  },
+  {
+   "model": "solublempnn",
+   "pdb": "5ZUO",
+   "assembly_id": "1",
+   "residues_in_pdb": 244,
+   "residues_joined": 204,
+   "fraction": 0.8361
+  },
+  {
+   "model": "solublempnn",
+   "pdb": "5ZUP",
+   "assembly_id": "1",
+   "residues_in_pdb": 247,
+   "residues_joined": 212,
+   "fraction": 0.8583
+  },
+  {
+   "model": "solublempnn",
+   "pdb": "6VFF",
+   "assembly_id": "1",
+   "residues_in_pdb": 818,
+   "residues_joined": 764,
+   "fraction": 0.934
+  },
+  {
+   "model": "solublempnn",
+   "pdb": "7A20",
+   "assembly_id": "1",
+   "residues_in_pdb": 1289,
+   "residues_joined": 1017,
+   "fraction": 0.789
+  },
+  {
+   "model": "solublempnn",
+   "pdb": "8E0F",
+   "assembly_id": "1",
+   "residues_in_pdb": 838,
+   "residues_joined": 768,
+   "fraction": 0.9165
+  },
+  {
+   "model": "solublempnn",
+   "pdb": "8E4X",
+   "assembly_id": "1",
+   "residues_in_pdb": 838,
+   "residues_joined": 768,
+   "fraction": 0.9165
+  },
+  {
+   "model": "solublempnn",
+   "pdb": "9D5J",
+   "assembly_id": "1",
+   "residues_in_pdb": 838,
+   "residues_joined": 768,
+   "fraction": 0.9165
+  },
+  {
+   "model": "solublempnn",
+   "pdb": "9D5K",
+   "assembly_id": "1",
+   "residues_in_pdb": 826,
+   "residues_joined": 768,
+   "fraction": 0.9298
+  },
+  {
+   "model": "solublempnn",
+   "pdb": "9OP3",
+   "assembly_id": "1",
+   "residues_in_pdb": 839,
+   "residues_joined": 768,
+   "fraction": 0.9154
+  }
+ ],
+ "interface_core_sign_distribution": {
+  "proteinmpnn": {
+   "enzymes_with_data": 98,
+   "negative_lt_-0.05": 87,
+   "positive_gt_0.05": 7,
+   "near_zero": 4,
+   "median": -0.6414,
+   "mean": -0.6308,
+   "min": -2.0777,
+   "max": 2.8595
+  },
+  "solublempnn": {
+   "enzymes_with_data": 98,
+   "negative_lt_-0.05": 91,
+   "positive_gt_0.05": 6,
+   "near_zero": 1,
+   "median": -0.7529,
+   "mean": -0.8296,
+   "min": -2.5097,
+   "max": 2.4047
+  }
+ }
+}

@@ -1,0 +1,2 @@
+pdb	context	n_mutations	dg_wt	dg_design	ddg	recovery	dSASA_wt	dSASA_design	n_mutations_scored_pair	ddg_per_mut	dg_design_per_100A2	dg_wt_per_100A2	rel_ddg_pct_wt
+9KJT	assembly	234	-137.32	-123.39	13.94	0.3554	6207.3	5892.0	156	0.0893	-2.094	-2.212	10.15

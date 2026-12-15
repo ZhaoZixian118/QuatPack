@@ -1,0 +1,51 @@
+{
+ "proteins_in_primary": 103,
+ "skipped_reasons": {
+  "no_residue_matched_uniprot_aa": 86789,
+  "sequence_not_in_primary_set": 4667438,
+  "multi_substitution_mutant": 374280
+ },
+ "residue_scheme_used": {
+  "pdb_beg": 19543,
+  "res_beg": 4406
+ },
+ "primary_definition": {
+  "raw_records": 23949,
+  "unique_mutations": 23949,
+  "unique_positions": 1986,
+  "by_compartment_records": {
+   "surface": 10036,
+   "interior": 10270,
+   "interface_core": 1912,
+   "interface_rim": 1731
+  },
+  "enzymes_with_any_mapped_mutation": 45,
+  "enzymes_with_interface_core_mutation": 31
+ },
+ "strict_definition_standard_DDG_DTM": {
+  "raw_records": 1999,
+  "unique_mutations": 1999,
+  "unique_positions": 813,
+  "by_compartment_records": {
+   "surface": 649,
+   "interior": 1061,
+   "interface_core": 165,
+   "interface_rim": 124
+  },
+  "enzymes_with_any_mapped_mutation": 22,
+  "enzymes_with_interface_core_mutation": 15
+ },
+ "g1_interface_core_unique_mutations": 1912,
+ "g1_interface_core_unique_mutations_strict": 165,
+ "g1_threshold": 400,
+ "g1_pass": true,
+ "g1_by_offset_mode": {
+  "identical": {
+   "records": 23949,
+   "unique_mutations": 23949,
+   "interface_core_unique": 1912,
+   "enzymes": 45,
+   "min_offset_support": 1.0
+  }
+ }
+}

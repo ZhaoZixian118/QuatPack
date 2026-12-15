@@ -1,0 +1,137 @@
+{
+ "proteinmpnn": {
+  "full": {
+   "rho": -0.416,
+   "n": 132,
+   "ci95": [
+    -0.625,
+    -0.099
+   ],
+   "p_two_sided_boot": 0.0011997600479904018,
+   "p_is_upper_bound": false,
+   "boot_median": -0.393
+  },
+  "single": {
+   "rho": -0.199,
+   "n": 132,
+   "ci95": [
+    -0.468,
+    0.128
+   ],
+   "p_two_sided_boot": 0.2591481703659268,
+   "p_is_upper_bound": false,
+   "boot_median": -0.18
+  },
+  "homo": {
+   "rho": -0.189,
+   "n": 132,
+   "ci95": [
+    -0.447,
+    0.141
+   ],
+   "p_two_sided_boot": 0.2871425714857029,
+   "p_is_upper_bound": false,
+   "boot_median": -0.169
+  },
+  "delta_full_minus_single": {
+   "observed": -0.217,
+   "median": -0.212,
+   "ci95": [
+    -0.347,
+    -0.02
+   ],
+   "p_two_sided": 0.03439312137572485,
+   "p_is_upper_bound": false
+  }
+ },
+ "solublempnn": {
+  "full": {
+   "rho": -0.467,
+   "n": 132,
+   "ci95": [
+    -0.635,
+    -0.181
+   ],
+   "p_two_sided_boot": 0.0003999200159968006,
+   "p_is_upper_bound": true,
+   "boot_median": -0.455
+  },
+  "single": {
+   "rho": -0.238,
+   "n": 132,
+   "ci95": [
+    -0.488,
+    0.092
+   ],
+   "p_two_sided_boot": 0.21035792841431714,
+   "p_is_upper_bound": false,
+   "boot_median": -0.214
+  },
+  "homo": {
+   "rho": -0.256,
+   "n": 132,
+   "ci95": [
+    -0.496,
+    0.083
+   ],
+   "p_two_sided_boot": 0.18316336732653468,
+   "p_is_upper_bound": false,
+   "boot_median": -0.232
+  },
+  "delta_full_minus_single": {
+   "observed": -0.229,
+   "median": -0.23,
+   "ci95": [
+    -0.404,
+    -0.035
+   ],
+   "p_two_sided": 0.027994401119776045,
+   "p_is_upper_bound": false
+  }
+ },
+ "esmif": {
+  "full": {
+   "rho": -0.314,
+   "n": 132,
+   "ci95": [
+    -0.46,
+    -0.061
+   ],
+   "p_two_sided_boot": 0.011597680463907219,
+   "p_is_upper_bound": false,
+   "boot_median": -0.299
+  },
+  "single": {
+   "rho": -0.194,
+   "n": 132,
+   "ci95": [
+    -0.411,
+    0.147
+   ],
+   "p_two_sided_boot": 0.5278944211157769,
+   "p_is_upper_bound": false,
+   "boot_median": -0.176
+  },
+  "homo": {
+   "rho": -0.209,
+   "n": 132,
+   "ci95": [
+    -0.408,
+    0.1
+   ],
+   "p_two_sided_boot": 0.39592081583683264,
+   "p_is_upper_bound": false,
+   "boot_median": -0.19
+  },
+  "delta_full_minus_single": {
+   "observed": -0.12,
+   "median": -0.122,
+   "ci95": [
+    -0.392,
+    0.06
+   ],
+   "p_two_sided": 0.1875624875024995,
+   "p_is_upper_bound": false
+  }
+ }
+}

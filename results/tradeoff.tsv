@@ -1,0 +1,4 @@
+model	n_enzymes	surface_gain_median	interface_cost_median
+proteinmpnn	98	0.01	-0.6414
+solublempnn	98	0.0123	-0.7529
+solublempnn_minus_proteinmpnn	98	0.0011	-0.1847

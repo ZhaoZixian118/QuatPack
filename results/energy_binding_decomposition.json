@@ -1,0 +1,55 @@
+{
+ "rows": 358,
+ "pairs": 179,
+ "excluded_disulfide_pdbs": [
+  "2PQF",
+  "4TPT",
+  "4UY9"
+ ],
+ "terms": {
+  "fa_sol_lk": {
+   "median_paired_diff": 1.38,
+   "mean_paired_diff": 4.42
+  },
+  "fa_atr": {
+   "median_paired_diff": 9.58,
+   "mean_paired_diff": 12.99
+  },
+  "fa_rep": {
+   "median_paired_diff": -1.97,
+   "mean_paired_diff": -3.06
+  },
+  "fa_elec": {
+   "median_paired_diff": 1.34,
+   "mean_paired_diff": 2.49
+  },
+  "hbond": {
+   "median_paired_diff": 0.91,
+   "mean_paired_diff": 1.99
+  },
+  "fa_dun": {
+   "median_paired_diff": 0.0,
+   "mean_paired_diff": 0.0
+  },
+  "dslf_fa13": {
+   "median_paired_diff": 0.0,
+   "mean_paired_diff": 0.0
+  },
+  "rigid_sum": {
+   "median_paired_diff": 15.33,
+   "mean_paired_diff": 18.84
+  },
+  "repack_residual": {
+   "median_paired_diff": 0.29,
+   "mean_paired_diff": 1.03
+  },
+  "dg_iam": {
+   "median_paired_diff": 14.89,
+   "mean_paired_diff": 19.87
+  },
+  "dg_iam_full": {
+   "median_paired_diff": 15.46,
+   "mean_paired_diff": 20.65
+  }
+ }
+}
