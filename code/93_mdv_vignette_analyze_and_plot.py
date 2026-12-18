@@ -292,7 +292,7 @@ def render_table_s18_markdown(summary: Dict[str, Any]) -> str:
     """Format Table S18 in clean QuatPack SI Markdown style (updated)."""
     rows: List[str] = [
         "<!-- table: Prospective Reference-Free Tier 2/3 Case Study on Unsolved Avian Host TBK1 and Viral UL26 Protease Homodimers. | wrap:1=2.2cm,2=1.5cm,3=0.8cm,4=1.8cm,5=2.1cm,6=1.5cm,7=1.45cm,8=1.1cm,9=1.1cm | left:1 -->",
-        "| Target (Homolog Ref.) | AF3 Gate (ipTM / pLDDT / PAE) | Tier | Model | Δln(P_chg/P_hyd) Core / Rim / Ext. | Top-20 Hits (Sng → Asm) | ΔΔG_sng−asm (REU) | ΔSc (Asm − Sng) | ΔUnsat H-bonds (Asm − Sng) |",
+        "| Target (Homolog Ref.) | AF3 Gate (ipTM / pLDDT / PAE) | Tier | Model | Δln(P_chg/P_hyd) Core / Rim / Ext. | Top-20 Hits (Sng → Asm) | ΔΔG_sng−asm (REU) | ΔSc (Asm − Sng) | ΔUnsat polar atoms (Asm − Sng) |",
         "| :--- | :--- | :--- | :--- | :--- | :--- | ---: | ---: | ---: |",
     ]
     for tid in ("ggTBK1_core_dimer", "mdvUL26_protease_dimer"):
@@ -339,14 +339,30 @@ def render_table_s18_markdown(summary: Dict[str, Any]) -> str:
             parts.append(f"{dim:.2f} Å (biological dimer)")
         return " / ".join(parts) if parts else "n/a"
 
-    tbk_note = _rmsd_note(summary["targets"].get("ggTBK1_core_dimer", {}))
-    ul_note = _rmsd_note(summary["targets"].get("mdvUL26_protease_dimer", {}))
+    tbk_t = summary["targets"].get("ggTBK1_core_dimer", {})
+    ul_t = summary["targets"].get("mdvUL26_protease_dimer", {})
+    tbk_note = _rmsd_note(tbk_t)
+    ul_note = _rmsd_note(ul_t)
+    tbk_pairs = tbk_t.get("af3", {}).get("interface_pae_contact_pair_count", "n/a")
+    ul_pairs = ul_t.get("af3", {}).get("interface_pae_contact_pair_count", "n/a")
+    ul_pyro = ul_t.get("pyrosetta", {})
+    wt_u = ul_pyro.get("wt", {}).get("delta_unsatHbonds")
+    pm_u = ul_pyro.get("proteinmpnn_assembly", {}).get("delta_unsatHbonds")
+    sm_u = ul_pyro.get("solublempnn_assembly", {}).get("delta_unsatHbonds")
+    pm_s = ul_pyro.get("proteinmpnn_single", {}).get("delta_unsatHbonds")
+    sm_s = ul_pyro.get("solublempnn_single", {}).get("delta_unsatHbonds")
+    pm_d = ul_pyro.get("deltas", {}).get("proteinmpnn", {}).get("delta_unsat_asm_minus_sng")
+    sm_d = ul_pyro.get("deltas", {}).get("solublempnn", {}).get("delta_unsat_asm_minus_sng")
+    def _um(v):
+        return str(v).replace("-", "−") if v is not None else "n/a"
     rows.append("")
     rows.append(
         "**Note.** Positive ΔΔG_sng−asm = ΔG_single − ΔG_asm indicates assembly-conditioned interface stabilization; "
         "all 10 relaxed variants passed raw unweighted fa_rep < 2.0 Rosetta units per residue QC. "
-        "Interface PAE is the median over inter-chain heavy-atom contact pairs (≤ 8.0 Å). "
-        f"Cα RMSD to homolog: TBK1 {tbk_note} vs 4IM0; MDV UL26 {ul_note} vs 1AT3."
+        f"Interface PAE is the median over inter-chain heavy-atom contact pairs (≤ 8.0 Å; {tbk_pairs} pairs in TBK1, {ul_pairs} pairs in UL26). "
+        f"Cα RMSD to homolog: TBK1 {tbk_note} vs 4IM0; MDV UL26 {ul_note} vs 1AT3. "
+        f"For UL26, assembly conditioning reduces buried unsatisfied polar atoms from {wt_u} (WT) to {pm_u} (ProteinMPNN) and {sm_u} (SolubleMPNN), "
+        f"corresponding to ΔUnsat polar atoms (Asm − Sng) = {_um(pm_d)} and {_um(sm_d)} relative to single-chain designs ({pm_s} and {sm_s} buried unsatisfied polar atoms)."
     )
     return "\n".join(rows) + "\n"
 
@@ -379,8 +395,8 @@ def plot_figure_s4(summary: Dict[str, Any], out_pdf: Path, out_png: Path) -> Non
     ax_a.bar(x - w, iptms, width=w, color=COL_ASM, label="AF3 ipTM")
     ax_a.bar(x, ptms, width=w, color=COL_PMPNN, label="AF3 pTM")
     ax_a.bar(x + w, plddts, width=w, color=COL_NEUTRAL, label="Iface pLDDT / 100")
-    ax_a.axhline(0.80, color="#15803D", ls="--", lw=1.0, label="Tier 2 gate (ipTM 0.80)")
-    ax_a.axhline(0.47, color="#B91C1C", ls=":", lw=1.0, label="Tier 3 floor (ipTM 0.47)")
+    ax_a.axhline(0.80, color="#15803D", ls="--", lw=1.0, label="Tier 2 gate (0.80)")
+    ax_a.axhline(0.47, color="#B91C1C", ls=":", lw=1.0, label="Tier 3 floor (0.47)")
     for i, t in enumerate(targets):
         af3 = t["af3"]
         max_bar = max(float(af3["iptm"]), float(af3["ptm"]), float(af3["interface_plddt_median"]) / 100.0)
@@ -406,8 +422,8 @@ def plot_figure_s4(summary: Dict[str, Any], out_pdf: Path, out_png: Path) -> Non
     ax_a.set_ylim(0.0, 1.38)
     ax_a.set_ylabel("Normalized confidence")
     ax_a.set_title("(a) Reference-free AF3 Tier 2–3 gates", loc="left", fontweight="bold", fontsize=8.8)
-    ax_a.legend(frameon=False, loc="upper center", ncol=3, bbox_to_anchor=(0.5, 0.99), fontsize=6.6,
-                handlelength=1.1, columnspacing=0.7)
+    ax_a.legend(frameon=False, loc="upper center", ncol=3, bbox_to_anchor=(0.51, 0.99), fontsize=6.3,
+                handlelength=1.0, handletextpad=0.35, columnspacing=0.55)
 
     # --- Panel (b): Compartment-stratified Δln(P_chg/P_hyd) ---
     comps = ["interface_core", "interface_rim", "monomer_core", "exterior_surface"]
@@ -449,15 +465,16 @@ def plot_figure_s4(summary: Dict[str, Any], out_pdf: Path, out_png: Path) -> Non
         asm_v = [tk[k]["assembly"] for k in ks]
         off_s = (-1.5 + 2 * ti) * kw
         off_a = (-0.5 + 2 * ti) * kw
+        short_c = "TBK1" if "TBK1" in t["short_label"] else ("UL26" if "UL26" in t["short_label"] else t["short_label"].split()[0])
         ax_c.bar(
             xk + off_s, sng_v, width=kw, color=COL_SINGLE, alpha=alpha_mod,
             hatch=hatch, edgecolor="#1E293B", lw=0.5,
-            label=f"{t['short_label']} Single",
+            label=f"{short_c} Single",
         )
         ax_c.bar(
             xk + off_a, asm_v, width=kw, color=COL_ASM, alpha=alpha_mod,
             hatch=hatch, edgecolor="#1E293B", lw=0.5,
-            label=f"{t['short_label']} Assembly",
+            label=f"{short_c} Assembly",
         )
         for x_pos, val in zip(xk + off_s, sng_v):
             ax_c.text(x_pos, (val + 0.12) if val > 0 else 0.12, str(int(val)),
@@ -468,9 +485,9 @@ def plot_figure_s4(summary: Dict[str, Any], out_pdf: Path, out_png: Path) -> Non
     ax_c.set_xticks(xk)
     ax_c.set_xticklabels(["Top-10", "Top-20", "Top-50"])
     ax_c.set_ylabel("Unique interface-core sites hit")
-    ax_c.set_ylim(0.0, 6.4)
+    ax_c.set_ylim(0.0, 7.2)
     ax_c.set_title("(c) SolubleMPNN shortlist interface-core hits", loc="left", fontweight="bold", fontsize=8.5)
-    ax_c.legend(frameon=False, loc="upper left", fontsize=6.6, ncol=2, handlelength=1.1, columnspacing=0.6)
+    ax_c.legend(frameon=False, loc="upper left", fontsize=6.5, ncol=2, handlelength=1.1, columnspacing=0.8)
 
     # --- Panel (d): PyRosetta Ref2015 ΔΔG_sng−asm + Component Breakdown ---
     has_pyro = all(t.get("pyrosetta") and "deltas" in t["pyrosetta"] for t in targets)
@@ -502,11 +519,11 @@ def plot_figure_s4(summary: Dict[str, Any], out_pdf: Path, out_png: Path) -> Non
         ax_d.set_xticklabels(bar_labels)
         ax_d.set_ylim(0.0, 98.0)
         ax_d.set_ylabel("Stabilization (REU, Single $-$ Asm)")
-        ax_d.set_title("(d) PyRosetta Ref2015 binding-energy recovery", loc="left", fontweight="bold", fontsize=7.2)
+        ax_d.set_title("(d) Ref2015 binding-energy recovery", loc="left", fontweight="bold", fontsize=8.5)
         ax_d.legend(frameon=False, loc="upper left", fontsize=6.6, handlelength=1.1)
     else:
         ax_d.text(0.5, 0.5, "PyRosetta Stage C pending", ha="center", va="center", transform=ax_d.transAxes)
-        ax_d.set_title("(d) PyRosetta Ref2015 binding-energy recovery", loc="left", fontweight="bold", fontsize=7.2)
+        ax_d.set_title("(d) Ref2015 binding-energy recovery", loc="left", fontweight="bold", fontsize=8.5)
 
     for ax in (ax_a, ax_b, ax_c, ax_d):
         ax.spines["top"].set_visible(False)

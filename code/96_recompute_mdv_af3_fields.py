@@ -96,7 +96,7 @@ def _recompute_target(tid: str, tinfo: Dict[str, Any], af3: Dict[str, Any], mod9
             f"contact-pair inter-chain PAE={contact_pae:.2f} A; routed to Tier 3 per QuatPack §4.1)"
         )
 
-    old_pae = af3.get("interface_pae_median_A")
+    old_pae = af3.get("interface_pae_median_interface_union_A", af3.get("interface_pae_median_A"))
     new_af3 = dict(af3)
     new_af3.update({
         "iptm": round(iptm, 3),
