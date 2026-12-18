@@ -18,6 +18,7 @@ uses TrueType, `pdf.fonttype = 42`).
 | Figure S1 | `figS1_robustness_jsd` | `86_build_si_figures.py` | Sample funnel, JSD, sensitivity |
 | Figure S2 | `figS2_thermodynamics_regression` | `86_build_si_figures.py` | Mutation-matched subsets and joint regression |
 | Figure S3 | `figS3_proteingym_stratified` | `86_build_si_figures.py` | ProteinGym physiological-state stratification |
+| Figure S4 | `figS4_mdv_prospective_vignette` | `93_mdv_vignette_analyze_and_plot.py` | Prospective avian TBK1/MDV UL26 case study (v1.1.0) |
 
 The figure stems retain the original script numbering; the table above maps
 them to manuscript figure numbers.  Source data for the plotted values are in

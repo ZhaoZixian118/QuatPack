@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "vignette_scope": "Quarantined Prospective Reference-Free Tier 2-3 Application Vignette (outside 103-enzyme benchmark and 24-target AF3 calibration panel)",
+  "created_at_utc": "2026-12-18T00:48:07.190072+00:00",
+  "af3_seed": 37,
+  "targets": {
+    "ggTBK1_core_dimer": {
+      "target_id": "ggTBK1_core_dimer",
+      "display_name": "Chicken TBK1 (KD-ULD-SDD)",
+      "short_label": "Chicken TBK1",
+      "organism": "Gallus gallus",
+      "taxon_id": 9031,
+      "uniprot": {
+        "accession": "E1C581",
+        "entry_type": "UniProtKB unreviewed (TrEMBL)",
+        "protein_name": "Serine/threonine-protein kinase TBK1",
+        "organism_scientific": "Gallus gallus",
+        "full_length": 729,
+        "source_url": "https://rest.uniprot.org/uniprotkb/E1C581.json"
+      },
+      "homolog_pdb": "4IM0",
+      "homolog_chain": "A",
+      "homolog_resolution_A": 2.4,
+      "homolog_citation_key": "Larabi2013",
+      "homolog_cif_path": "data/mdv_vignette/homologs/4IM0.cif",
+      "construct_range": "1-657",
+      "monomer_length": 657,
+      "total_dimer_residues": 1314,
+      "construct_sequence": "MQSTSNYLWLLSDILGQGATANVFRGRHKKTGDLYAVKVFNSISFLRPVDVQMREFEVLTKLNHKNIVKLFAIEEETTTRHKVLVMEFCPCGSLYTVLEEPSNAFGLPESEFLIVLRDVVAGMNHLRENGIVHRDIKPGNIMRVIGEDGQSVYKLTDFGAARELEDDEQFVSLYGTEEYLHPDMYERAVLRKEHQKKYGATVDLWSIGVTFYHAATGSLPFRPFEGPRRNKEVMYKIITGKPSGAISGIQKAANGPIEWSWEMPISCSLSKGLQVLLTPVLANILEADQEKCWGFDQFFAETSDILHRIIIHIFSLQQMTLHKVYIHSYNTAAIFHELVYKQTKIPSQNQELIYEGRRLILEPGRLAQHFPRTTEENPIFVVSREAVNIVGLVYEEVLLPKVHQRYDLDGDASMAKEVTRIVCYACRVANSLLLYQELMRRGIRWLIEIIKDDYNEMVHKKTEVVIRLDFCSRNIEKAEKIYENLMQINLESSEVDEISEINTKLLRLSSSQGTIETSLQDIKTKLSPGGLLADTWANQEGTHPRDRNSERLQTLLSAITDIYYQFKKDKQERRLAYNEEQIHKFDKQKLYLHATKAIALFKDECVSKYDAFLDKAEDWTRKMLHTRKQLLALTNQCFDIEEEVSKYQDYINELQDA",
+      "construct_fasta_path": "data/mdv_vignette/sequences/ggTBK1_core_dimer_construct.fasta",
+      "catalytic_anchors": {
+        "anchor_positions_1idx": [
+          16,
+          18,
+          38,
+          55,
+          86,
+          133,
+          135,
+          137,
+          140,
+          157,
+          158,
+          159,
+          172
+        ],
+        "anchor_residues": [
+          "G16",
+          "G18",
+          "K38",
+          "E55",
+          "M86",
+          "H133",
+          "D135",
+          "K137",
+          "N140",
+          "D157",
+          "F158",
+          "G159",
+          "S172"
+        ],
+        "motif_hits": {
+          "P_loop": [],
+          "catalytic_Lys": [],
+          "alphaC_Glu": [
+            396
+          ],
+          "HRD_loop": [],
+          "DFG_motif": [
+            157,
+            158,
+            159
+          ],
+          "activation_Ser172": []
+        },
+        "homolog_pdb": "4IM0",
+        "homolog_seq_identity_pct": 85.92,
+        "freeze_shell_radius_A": 8.0,
+        "note": "In 92_mdv_vignette_run_pipeline.py, any residue within 8.0 A heavy-atom distance of these catalytic anchor positions (union across chains A and B) is frozen during ProteinMPNN/SolubleMPNN design sampling."
+      },
+      "af3_input_json": "data/mdv_vignette/af3_inputs/ggTBK1_core_dimer_af3_server.json",
+      "expected_af3_output_dir": "data/mdv_vignette/af3_outputs/ggTBK1_core_dimer",
+      "biological_role": "Avian innate-immune STING-TBK1-IRF7 signaling kinase targeted by MDV Meq/RLORF4/VP23/UL46 immune-evasion proteins (Li et al., PLoS Pathog. 2019)."
+    },
+    "mdvUL26_protease_dimer": {
+      "target_id": "mdvUL26_protease_dimer",
+      "display_name": "MDV UL26 Capsid Protease",
+      "short_label": "MDV UL26 Protease",
+      "organism": "Gallid alphaherpesvirus 2",
+      "taxon_id": 10390,
+      "uniprot": {
+        "accession": "Q9E6P2",
+        "entry_type": "UniProtKB reviewed (Swiss-Prot)",
+        "protein_name": "Capsid scaffolding protein",
+        "organism_scientific": "Gallid herpesvirus 2 (strain Chicken/Md5/ATCC VR-987)",
+        "full_length": 663,
+        "source_url": "https://rest.uniprot.org/uniprotkb/Q9E6P2.json"
+      },
+      "homolog_pdb": "1AT3",
+      "homolog_chain": "A",
+      "homolog_resolution_A": 2.5,
+      "homolog_citation_key": "Hoog1997",
+      "homolog_cif_path": "data/mdv_vignette/homologs/1AT3.cif",
+      "construct_range": "1-247",
+      "monomer_length": 247,
+      "total_dimer_residues": 494,
+      "construct_sequence": "MNPADHPSVYVAGYLALYGADESDELNIDRKDIRAAIPTPAPLPINIDHRRDCTVGAVLALIDDEHGLFFLGKINCPVMVRTLETAASQEIFSELDNLKPDDKLLYIITNYLPSVSLSSRRLAPGETADETFLAHVALCLLGKRIGTIVTYDLTPEEAIEPFRKLSPNSKATLLSQGKETERLLGEMVWYPSKNAITKALLGTAVNNMLLRDRWQIISERRRMAGITGQKYLQASSFTALTDSMTSN",
+      "construct_fasta_path": "data/mdv_vignette/sequences/mdvUL26_protease_dimer_construct.fasta",
+      "catalytic_anchors": {
+        "anchor_positions_1idx": [
+          49,
+          116,
+          135,
+          143,
+          144
+        ],
+        "anchor_residues": [
+          "H49",
+          "S116",
+          "H135",
+          "K143",
+          "R144"
+        ],
+        "motif_hits": {
+          "triad_His1": [],
+          "triad_Ser": [],
+          "triad_His2_oxyanion": []
+        },
+        "homolog_pdb": "1AT3",
+        "homolog_seq_identity_pct": 53.0,
+        "freeze_shell_radius_A": 8.0,
+        "note": "In 92_mdv_vignette_run_pipeline.py, any residue within 8.0 A heavy-atom distance of these catalytic anchor positions (union across chains A and B) is frozen during ProteinMPNN/SolubleMPNN design sampling."
+      },
+      "af3_input_json": "data/mdv_vignette/af3_inputs/mdvUL26_protease_dimer_af3_server.json",
+      "expected_af3_output_dir": "data/mdv_vignette/af3_outputs/mdvUL26_protease_dimer",
+      "biological_role": "Obligate homodimeric herpesvirus capsid maturation serine protease (assemblin) essential for Gallid alphaherpesvirus 2 (MDV) virion assembly."
+    }
+  }
+}

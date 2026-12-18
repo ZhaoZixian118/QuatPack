@@ -1,0 +1,465 @@
+{
+  "schema_version": "1.0",
+  "protocol_reference": "Topic 26 \u00a72.2-2.7 (FreeSASA 2.2.1 Tien-2013 theoretical MaxASA; ProteinMPNN/SolubleMPNN v_48_020 T=0.1 seed=37; PyRosetta Ref2015 8A shell FastRelax + 1000A rigid decomposition)",
+  "generated_at_utc": "2026-12-18T07:03:54.906611+00:00",
+  "targets": {
+    "ggTBK1_core_dimer": {
+      "target_id": "ggTBK1_core_dimer",
+      "display_name": "Chicken TBK1 (KD-ULD-SDD)",
+      "short_label": "Chicken TBK1",
+      "organism": "Gallus gallus",
+      "uniprot_accession": "E1C581",
+      "homolog_pdb": "4IM0",
+      "homolog_resolution_A": 2.4,
+      "construct_range": "1-657",
+      "monomer_length": 657,
+      "total_dimer_residues": 1314,
+      "af3": {
+        "iptm": 0.86,
+        "ptm": 0.89,
+        "ranking_score": 0.87,
+        "interface_plddt_median": 93.02,
+        "interface_pae_median_A": 2.9,
+        "homolog_ca_rmsd_A": 1.96,
+        "assigned_tier": "Tier 2",
+        "tier_rationale": "High-confidence homodimer (ipTM=0.86 >= 0.80, interface pLDDT=93.0 >= 70, contact-pair inter-chain PAE=2.90 A <= 5.0 A)",
+        "interface_pae_median_interface_union_A": 6.9,
+        "interface_pae_contact_pair_count": 472,
+        "interface_pae_definition": "median inter-chain PAE over heavy-atom contact pairs <= 8.0 A (both directions)",
+        "homolog_dimer_ca_rmsd_A": 2.19,
+        "homolog_dimer_mapping": "A->A_2;B->A_1",
+        "homolog_dimer_n_aligned_ca_pairs": 1234
+      },
+      "compartments": {
+        "monomer_core": 360,
+        "interface_core": 24,
+        "interface_rim": 19,
+        "exterior_surface": 254,
+        "catalytic_shell_frozen": 126,
+        "designable_interface_union": 43
+      },
+      "mpnn": {
+        "proteinmpnn": {
+          "delta_ln_chg_hyd_monomer_core": -0.0,
+          "delta_ln_chg_hyd_interface_core": -0.5134,
+          "delta_ln_chg_hyd_interface_rim": 0.2996,
+          "delta_ln_chg_hyd_exterior_surface": 0.0006,
+          "seq_recovery_single": 0.1667,
+          "seq_recovery_assembly": 0.75,
+          "topk_interface_core_hits": {
+            "K10": {
+              "single": 0,
+              "assembly": 0,
+              "expected_single": 0.37,
+              "expected_assembly": 0.37,
+              "excess_single": -0.37,
+              "excess_assembly": -0.37
+            },
+            "K20": {
+              "single": 0,
+              "assembly": 1,
+              "expected_single": 0.62,
+              "expected_assembly": 0.66,
+              "excess_single": -0.62,
+              "excess_assembly": 0.34
+            },
+            "K50": {
+              "single": 2,
+              "assembly": 3,
+              "expected_single": 1.35,
+              "expected_assembly": 1.35,
+              "excess_single": 0.65,
+              "excess_assembly": 1.65
+            }
+          }
+        },
+        "solublempnn": {
+          "delta_ln_chg_hyd_monomer_core": 0.0,
+          "delta_ln_chg_hyd_interface_core": -0.2213,
+          "delta_ln_chg_hyd_interface_rim": 0.2914,
+          "delta_ln_chg_hyd_exterior_surface": 0.0024,
+          "seq_recovery_single": 0.1667,
+          "seq_recovery_assembly": 0.7083,
+          "topk_interface_core_hits": {
+            "K10": {
+              "single": 1,
+              "assembly": 0,
+              "expected_single": 0.37,
+              "expected_assembly": 0.33,
+              "excess_single": 0.63,
+              "excess_assembly": -0.33
+            },
+            "K20": {
+              "single": 1,
+              "assembly": 0,
+              "expected_single": 0.62,
+              "expected_assembly": 0.62,
+              "excess_single": 0.38,
+              "excess_assembly": -0.62
+            },
+            "K50": {
+              "single": 1,
+              "assembly": 1,
+              "expected_single": 1.53,
+              "expected_assembly": 1.5,
+              "excess_single": -0.53,
+              "excess_assembly": -0.5
+            }
+          }
+        }
+      },
+      "pyrosetta": {
+        "proteinmpnn_single": {
+          "n_mut_per_chain": 30,
+          "dG_separated": -28.587,
+          "dSASA_int": 3579.47,
+          "dG_per_100A2": -0.799,
+          "sc_value": 0.52,
+          "packstat": 0.4793,
+          "delta_unsatHbonds": 4,
+          "fa_rep_per_res": 1.7278,
+          "fa_rep_qc_pass": true,
+          "relaxed_pdb": "results/mdv_vignette/work/ggTBK1_core_dimer/pyrosetta_relaxed/ggTBK1_core_dimer_proteinmpnn_single_relaxed.pdb",
+          "components": {
+            "fa_atr": -69.573,
+            "fa_sol_lk": 87.227,
+            "fa_rep": 5.822,
+            "fa_elec": -62.332,
+            "hbond": -14.151
+          }
+        },
+        "wt": {
+          "n_mut_per_chain": 0,
+          "dG_separated": -120.308,
+          "dSASA_int": 5274.23,
+          "dG_per_100A2": -2.281,
+          "sc_value": 0.6631,
+          "packstat": 0.5475,
+          "delta_unsatHbonds": 9,
+          "fa_rep_per_res": 1.7437,
+          "fa_rep_qc_pass": true,
+          "relaxed_pdb": "results/mdv_vignette/work/ggTBK1_core_dimer/pyrosetta_relaxed/ggTBK1_core_dimer_wt_relaxed.pdb",
+          "components": {
+            "fa_atr": -147.062,
+            "fa_sol_lk": 136.127,
+            "fa_rep": 14.433,
+            "fa_elec": -106.141,
+            "hbond": -40.948
+          }
+        },
+        "proteinmpnn_assembly": {
+          "n_mut_per_chain": 29,
+          "dG_separated": -74.864,
+          "dSASA_int": 4092.0,
+          "dG_per_100A2": -1.83,
+          "sc_value": 0.5008,
+          "packstat": 0.5092,
+          "delta_unsatHbonds": 4,
+          "fa_rep_per_res": 1.7112,
+          "fa_rep_qc_pass": true,
+          "relaxed_pdb": "results/mdv_vignette/work/ggTBK1_core_dimer/pyrosetta_relaxed/ggTBK1_core_dimer_proteinmpnn_assembly_relaxed.pdb",
+          "components": {
+            "fa_atr": -94.912,
+            "fa_sol_lk": 70.131,
+            "fa_rep": 7.085,
+            "fa_elec": -44.511,
+            "hbond": -20.423
+          }
+        },
+        "solublempnn_single": {
+          "n_mut_per_chain": 32,
+          "dG_separated": -28.021,
+          "dSASA_int": 4023.07,
+          "dG_per_100A2": -0.697,
+          "sc_value": 0.4782,
+          "packstat": 0.4659,
+          "delta_unsatHbonds": 15,
+          "fa_rep_per_res": 1.7347,
+          "fa_rep_qc_pass": true,
+          "relaxed_pdb": "results/mdv_vignette/work/ggTBK1_core_dimer/pyrosetta_relaxed/ggTBK1_core_dimer_solublempnn_single_relaxed.pdb",
+          "components": {
+            "fa_atr": -81.905,
+            "fa_sol_lk": 95.482,
+            "fa_rep": 7.94,
+            "fa_elec": -67.954,
+            "hbond": -11.994
+          }
+        },
+        "solublempnn_assembly": {
+          "n_mut_per_chain": 29,
+          "dG_separated": -80.492,
+          "dSASA_int": 3954.71,
+          "dG_per_100A2": -2.035,
+          "sc_value": 0.6049,
+          "packstat": 0.4874,
+          "delta_unsatHbonds": 11,
+          "fa_rep_per_res": 1.7276,
+          "fa_rep_qc_pass": true,
+          "relaxed_pdb": "results/mdv_vignette/work/ggTBK1_core_dimer/pyrosetta_relaxed/ggTBK1_core_dimer_solublempnn_assembly_relaxed.pdb",
+          "components": {
+            "fa_atr": -94.476,
+            "fa_sol_lk": 69.111,
+            "fa_rep": 7.096,
+            "fa_elec": -47.548,
+            "hbond": -23.531
+          }
+        },
+        "deltas": {
+          "proteinmpnn": {
+            "ddG_sng_minus_asm": 46.277,
+            "ddG_des_wt_single_per_mut": 3.057,
+            "ddG_des_wt_asm_per_mut": 1.567,
+            "delta_sc_asm_minus_sng": -0.0192,
+            "delta_unsat_asm_minus_sng": 0,
+            "delta_fa_atr_sng_minus_asm": 25.339,
+            "delta_fa_sol_lk_sng_minus_asm": 17.096,
+            "delta_fa_rep_sng_minus_asm": -1.263,
+            "delta_fa_elec_sng_minus_asm": -17.821,
+            "delta_hbond_sng_minus_asm": 6.272
+          },
+          "solublempnn": {
+            "ddG_sng_minus_asm": 52.471,
+            "ddG_des_wt_single_per_mut": 2.884,
+            "ddG_des_wt_asm_per_mut": 1.373,
+            "delta_sc_asm_minus_sng": 0.1267,
+            "delta_unsat_asm_minus_sng": -4,
+            "delta_fa_atr_sng_minus_asm": 12.571,
+            "delta_fa_sol_lk_sng_minus_asm": 26.371,
+            "delta_fa_rep_sng_minus_asm": 0.844,
+            "delta_fa_elec_sng_minus_asm": -20.406,
+            "delta_hbond_sng_minus_asm": 11.537
+          }
+        }
+      }
+    },
+    "mdvUL26_protease_dimer": {
+      "target_id": "mdvUL26_protease_dimer",
+      "display_name": "MDV UL26 Capsid Protease",
+      "short_label": "MDV UL26 Protease",
+      "organism": "Gallid alphaherpesvirus 2",
+      "uniprot_accession": "Q9E6P2",
+      "homolog_pdb": "1AT3",
+      "homolog_resolution_A": 2.5,
+      "construct_range": "1-247",
+      "monomer_length": 247,
+      "total_dimer_residues": 494,
+      "af3": {
+        "iptm": 0.61,
+        "ptm": 0.71,
+        "ranking_score": 0.63,
+        "interface_plddt_median": 64.07,
+        "interface_pae_median_A": 8.85,
+        "homolog_ca_rmsd_A": 1.85,
+        "assigned_tier": "Tier 3",
+        "tier_rationale": "Intermediate-confidence / local-contact-verified homodimer (ipTM=0.61, interface pLDDT=64.1, contact-pair inter-chain PAE=8.85 A; routed to Tier 3 per Topic 26 \u00a74.1)",
+        "interface_pae_median_interface_union_A": 16.2,
+        "interface_pae_contact_pair_count": 611,
+        "interface_pae_definition": "median inter-chain PAE over heavy-atom contact pairs <= 8.0 A (both directions)",
+        "homolog_dimer_ca_rmsd_A": 2.61,
+        "homolog_dimer_mapping": "A->A;B->B",
+        "homolog_dimer_n_aligned_ca_pairs": 434
+      },
+      "compartments": {
+        "monomer_core": 136,
+        "interface_core": 18,
+        "interface_rim": 10,
+        "exterior_surface": 83,
+        "catalytic_shell_frozen": 61,
+        "designable_interface_union": 23
+      },
+      "mpnn": {
+        "proteinmpnn": {
+          "delta_ln_chg_hyd_monomer_core": 0.0005,
+          "delta_ln_chg_hyd_interface_core": -0.9518,
+          "delta_ln_chg_hyd_interface_rim": 0.3022,
+          "delta_ln_chg_hyd_exterior_surface": 0.0044,
+          "seq_recovery_single": 0.1111,
+          "seq_recovery_assembly": 0.5556,
+          "topk_interface_core_hits": {
+            "K10": {
+              "single": 0,
+              "assembly": 4,
+              "expected_single": 0.66,
+              "expected_assembly": 0.66,
+              "excess_single": -0.66,
+              "excess_assembly": 3.34
+            },
+            "K20": {
+              "single": 1,
+              "assembly": 5,
+              "expected_single": 1.09,
+              "expected_assembly": 1.31,
+              "excess_single": -0.09,
+              "excess_assembly": 3.69
+            },
+            "K50": {
+              "single": 5,
+              "assembly": 5,
+              "expected_single": 2.4,
+              "expected_assembly": 2.4,
+              "excess_single": 2.6,
+              "excess_assembly": 2.6
+            }
+          }
+        },
+        "solublempnn": {
+          "delta_ln_chg_hyd_monomer_core": 0.0003,
+          "delta_ln_chg_hyd_interface_core": -1.5034,
+          "delta_ln_chg_hyd_interface_rim": 0.5637,
+          "delta_ln_chg_hyd_exterior_surface": 0.0042,
+          "seq_recovery_single": 0.1111,
+          "seq_recovery_assembly": 0.5556,
+          "topk_interface_core_hits": {
+            "K10": {
+              "single": 0,
+              "assembly": 2,
+              "expected_single": 0.51,
+              "expected_assembly": 0.58,
+              "excess_single": -0.51,
+              "excess_assembly": 1.42
+            },
+            "K20": {
+              "single": 0,
+              "assembly": 3,
+              "expected_single": 1.09,
+              "expected_assembly": 1.09,
+              "excess_single": -1.09,
+              "excess_assembly": 1.91
+            },
+            "K50": {
+              "single": 2,
+              "assembly": 5,
+              "expected_single": 2.77,
+              "expected_assembly": 2.55,
+              "excess_single": -0.77,
+              "excess_assembly": 2.45
+            }
+          }
+        }
+      },
+      "pyrosetta": {
+        "wt": {
+          "n_mut_per_chain": 0,
+          "dG_separated": -127.05,
+          "dSASA_int": 4257.94,
+          "dG_per_100A2": -2.984,
+          "sc_value": 0.6886,
+          "packstat": 0.4763,
+          "delta_unsatHbonds": 31,
+          "fa_rep_per_res": 1.5109,
+          "fa_rep_qc_pass": true,
+          "relaxed_pdb": "results/mdv_vignette/work/mdvUL26_protease_dimer/pyrosetta_relaxed/mdvUL26_protease_dimer_wt_relaxed.pdb",
+          "components": {
+            "fa_atr": -150.889,
+            "fa_sol_lk": 34.388,
+            "fa_rep": 28.795,
+            "fa_elec": -43.31,
+            "hbond": -20.003
+          }
+        },
+        "proteinmpnn_single": {
+          "n_mut_per_chain": 22,
+          "dG_separated": -45.694,
+          "dSASA_int": 3880.92,
+          "dG_per_100A2": -1.177,
+          "sc_value": 0.5272,
+          "packstat": 0.4655,
+          "delta_unsatHbonds": 47,
+          "fa_rep_per_res": 1.5311,
+          "fa_rep_qc_pass": true,
+          "relaxed_pdb": "results/mdv_vignette/work/mdvUL26_protease_dimer/pyrosetta_relaxed/mdvUL26_protease_dimer_proteinmpnn_single_relaxed.pdb",
+          "components": {
+            "fa_atr": -106.828,
+            "fa_sol_lk": 45.91,
+            "fa_rep": 15.453,
+            "fa_elec": -17.983,
+            "hbond": -5.023
+          }
+        },
+        "solublempnn_single": {
+          "n_mut_per_chain": 23,
+          "dG_separated": -66.626,
+          "dSASA_int": 4154.67,
+          "dG_per_100A2": -1.604,
+          "sc_value": 0.549,
+          "packstat": 0.4697,
+          "delta_unsatHbonds": 42,
+          "fa_rep_per_res": 1.4097,
+          "fa_rep_qc_pass": true,
+          "relaxed_pdb": "results/mdv_vignette/work/mdvUL26_protease_dimer/pyrosetta_relaxed/mdvUL26_protease_dimer_solublempnn_single_relaxed.pdb",
+          "components": {
+            "fa_atr": -123.91,
+            "fa_sol_lk": 86.803,
+            "fa_rep": 13.291,
+            "fa_elec": -58.719,
+            "hbond": -15.815
+          }
+        },
+        "proteinmpnn_assembly": {
+          "n_mut_per_chain": 16,
+          "dG_separated": -128.711,
+          "dSASA_int": 4368.91,
+          "dG_per_100A2": -2.946,
+          "sc_value": 0.6184,
+          "packstat": 0.4794,
+          "delta_unsatHbonds": 27,
+          "fa_rep_per_res": 1.4542,
+          "fa_rep_qc_pass": true,
+          "relaxed_pdb": "results/mdv_vignette/work/mdvUL26_protease_dimer/pyrosetta_relaxed/mdvUL26_protease_dimer_proteinmpnn_assembly_relaxed.pdb",
+          "components": {
+            "fa_atr": -137.953,
+            "fa_sol_lk": 34.79,
+            "fa_rep": 25.075,
+            "fa_elec": -46.589,
+            "hbond": -17.225
+          }
+        },
+        "solublempnn_assembly": {
+          "n_mut_per_chain": 20,
+          "dG_separated": -132.189,
+          "dSASA_int": 4304.18,
+          "dG_per_100A2": -3.071,
+          "sc_value": 0.6239,
+          "packstat": 0.5198,
+          "delta_unsatHbonds": 23,
+          "fa_rep_per_res": 1.5617,
+          "fa_rep_qc_pass": true,
+          "relaxed_pdb": "results/mdv_vignette/work/mdvUL26_protease_dimer/pyrosetta_relaxed/mdvUL26_protease_dimer_solublempnn_assembly_relaxed.pdb",
+          "components": {
+            "fa_atr": -136.803,
+            "fa_sol_lk": 44.998,
+            "fa_rep": 27.383,
+            "fa_elec": -61.771,
+            "hbond": -22.96
+          }
+        },
+        "deltas": {
+          "proteinmpnn": {
+            "ddG_sng_minus_asm": 83.017,
+            "ddG_des_wt_single_per_mut": 3.698,
+            "ddG_des_wt_asm_per_mut": -0.104,
+            "delta_sc_asm_minus_sng": 0.0912,
+            "delta_unsat_asm_minus_sng": -20,
+            "delta_fa_atr_sng_minus_asm": 31.125,
+            "delta_fa_sol_lk_sng_minus_asm": 11.12,
+            "delta_fa_rep_sng_minus_asm": -9.622,
+            "delta_fa_elec_sng_minus_asm": 28.606,
+            "delta_hbond_sng_minus_asm": 12.202
+          },
+          "solublempnn": {
+            "ddG_sng_minus_asm": 65.563,
+            "ddG_des_wt_single_per_mut": 2.627,
+            "ddG_des_wt_asm_per_mut": -0.257,
+            "delta_sc_asm_minus_sng": 0.0749,
+            "delta_unsat_asm_minus_sng": -19,
+            "delta_fa_atr_sng_minus_asm": 12.893,
+            "delta_fa_sol_lk_sng_minus_asm": 41.805,
+            "delta_fa_rep_sng_minus_asm": -14.092,
+            "delta_fa_elec_sng_minus_asm": 3.052,
+            "delta_hbond_sng_minus_asm": 7.145
+          }
+        }
+      }
+    }
+  }
+}

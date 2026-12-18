@@ -95,3 +95,14 @@ in `data/MANIFEST.md`.
 
 The file stem retains the historical script numbering while the manuscript
 number is in `figures/README.md`.
+
+## Prospective MDV/avian case study (v1.1.0)
+
+| Script | Purpose | Outputs |
+|---|---|---|
+| `91_mdv_vignette_download_and_prep.py` | Prepare UniProt/RCSB inputs, catalytic anchors and AF3 input JSON for chicken TBK1 (`E1C581`, 1–657) and MDV UL26 (`Q9E6P2`, 1–247) | `data/mdv_vignette/` |
+| `92_mdv_vignette_run_pipeline.py` | FreeSASA 2.2.1 compartments, symmetry-tied ProteinMPNN/SolubleMPNN, PyRosetta Ref2015 shell relaxation and contact-pair PAE/dimer RMSD gates | `results/mdv_vignette/` |
+| `93_mdv_vignette_analyze_and_plot.py` | Table S18 and Figure S4 (`figS4_mdv_prospective_vignette`) | `results/`, `figures/` |
+| `94_apply_mdv_vignette_manuscript_patch.py` | Optional manuscript integration utility for the case-study text and SI Note S13 | manuscript files |
+| `96_recompute_mdv_af3_fields.py` | Recompute contact-pair PAE, contact-pair tier and biological-dimer Cα RMSD from saved AF3 `model_0` outputs | `results/mdv_vignette/*.json` |
+

@@ -89,3 +89,10 @@ per-position logits, SKEMPI/ProteinGym structure caches) are not included.
 `plot_compartment_shift.tsv` is optional; the Figure 4 script uses reference
 cluster medians matching `stats_cluster_level.json` and
 `esmif_cluster_level.json` when the table is absent.
+
+## Prospective MDV/avian case study (v1.1.0)
+
+| File | Contents |
+|---|---|
+| `vignette_summary.json` | Merged AF3 confidence, FreeSASA compartment, ProteinMPNN/SolubleMPNN and PyRosetta Ref2015 results for chicken TBK1 (`ggTBK1_core_dimer`) and MDV UL26 (`mdvUL26_protease_dimer`) |
+| `table_s18_mdv_vignette.md` | Table S18 Markdown generated from `vignette_summary.json` |

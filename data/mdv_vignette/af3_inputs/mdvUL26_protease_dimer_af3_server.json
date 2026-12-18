@@ -1,0 +1,18 @@
+[
+  {
+    "name": "topic26_mdvUL26_protease_dimer_homodimer_seed37",
+    "modelSeeds": [
+      37
+    ],
+    "sequences": [
+      {
+        "proteinChain": {
+          "sequence": "MNPADHPSVYVAGYLALYGADESDELNIDRKDIRAAIPTPAPLPINIDHRRDCTVGAVLALIDDEHGLFFLGKINCPVMVRTLETAASQEIFSELDNLKPDDKLLYIITNYLPSVSLSSRRLAPGETADETFLAHVALCLLGKRIGTIVTYDLTPEEAIEPFRKLSPNSKATLLSQGKETERLLGEMVWYPSKNAITKALLGTAVNNMLLRDRWQIISERRRMAGITGQKYLQASSFTALTDSMTSN",
+          "count": 2
+        }
+      }
+    ],
+    "dialect": "alphafoldserver",
+    "version": 1
+  }
+]

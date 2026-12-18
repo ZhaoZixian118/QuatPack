@@ -134,3 +134,10 @@ with environment variables:
 | `LIGANDMPNN_DIR` | SolubleMPNN/LigandMPNN weights | `external/LigandMPNN/model_params` |
 | `SOLUBLEMPNN_WEIGHTS_DIR` | SolubleMPNN weights for the PG runner | `<PROTEINMPNN_DIR>/soluble_model_weights` |
 | `ESMIF1_WEIGHTS` | ESM-IF1 checkpoint | `weights/esm_if1_gvp4_t16_142M_UR50.pt` |
+
+## 10. Prospective MDV/avian case study inputs (v1.1.0)
+
+- `data/mdv_vignette/targets_manifest.json` — target metadata, construct sequences, catalytic anchors and paths.
+- `data/mdv_vignette/sequences/` — full and construct FASTA sequences for chicken TBK1 (`E1C581`) and MDV UL26 (`Q9E6P2`).
+- `data/mdv_vignette/af3_inputs/` — AlphaFold Server input JSONs and plain sequence task sheet.
+- `data/mdv_vignette/af3_outputs/<target>/` — retained AF3 Server top-ranked model_0 structure (`*_model_0.cif`) and summary confidences (`*_summary_confidences_0.json`).
