@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25249417.svg)](https://doi.org/10.5281/zenodo.25249417)
 
-Archived release: v1.0.0 at [10.5281/zenodo.25249418](https://doi.org/10.5281/zenodo.25249418); concept DOI [10.5281/zenodo.25249417](https://doi.org/10.5281/zenodo.25249417).
+Archived release: v1.1.0 at [10.5281/zenodo.25398452](https://doi.org/10.5281/zenodo.25398452) (previous v1.0.0 at [10.5281/zenodo.25249418](https://doi.org/10.5281/zenodo.25249418)); concept DOI [10.5281/zenodo.25249417](https://doi.org/10.5281/zenodo.25249417).
 
 **QuatPack** is the public code, derived-data, and figure-source release for this study. It provides the analysis pipeline, processed tables, and figure generator scripts behind a compartment-resolved benchmark of quaternary-aware inverse-folding design in homo-oligomeric enzymes.
 
@@ -100,11 +100,12 @@ If you use this repository or the derived tables, please cite the accompanying m
 
 *Quaternary Backbone Geometry Preserves Interface Packing in Inverse-Folding Design of Oligomeric Enzymes* (2026).
 
-The v1.0.0 snapshot is archived on Zenodo:
+The v1.1.0 snapshot is archived on Zenodo:
 
-- **Version DOI (v1.0.0):** [10.5281/zenodo.25249418](https://doi.org/10.5281/zenodo.25249418)
+- **Version DOI (v1.1.0):** [10.5281/zenodo.25398452](https://doi.org/10.5281/zenodo.25398452)
 - **Concept DOI (latest version):** [10.5281/zenodo.25249417](https://doi.org/10.5281/zenodo.25249417)
-- **GitHub release:** [v1.0.0](https://github.com/ZhaoZixian118/QuatPack/releases/tag/v1.0.0)
+- **Previous version DOI (v1.0.0):** [10.5281/zenodo.25249418](https://doi.org/10.5281/zenodo.25249418)
+- **GitHub release:** [v1.1.0](https://github.com/ZhaoZixian118/QuatPack/releases/tag/v1.1.0)
 
 Please cite the version DOI for reproducibility and the concept DOI for the latest archived version.
 
@@ -114,7 +115,7 @@ Please cite the version DOI for reproducibility and the concept DOI for the late
   title        = {Quaternary Backbone Geometry Preserves Interface Packing in Inverse-Folding Design of Oligomeric Enzymes},
   year         = {2026},
   howpublished = {QuatPack public repository: \url{https://github.com/ZhaoZixian118/QuatPack}},
-  doi          = {10.5281/zenodo.25249418},
+  doi          = {10.5281/zenodo.25398452},
   url          = {https://github.com/ZhaoZixian118/QuatPack}
 }
 ```
